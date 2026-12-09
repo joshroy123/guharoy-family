@@ -310,68 +310,72 @@ body:not([data-view=home]) .homev{display:none}
 <style>
 .treebox{margin:0 0 44px}
 .tbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
-.tbar button,.tsel select{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Literata,serif;cursor:pointer}
-#tplay{background:#6b1d14;border-color:#6b1d14;color:#f6e7c8;font-family:'IM Fell English',serif;font-size:17px}
-.tsel{display:inline-flex;align-items:center;gap:8px;font:600 15px Literata,serif;color:var(--ink2)}.tsel select{font-weight:400;max-width:240px}
-.tz{display:inline-flex;gap:6px;margin-left:auto}.tz button{min-width:44px;padding:0 12px}
-.tgrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;align-items:start}
-@media(max-width:1000px){.tgrid{grid-template-columns:minmax(0,1fr)}.tcard{order:-1}}
-.tview{position:relative;overflow:auto;height:min(80vh,860px);border-radius:6px;background:#e9dcbc;box-shadow:inset 0 0 90px rgba(92,56,20,.45),0 18px 40px -26px rgba(0,0,0,.6);cursor:grab;color:#3a2614}
-.tview.drag{cursor:grabbing}
-.tsizer{position:relative}
-.ftree{position:absolute;left:0;top:0;transform-origin:0 0;font-family:'IM Fell English',Georgia,serif}
-.ftree .parch{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,#f3e8cd 0%,#eadbb7 55%,#d9c393 100%)}
-.ftree .frame{position:absolute;inset:14px;border:3px solid #8e2a1c;outline:1.5px solid #8e2a1c;outline-offset:6px;border-radius:2px;pointer-events:none}
+.tbar button,.tsel select{min-height:48px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:600 16px Literata,serif;cursor:pointer}
+#tplay{background:#6b1d14;border-color:#6b1d14;color:#f6e7c8;font-family:'IM Fell English',serif;font-size:18px}
+.tsel{display:inline-flex;align-items:center;gap:8px;font:600 16px Literata,serif;color:var(--ink2)}.tsel select{font-weight:400;max-width:280px}
+.tz{display:inline-flex;gap:6px;margin-left:auto}.tz button{min-width:48px;padding:0 14px}
+.tgrid{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:18px;align-items:start}
+@media(max-width:1100px){.tgrid{grid-template-columns:minmax(0,1fr)}.tcard{position:relative!important;top:0!important;order:-1;max-height:none!important}}
+.tview{position:relative;overflow:auto;height:min(84vh,980px);border-radius:6px;background:#e9dcbc;box-shadow:inset 0 0 110px rgba(92,56,20,.45),0 18px 40px -26px rgba(0,0,0,.6);cursor:grab;color:#3a2614;scroll-behavior:smooth}
+.tview.drag{cursor:grabbing;scroll-behavior:auto}
+.tsizer{position:relative;transition:width .6s,height .6s}
+.ftree{position:absolute;left:0;top:0;transform-origin:0 0;font-family:'IM Fell English',Georgia,serif;transition:width .6s,height .6s}
+.ftree .parch{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 25%,#f4ead0 0%,#eadbb7 55%,#d9c393 100%)}
+.ftree .frame{position:absolute;inset:16px;border:3px solid #8e2a1c;outline:1.5px solid #8e2a1c;outline-offset:7px;pointer-events:none}
 .ftree svg.deco,.ftree svg.links{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
-.ftree .vine{fill:none;stroke:#6b4a26;stroke-width:3.2;stroke-linecap:round;transition:stroke .3s,opacity .3s}
-.ftree .vine.dot{stroke:#8e2a1c;stroke-width:2;stroke-dasharray:2 7}
-.ftree .leaf{fill:#6f7f3a;stroke:#4d5a25;stroke-width:.8;transition:opacity .3s}
-.ftree.play .vine{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:grow 1.1s ease forwards;animation-delay:var(--d)}
-.ftree.play .vine.dot{stroke-dasharray:2 7;stroke-dashoffset:0;animation:fadein .9s ease both;animation-delay:var(--d)}
-.ftree.play .leaf{animation:leaf .5s ease both;animation-delay:calc(var(--d) + .7s);transform-box:fill-box;transform-origin:center}
-@keyframes grow{to{stroke-dashoffset:0}}@keyframes fadein{from{opacity:0}}@keyframes leaf{from{opacity:0;transform:scale(0)}}
-.tn{position:absolute;display:flex;align-items:flex-start;justify-content:center;gap:2px;transform:translateX(-50%);transition:opacity .35s}
-.ftree.play .tn{animation:rise .8s ease both;animation-delay:var(--d)}
-@keyframes rise{from{opacity:0;transform:translateX(-50%) translateY(10px)}}
-.tp{width:108px;display:flex;flex-direction:column;align-items:center;text-align:center;border:0;background:none;padding:0;color:inherit;font:inherit;cursor:pointer}
-.cam{position:relative;width:70px;height:86px;border-radius:50%;overflow:hidden;background:#d9c7a0;box-shadow:0 0 0 2px #f6edd6,0 0 0 4px #a07a3c,0 0 0 5px #6b4a26,0 10px 18px -8px rgba(60,30,0,.6);transition:transform .3s,box-shadow .3s}
-.cam img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.55) contrast(1.05) brightness(.98);transition:filter .4s}
-.tp:hover .cam,.tp:focus-visible .cam{transform:translateY(-3px) scale(1.07)}.tp:hover .cam img{filter:none}
+.ftree .vine{fill:none;stroke:#6b4a26;stroke-width:4;stroke-linecap:round;stroke-dasharray:var(--len);stroke-dashoffset:0;transition:opacity .4s,stroke .3s}
+.ftree .vine.new{stroke-dashoffset:var(--len);animation:grow .9s ease forwards;animation-delay:var(--d,0s)}
+.ftree .vine.dot{stroke:#8e2a1c;stroke-width:2.4;stroke-dasharray:3 8;animation:none;stroke-dashoffset:0}
+.ftree .leaf{fill:#6f7f3a;stroke:#4d5a25;stroke-width:.9;transition:opacity .4s}
+.ftree .leaf.new{animation:leaf .5s ease both;animation-delay:calc(var(--d,0s) + .6s);transform-box:fill-box;transform-origin:center}
+@keyframes grow{to{stroke-dashoffset:0}}@keyframes leaf{from{opacity:0;transform:scale(0)}}
+.tn{position:absolute;display:flex;align-items:flex-start;justify-content:center;gap:4px;transform:translateX(-50%);transition:left .6s cubic-bezier(.4,0,.2,1),top .6s cubic-bezier(.4,0,.2,1),opacity .45s}
+.tn.gone{opacity:0;pointer-events:none;transform:translateX(-50%) scale(.4)}
+.tn.enter{animation:rise .7s cubic-bezier(.3,1.4,.5,1) both;animation-delay:var(--d,0s)}
+@keyframes rise{from{opacity:0;transform:translateX(-50%) translateY(-30px) scale(.5)}}
+.tp{width:148px;display:flex;flex-direction:column;align-items:center;text-align:center;border:0;background:none;padding:0;color:inherit;font:inherit;cursor:pointer}
+.cam{position:relative;width:98px;height:120px;border-radius:50%;overflow:hidden;background:#d9c7a0;box-shadow:0 0 0 3px #f6edd6,0 0 0 6px #a07a3c,0 0 0 7px #6b4a26,0 12px 22px -10px rgba(60,30,0,.6);transition:transform .3s,box-shadow .3s}
+.cam img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.5) contrast(1.05);transition:filter .4s}
+.tp:hover .cam,.tp:focus-visible .cam{transform:translateY(-4px) scale(1.06)}.tp:hover .cam img{filter:none}
 .cam svg{position:absolute;inset:0;width:100%;height:100%}
-.tp.tbc .cam{background:#efe4c8;box-shadow:0 0 0 2px #f6edd6,0 0 0 4px #a07a3c;outline:1.5px dashed #8e2a1c;outline-offset:5px}
-.tp.tbc .cam b{position:absolute;inset:0;display:grid;place-items:center;font:400 38px 'IM Fell English',serif;color:#8e2a1c}
-.plq{position:relative;margin-top:8px;padding:3px 8px 4px;min-width:96px;background:linear-gradient(#f8efd8,#efe1bf);border:1px solid #a07a3c;border-radius:3px;box-shadow:0 2px 0 rgba(107,74,38,.25)}
-.plq .nm{display:block;font:400 13.5px/1.12 'IM Fell English SC','IM Fell English',serif;color:#2e1d0e}
-.plq .rl{display:block;font:italic 12.5px/1.1 'IM Fell English',serif;color:#8e2a1c;margin-top:1px}
-.tn .knot{align-self:flex-start;margin-top:36px;width:16px;text-align:center;color:#8e2a1c;font-size:16px}
-.tn.me .cam{box-shadow:0 0 0 2px #f6edd6,0 0 0 4px #c9a24a,0 0 0 6px #8e2a1c,0 0 26px 8px rgba(201,162,74,.65)}
+.tp.tbc .cam{background:#efe4c8;box-shadow:0 0 0 3px #f6edd6,0 0 0 6px #a07a3c;outline:2px dashed #8e2a1c;outline-offset:6px}
+.tp.tbc .cam b{position:absolute;inset:0;display:grid;place-items:center;font:400 54px 'IM Fell English',serif;color:#8e2a1c}
+.plq{position:relative;margin-top:12px;padding:6px 10px 7px;width:146px;background:linear-gradient(#fbf3de,#efe1bf);border:1.5px solid #a07a3c;border-radius:4px;box-shadow:0 3px 0 rgba(107,74,38,.25),0 8px 14px -10px rgba(0,0,0,.4)}
+.plq::before,.plq::after{content:"";position:absolute;top:50%;width:10px;height:10px;margin-top:-5px;background:#8e2a1c;transform:rotate(45deg)}.plq::before{left:-6px}.plq::after{right:-6px}
+.plq .nm{display:block;font:400 18px/1.12 'IM Fell English SC','IM Fell English',serif;color:#2e1d0e}
+.plq .rl{display:block;font:italic 15.5px/1.15 'IM Fell English',serif;color:#8e2a1c;margin-top:3px}
+.tn .knot{align-self:flex-start;margin-top:50px;width:22px;text-align:center;color:#8e2a1c;font-size:22px}
+.tn.me .cam{box-shadow:0 0 0 3px #f6edd6,0 0 0 6px #c9a24a,0 0 0 8px #8e2a1c,0 0 34px 10px rgba(201,162,74,.7)}
 .tn.side .plq{background:#f3ead6;border-style:dashed}
-.ftree.trace .tn{opacity:.22}.ftree.trace .tn.lit{opacity:1}.ftree.trace .vine{opacity:.12}.ftree.trace .vine.lit{opacity:1;stroke:#8e2a1c;stroke-width:4.5}.ftree.trace .leaf{opacity:.15}.ftree.trace .leaf.lit{opacity:1}
-.tp.sel .cam{transform:scale(1.14);box-shadow:0 0 0 2px #f6edd6,0 0 0 4px #c9a24a,0 0 0 6px #8e2a1c,0 0 30px 10px rgba(201,162,74,.8)}
-.grow{position:absolute;left:30px;width:92px;text-align:center;color:#6b4a26}
-.grow svg{display:block;margin:0 auto}.grow b{display:block;font:400 26px 'IM Fell English SC',serif;color:#8e2a1c;line-height:1}.grow span{display:block;font:italic 12.5px/1.15 'IM Fell English',serif;margin-top:2px}
-.cart{position:absolute;text-align:center;color:#3a2614;transform:translateX(-50%)}
-.cart h3{font:400 34px/1 'IM Fell English SC',serif;margin:0;color:#5a1a10}.cart .bn{font:500 20px 'Noto Serif Bengali',serif;color:#8e2a1c;display:block;margin:4px 0}.cart p{margin:2px 0 0;font:italic 15px 'IM Fell English',serif}
-/* the ledger card */
-.tcard{position:sticky;top:76px;background:#f4ead2;color:#2e1d0e;border:1px solid #a07a3c;border-radius:4px;padding:18px 18px 16px;box-shadow:0 0 0 5px #f4ead2,0 0 0 6px #8e2a1c,0 18px 34px -22px rgba(0,0,0,.6);font-family:'IM Fell English',serif;max-height:calc(100vh - 100px);overflow:auto}
-.tcard .hd{display:flex;gap:14px;align-items:center}
-.tcard .cam{width:84px;height:104px;flex:none}
-.tcard h3{font:400 24px/1.1 'IM Fell English SC',serif;margin:0;color:#5a1a10}.tcard .rel{font:italic 17px 'IM Fell English',serif;color:#8e2a1c;margin:3px 0 0}.tcard .gen{font:13px Literata,serif;color:#6b4a26;margin-top:4px}
-.tcard p.d{font-size:16.5px;line-height:1.45;margin:12px 0 10px}
-.tcard h4{font:400 15px 'IM Fell English SC',serif;color:#6b4a26;margin:12px 0 6px;border-top:1px solid rgba(160,122,60,.5);padding-top:8px}
-.tcard .chips2{display:flex;flex-wrap:wrap;gap:6px}.tcard .chips2 button{border:1px solid #a07a3c;background:#fbf4e2;color:#2e1d0e;border-radius:999px;padding:4px 10px;font:14px 'IM Fell English',serif;cursor:pointer}.tcard .chips2 button:hover{background:#8e2a1c;color:#fff}
-.tcard .line2{font-size:14px;line-height:1.7}.tcard .line2 button{border:0;background:none;padding:0;color:#5a1a10;text-decoration:underline dotted;cursor:pointer;font:inherit}
-.tcard .pics{display:flex;gap:6px;flex-wrap:wrap}.tcard .pics a img{width:64px;height:64px;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3);transform:rotate(-2deg)}
-.tcard a{color:#5a1a10}.tcard .more{display:inline-block;margin-top:10px;font:15px Literata,serif}
-.tnote{font-size:14px;color:var(--ink2);margin:10px 0 0}
+.tog2{position:absolute;left:50%;transform:translateX(-50%);bottom:-34px;min-width:44px;height:30px;padding:0 12px;border-radius:999px;border:1.5px solid #8e2a1c;background:#8e2a1c;color:#fbf3de;font:600 15px Literata,serif;cursor:pointer;box-shadow:0 4px 10px -4px rgba(0,0,0,.5);white-space:nowrap;transition:background .2s}
+.tog2.open{background:#fbf3de;color:#8e2a1c}
+.tog2:hover{filter:brightness(1.1)}
+.ftree.trace .tn:not(.gone){opacity:.25}.ftree.trace .tn.lit{opacity:1}.ftree.trace .vine{opacity:.12}.ftree.trace .vine.lit{opacity:1;stroke:#8e2a1c;stroke-width:5.5}.ftree.trace .leaf{opacity:.15}.ftree.trace .leaf.lit{opacity:1}
+.tp.sel .cam{transform:scale(1.1);box-shadow:0 0 0 3px #f6edd6,0 0 0 6px #c9a24a,0 0 0 8px #8e2a1c,0 0 36px 12px rgba(201,162,74,.85)}
+.grow{position:absolute;left:34px;width:110px;text-align:center;color:#6b4a26;transition:opacity .4s}
+.grow svg{display:block;margin:0 auto}.grow b{display:block;font:400 34px 'IM Fell English SC',serif;color:#8e2a1c;line-height:1}.grow span{display:block;font:italic 15px/1.15 'IM Fell English',serif;margin-top:3px}
+.cart{position:absolute;text-align:center;color:#3a2614;transform:translateX(-50%);transition:left .6s}
+.cart h3{font:400 46px/1 'IM Fell English SC',serif;margin:0;color:#5a1a10}.cart .bn{font:500 26px 'Noto Serif Bengali',serif;color:#8e2a1c;display:block;margin:6px 0}.cart p{margin:2px 0 0;font:italic 19px 'IM Fell English',serif}
+.tcard{position:sticky;top:76px;background:#f4ead2;color:#2e1d0e;border:1px solid #a07a3c;border-radius:4px;padding:22px 22px 18px;box-shadow:0 0 0 6px #f4ead2,0 0 0 7.5px #8e2a1c,0 18px 34px -22px rgba(0,0,0,.6);font-family:'IM Fell English',serif;max-height:calc(100vh - 96px);overflow:auto}
+.tcard.flash{animation:flash .5s ease}@keyframes flash{from{transform:translateY(8px);opacity:.4}}
+.tcard .hd{display:flex;gap:18px;align-items:center}
+.tcard .cam{width:118px;height:146px;flex:none}
+.tcard h3{font:400 30px/1.08 'IM Fell English SC',serif;margin:0;color:#5a1a10}.tcard .rel{font:italic 21px 'IM Fell English',serif;color:#8e2a1c;margin:4px 0 0}.tcard .gen{font:15px Literata,serif;color:#6b4a26;margin-top:6px}
+.tcard p.d{font-size:20px;line-height:1.45;margin:16px 0 12px}
+.tcard h4{font:400 18px 'IM Fell English SC',serif;color:#6b4a26;margin:14px 0 8px;border-top:1px solid rgba(160,122,60,.5);padding-top:10px}
+.tcard .chips2{display:flex;flex-wrap:wrap;gap:8px}.tcard .chips2 button{border:1.5px solid #a07a3c;background:#fbf4e2;color:#2e1d0e;border-radius:999px;padding:7px 14px;font:17px 'IM Fell English',serif;cursor:pointer}.tcard .chips2 button:hover{background:#8e2a1c;color:#fff}
+.tcard .line2{font-size:17px;line-height:1.8}.tcard .line2 button{border:0;background:none;padding:0;color:#5a1a10;text-decoration:underline dotted;cursor:pointer;font:inherit}
+.tcard .pics{display:flex;gap:8px;flex-wrap:wrap}.tcard .pics a img{width:86px;height:86px;object-fit:cover;border:4px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.3);transform:rotate(-2deg)}
+.tcard a{color:#5a1a10}.tcard .more{display:inline-block;margin-top:12px;font:16px Literata,serif}
+.tnote{font-size:15px;color:var(--ink2);margin:10px 0 0}
 </style>
 <section class="band fam" id="family" style="background:var(--bg)"><div class="wrap">
 <div class="sec-h"><div><p class="kicker">The family tree</p><h2>Eleven generations of the Guha Roys of Srirampur</h2></div><p>From Roy Jeevban, the first name in Chira Ranjan’s own ancestry tree, to the great-grandchildren of his sisters: the whole household of the Purba Hissa, his father’s brothers and their lines, and those who lived alongside them. Below the tree, the people of the story.</p></div>
 <div class="treebox">
-<div class="tbar"><button type="button" id="tplay">▶ Watch the family grow</button><label class="tsel">Find someone <select id="tpick" aria-label="Find someone"></select></label><span class="tz"><button type="button" id="tzo" aria-label="Zoom out">−</button><button type="button" id="tfit">See it all</button><button type="button" id="tzi" aria-label="Zoom in">+</button></span></div>
+<div class="tbar"><button type="button" id="tplay">▶ Grow the whole tree</button><label class="tsel">Find someone <select id="tpick" aria-label="Find someone"></select></label><span class="tz"><button type="button" id="tzo" aria-label="Zoom out">−</button><button type="button" id="tfit">See it all</button><button type="button" id="tzi" aria-label="Zoom in">+</button></span></div>
 <div class="tgrid"><div class="tview" id="tview"><div class="tsizer" id="tsizer"><div class="ftree" id="ftree"></div></div></div>
 <aside class="tcard" id="tcard" aria-live="polite"></aside></div>
-<p class="tnote">Tap any portrait to follow that person’s line and read what we know of them. Faces drawn as engravings are ancestors of whom no photograph survives; a “?” is a name still to come.</p>
+<p class="tnote">Tap a portrait to read about that person and light up their line. Tap “＋ more” under a family to grow that branch. A “?” is a name still to come.</p>
 </div>
 <div class="cols"><ol class="line" id="line" hidden></ol><div><div class="pchips" id="pchips" role="tablist" aria-label="People"></div><div class="pcard" id="pcard" role="tabpanel" aria-live="polite"></div></div></div>
 </div></section>
@@ -1546,82 +1550,96 @@ const T={p:[P('Roy Jeevban Guha Roy','7 generations back',{d:'The first name in 
  ]}]}]}]}]}]};
 const SIDE={p:[P('Chandra Mohan Sur Roy','his Dadu',{d:'Chira Ranjan’s mother’s father. Gotra on his mother’s side, Bashyaba.',l:'appendix-a-the-family'}),P('Suhasini Sur Roy','his Dida',{d:'Chira Ranjan’s mother’s mother.',l:'appendix-a-the-family'})]};
 
-const FEM=/^(Nandita Guha Roy|Tania \(Nina\) Majumdar|Anishka \(Misha\)|Shahana Ray|Diya|Addya|Swati Dutta|Anwesha Bohler|Srila \(Bonnie\) Debray|Sreemoyee \(Ronnie\) Chakraborty|A daughter|Nandamukhi|Hari Priya|Annapurna|Uma Sundari|Annada Sundari|Bara Jethima|Amiya|Maya|Monica|Mishti|Nandita|Nupur|Nina|Harsha|Ella|Kakima|Suhasini Sur Roy|A sister)$/;
-const KW={'Amiya|his mother':/Amiya, (his|Chira Ranjan[’']s) mother|Thakurma|white sari/i,'Amiya|his granddaughter':/Ella and Amiya|daughters/i,'Chira Ranjan Guha Roy|b. 1937':/Chira Ranjan/,'Josh|his son':/Josh/,'Ella|his granddaughter':/Ella/,'Monica|his wife':/Monica/,'Maya|his Didi':/Maya/,'Mishti|his daughter':/Mishti/,'Harsha|his granddaughter':/Harsha/,'Abheek|his grandson':/Abheek/,'Tania (Nina) Majumdar|his niece':/Nina/,'Nandita Guha Roy|his wife':/Nandita/,'Indranil|her husband':/Indranil/,'Nupur|his youngest sister':/Nupur/,'Anil Ray|her husband':/Anil Ray/};
+
+const FEM=/^(Nandita Guha Roy|Tania \(Nina\) Majumdar|Anishka \(Misha\)|Shahana Ray|Diya|Addya|Swati Dutta|Anwesha Bohler|Srila \(Bonnie\) Debray|Sreemoyee \(Ronnie\) Chakraborty|A daughter|Maheswari|Nandamukhi|Hari Priya|Annapurna|Uma Sundari|Annada Sundari|Bara Jethima|Amiya|Maya|Monica|Mishti|Nandita|Nupur|Nina|Harsha|Ella|Kakima|Suhasini Sur Roy|A sister)$/;
+const KW={'Amiya|his mother':/Amiya, (his|Chira Ranjan[’']s) mother|Thakurma|white sari/i,'Amiya|his granddaughter':/Ella and Amiya|daughters/i,'Chira Ranjan Guha Roy|b. 1937':/Chira Ranjan/,'Josh|his son':/Josh/,'Ella|his granddaughter':/Ella/,'Monica|his wife':/Monica/,'Maya|his Didi':/Maya/,'Mishti|his daughter':/Mishti/,'Harsha|his granddaughter':/Harsha/,'Abheek|his grandson':/Abheek/,'Tania (Nina) Majumdar|his niece':/Nina/,'Nandita Guha Roy|his wife':/Nandita/,'Indranil|her husband':/Indranil/,'Nupur|his youngest sister':/Nupur/,'Anil Ray|her husband':/Anil Ray/,'Mihir Guha Roy|his brother':/Mihir/};
 const ROM=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI'];
-const GL=['','The first name','','','','His great-grandparents','His grandparents','His father and uncles','Chira Ranjan’s generation','His children','His grandchildren','Great-grandchildren'];
-const PW=108,GAP=20,ROW=196,LEFT=150,TOP=150;
-const width=n=>n.p.length*PW+(n.p.length-1)*16;
-const span=n=>{n.w=width(n);n.sw=n.kids&&n.kids.length?Math.max(n.w,n.kids.reduce((a,k)=>a+span(k),0)+GAP*(n.kids.length-1)):n.w;return n.sw};
-span(T);
-const all=[];const place=(n,x0,g,parent)=>{n.g=g;n.parent=parent;n.x=x0+n.sw/2;n.y=TOP+(g-1)*ROW;all.push(n);if(n.kids){const kw=n.kids.reduce((a,k)=>a+k.sw,0)+GAP*(n.kids.length-1);let c=x0+(n.sw-kw)/2;n.kids.forEach(k=>{place(k,c,g+1,n);c+=k.sw+GAP})}};
-place(T,LEFT,1,null);
-const R=all.find(n=>n.id=='rohini');const K=R.parent;SIDE.g=6;SIDE.side=1;SIDE.w=width(SIDE);SIDE.x=Math.max(K.x+K.w/2+SIDE.w/2+70,R.x+PW/2);SIDE.y=TOP+5*ROW;all.push(SIDE);
-const W=Math.max(...all.map(n=>n.x+n.w/2))+90,H=TOP+11*ROW+40;
+const GL=['','The first name','','','','Great-grandparents','Grandparents','His father and uncles','Chira Ranjan’s generation','His children','Grandchildren','Great-grandchildren'];
+const PW=150,KN=26,GAP=26,ROW=300,LEFT=176,TOP=210;
+/* flatten, with parents and generations */
+const all=[];const walk=(n,g,parent)=>{n.g=g;n.parent=parent;n.idx=all.length;all.push(n);(n.kids||[]).forEach(k=>walk(k,g+1,n))};walk(T,1,null);
+const R=all.find(n=>n.id=='rohini'),CR=all.find(n=>n.id=='cr'),K=R.parent;
+SIDE.g=6;SIDE.side=1;SIDE.idx=all.length;all.push(SIDE);
+/* what is open at first: the main line, his parents' children, and his own family */
+const OPEN=new Set([T,...all.filter(n=>n.g<6&&n.kids),K,R,CR,...(CR.kids||[])]);
+const width=n=>n.p.length*PW+(n.p.length-1)*KN;
+const vis=n=>OPEN.has(n)?(n.kids||[]):[];
+const desc=n=>(n.kids||[]).reduce((a,k)=>a+k.p.length+desc(k),0);
+let W=0,H=0;
+const layout=()=>{const span=n=>{n.w=width(n);const ks=vis(n);n.sw=ks.length?Math.max(n.w,ks.reduce((a,k)=>a+span(k),0)+GAP*(ks.length-1)):n.w;return n.sw};span(T);
+ all.forEach(n=>n.shown=false);
+ const place=(n,x0)=>{n.shown=true;n.x=x0+n.sw/2;n.y=TOP+(n.g-1)*ROW;const ks=vis(n);if(ks.length){const kw=ks.reduce((a,k)=>a+k.sw,0)+GAP*(ks.length-1);let c=x0+(n.sw-kw)/2;ks.forEach(k=>{place(k,c);c+=k.sw+GAP})}};
+ place(T,LEFT);
+ SIDE.shown=true;SIDE.w=width(SIDE);SIDE.x=Math.max(K.x+K.w/2+SIDE.w/2+90,R.x+PW/2);SIDE.y=TOP+5*ROW;
+ const shown=all.filter(n=>n.shown);W=Math.max(...shown.map(n=>n.x+n.w/2))+120;const gmax=Math.max(...shown.map(n=>n.g));H=TOP+(gmax-1)*ROW+260;
+ all.forEach(n=>{if(!n.shown){let a=n.parent;while(a&&!a.shown)a=a.parent;n.x=a?a.x:n.x;n.y=a?a.y:n.y}})};
 const tree=document.getElementById('ftree'),view=document.getElementById('tview'),sizer=document.getElementById('tsizer');
-/* portraits: a photograph if we have one, else an engraved silhouette */
 const sil=f=>`<svg viewBox="0 0 70 86" aria-hidden="true"><defs><pattern id="hx${f?'f':'m'}" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V3" stroke="#6b4a26" stroke-width=".9" opacity=".55"/></pattern></defs><rect width="70" height="86" fill="#e8d9b4"/>`+(f?`<path d="M35 18c-9 0-15 7-15 16 0 5 2 9 4 12-8 3-15 10-17 22-1 6 2 18 2 18h52s3-12 2-18c-2-12-9-19-17-22 2-3 4-7 4-12 0-9-6-16-15-16z" fill="url(#hxf)" stroke="#6b4a26" stroke-width="1.2"/><path d="M21 33c2-12 26-12 28 0 3-11-3-19-14-19s-17 8-14 19z" fill="#6b4a26" opacity=".55"/>`:`<path d="M35 20c-8 0-13 6-13 14 0 6 3 10 6 12-10 3-18 10-20 22-1 6 1 18 1 18h52s2-12 1-18c-2-12-10-19-20-22 3-2 6-6 6-12 0-8-5-14-13-14z" fill="url(#hxm)" stroke="#6b4a26" stroke-width="1.2"/><path d="M23 30c1-9 23-10 24 0 1-8-4-13-12-13s-13 5-12 13z" fill="#6b4a26" opacity=".6"/>`)+`</svg>`;
-const cam=(p)=>{const im=p.im&&IM[p.im[0]];if(im&&!/^\{\{/.test(im))return `<span class="cam"><img src="${im}" alt="" style="object-position:${p.im[1]}% ${p.im[2]}%;transform:scale(${p.im[3]});transform-origin:${p.im[1]}% ${p.im[2]}%" loading="lazy"></span>`;if(p.tbc)return `<span class="cam"><b>?</b></span>`;return `<span class="cam">${sil(FEM.test(p.n)||/wife|mother|sister|Thakuma|Dida|daughter|niece/.test(p.r))}</span>`};
-/* a bezier helper, for leaves along the branches */
+const cam=p=>{const im=p.im&&IM[p.im[0]];if(im&&!/^\{\{/.test(im))return `<span class="cam"><img src="${im}" alt="" style="object-position:${p.im[1]}% ${p.im[2]}%;transform:scale(${p.im[3]});transform-origin:${p.im[1]}% ${p.im[2]}%" loading="lazy"></span>`;if(p.tbc)return `<span class="cam"><b>?</b></span>`;return `<span class="cam">${sil(FEM.test(p.n)||/wife|mother|sister|Thakuma|Dida|daughter|niece/.test(p.r))}</span>`};
 const bz=(a,b,c,d,t)=>{const u=1-t;return u*u*u*a+3*u*u*t*b+3*u*t*t*c+t*t*t*d};
-const leaf=(x,y,ang,cls,d)=>`<path class="leaf ${cls}" d="M0 0 C4 -5 11 -5 14 0 C11 5 4 5 0 0Z" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${ang.toFixed(0)})" style="--d:${d}"/>`;
-let links='',nodes='',rows='',deco='';const PEOPLE=[];
-for(let g=1;g<=11;g++){const y=TOP+(g-1)*ROW;rows+=`<div class="grow" style="top:${y+12}px"><svg width="70" height="16" viewBox="0 0 70 16" aria-hidden="true"><path d="M2 8 H24 M46 8 H68" stroke="#a07a3c"/><path d="M35 2 L41 8 L35 14 L29 8Z" fill="#8e2a1c"/></svg><b>${ROM[g]}</b><span>${GL[g]}</span></div>`}
-/* banyan behind the founders, and alpona corners */
-{const cx=T.x;let b=`<g opacity=".08" fill="#3e2a12" stroke="#3e2a12">`;[[0,0,170],[-120,40,120],[120,40,120],[-210,90,90],[210,90,90],[-60,-50,110],[70,-45,110]].forEach(([dx,dy,r])=>b+=`<circle cx="${cx+dx}" cy="${TOP-30+dy}" r="${r}" stroke="none"/>`);b+=`<path d="M${cx-26} ${TOP+520} C${cx-20} ${TOP+300} ${cx-30} ${TOP+180} ${cx-6} ${TOP+60} L${cx+8} ${TOP+60} C${cx+30} ${TOP+180} ${cx+20} ${TOP+300} ${cx+28} ${TOP+520}Z" stroke="none"/>`;
- for(let i=0;i<18;i++){const x=cx-240+i*28+(i%3)*6;b+=`<path d="M${x} ${TOP+60+(i%4)*12} C${x+4} ${TOP+200} ${x-3} ${TOP+330} ${x+2} ${TOP+430+(i%5)*20}" fill="none" stroke-width="1.6"/>`}b+='</g>';deco+=b;
- const corner=(x,y,r)=>`<g transform="translate(${x} ${y}) rotate(${r})" fill="none" stroke="#8e2a1c" stroke-width="1.6" opacity=".8"><circle r="10"/><circle r="4" fill="#8e2a1c"/>${[0,45,90].map(a=>`<path d="M0 0 C10 -26 34 -26 44 0" transform="rotate(${a})"/>`).join('')}<path d="M14 14 C28 6 40 18 30 30 C20 40 8 28 14 14Z" fill="#8e2a1c" opacity=".2"/></g>`;
- deco+=corner(44,44,0)+corner(W-44,44,90)+corner(W-44,H-44,180)+corner(44,H-44,270)}
-all.forEach((n,ni)=>{n.idx=ni;const d=((n.g-1)*.26).toFixed(2)+'s';
- let x1,y1,x2,y2,dot='';
- if(n.parent&&!n.extra){x1=n.parent.x;y1=n.parent.y+126;x2=n.x;y2=n.y-8}
- else if(n.extra){x1=R.x+PW*.55;y1=R.y+44;x2=n.x;y2=n.y+44;dot=' dot'}
- else if(n.side){x1=n.x;y1=n.y+126;x2=R.x+PW*.55;y2=R.y-8;dot=' dot'}
- if(x1!=null){const m=(y1+y2)/2,c1=[x1,m],c2=[x2,m];links+=`<path class="vine${dot}" data-c="${ni}" d="M${x1} ${y1} C${c1[0]} ${c1[1]} ${c2[0]} ${c2[1]} ${x2} ${y2}" style="--d:${d}"/>`;
-  if(!dot)[.3,.62].forEach((t,k)=>{const x=bz(x1,c1[0],c2[0],x2,t),y=bz(y1,c1[1],c2[1],y2,t),xx=bz(x1,c1[0],c2[0],x2,t+.02),yy=bz(y1,c1[1],c2[1],y2,t+.02);const ang=Math.atan2(yy-y,xx-x)*180/Math.PI+(k?55:-55);links+=leaf(x,y,ang,'l'+ni,d)})}
- nodes+=`<div class="tn${n.me?' me':''}${n.side||n.extra?' side':''}" data-n="${ni}" style="left:${n.x}px;top:${n.y}px;--d:${d}">`+n.p.map((p,pi)=>{PEOPLE.push([ni,pi,p]);return (pi?'<span class="knot" aria-hidden="true">❦</span>':'')+`<button type="button" class="tp${p.tbc?' tbc':''}" data-n="${ni}" data-p="${pi}" aria-label="${p.n}, ${p.r}">${cam(p)}<span class="plq"><span class="nm">${p.n}</span><span class="rl">${p.r}</span></span></button>`}).join('')+`</div>`});
-const cart=`<div class="cart" style="left:${T.x}px;top:34px"><h3>The Guha Roys of Srirampur</h3><span class="bn">শ্রীরামপুরের গুহ রায়</span><p>Kashyapa gotra · settled at Srirampur, Noakhali, about 1600</p></div>`;
-tree.innerHTML=`<div class="parch"></div><svg class="deco" width="${W}" height="${H}" aria-hidden="true">${deco}<rect width="${W}" height="${H}" filter="url(#grain)" opacity=".9"/></svg><div class="frame"></div>`+rows+cart+`<svg class="links" width="${W}" height="${H}">${links}</svg>`+nodes;
-tree.style.width=W+'px';tree.style.height=H+'px';
-tree.querySelectorAll('path.vine').forEach(p=>p.style.setProperty('--len',Math.ceil((p.getTotalLength&&p.getTotalLength())||700)));
+/* build the people once */
+const PEOPLE=[];let nodesHTML='';
+all.forEach(n=>{const kc=(n.kids||[]).length;nodesHTML+=`<div class="tn${n==CR?' me':''}${n.side||n.extra?' side':''}" data-n="${n.idx}">`+n.p.map((p,pi)=>{PEOPLE.push([n.idx,pi,p]);return (pi?'<span class="knot" aria-hidden="true">❦</span>':'')+`<button type="button" class="tp${p.tbc?' tbc':''}" data-n="${n.idx}" data-p="${pi}" aria-label="${p.n}, ${p.r}">${cam(p)}<span class="plq"><span class="nm">${p.n}</span><span class="rl">${p.r}</span></span></button>`}).join('')+(kc?`<button type="button" class="tog2" data-t="${n.idx}"></button>`:'')+`</div>`});
+tree.innerHTML=`<div class="parch"></div><svg class="deco" aria-hidden="true"></svg><div class="frame"></div><div class="rows"></div><div class="cart"><h3>The Guha Roys of Srirampur</h3><span class="bn">শ্রীরামপুরের গুহ রায়</span><p>Kashyapa gotra · settled at Srirampur, Noakhali, about 1600</p></div><svg class="links"></svg>`+nodesHTML;
+const nodeEl=n=>tree.querySelector(`.tn[data-n="${n.idx}"]`);
+let sc=1,drawn=new Set();
+const render=(animate,fresh)=>{layout();tree.style.width=W+'px';tree.style.height=H+'px';sizer.style.width=W*sc+'px';sizer.style.height=H*sc+'px';
+ tree.querySelector('.cart').style.left=T.x+'px';tree.querySelector('.cart').style.top='42px';
+ const gmax=Math.max(...all.filter(n=>n.shown).map(n=>n.g));let rows='';for(let g=1;g<=gmax;g++){const y=TOP+(g-1)*ROW;rows+=`<div class="grow" style="top:${y+18}px"><svg width="80" height="18" viewBox="0 0 80 18" aria-hidden="true"><path d="M2 9 H28 M52 9 H78" stroke="#a07a3c"/><path d="M40 2 L47 9 L40 16 L33 9Z" fill="#8e2a1c"/></svg><b>${ROM[g]}</b><span>${GL[g]}</span></div>`}tree.querySelector('.rows').innerHTML=rows;
+ const cx=T.x;let b=`<g opacity=".08" fill="#3e2a12">`;[[0,0,210],[-150,50,150],[150,50,150],[-260,110,110],[260,110,110],[-70,-60,130],[80,-55,130]].forEach(([dx,dy,r])=>b+=`<circle cx="${cx+dx}" cy="${TOP-40+dy}" r="${r}"/>`);b+=`<path d="M${cx-32} ${TOP+620} C${cx-24} ${TOP+360} ${cx-36} ${TOP+220} ${cx-8} ${TOP+70} L${cx+10} ${TOP+70} C${cx+36} ${TOP+220} ${cx+24} ${TOP+360} ${cx+34} ${TOP+620}Z"/>`;for(let i=0;i<18;i++){const x=cx-290+i*34+(i%3)*6;b+=`<path d="M${x} ${TOP+70+(i%4)*14} C${x+5} ${TOP+240} ${x-4} ${TOP+400} ${x+2} ${TOP+520+(i%5)*24}" fill="none" stroke="#3e2a12" stroke-width="2"/>`}b+='</g>';
+ const corner=(x,y,r)=>`<g transform="translate(${x} ${y}) rotate(${r})" fill="none" stroke="#8e2a1c" stroke-width="2" opacity=".8"><circle r="12"/><circle r="5" fill="#8e2a1c"/>${[0,45,90].map(a=>`<path d="M0 0 C12 -32 42 -32 54 0" transform="rotate(${a})"/>`).join('')}<path d="M16 16 C34 7 48 22 36 36 C24 48 10 34 16 16Z" fill="#8e2a1c" opacity=".2"/></g>`;
+ const deco=tree.querySelector('svg.deco');deco.setAttribute('width',W);deco.setAttribute('height',H);deco.innerHTML=b+corner(50,50,0)+corner(W-50,50,90)+corner(W-50,H-50,180)+corner(50,H-50,270)+`<rect width="${W}" height="${H}" filter="url(#grain)" opacity=".9"/>`;
+ let links='';const now=new Set();
+ all.filter(n=>n.shown).forEach(n=>{let x1,y1,x2,y2,dot='';
+  if(n.parent&&!n.extra){x1=n.parent.x;y1=n.parent.y+224;x2=n.x;y2=n.y-10}else if(n.extra){x1=R.x+PW*.6;y1=R.y+60;x2=n.x;y2=n.y+60;dot=' dot'}else if(n.side){x1=n.x;y1=n.y+200;x2=R.x+PW*.6;y2=R.y-10;dot=' dot'}
+  if(x1==null)return;now.add(n.idx);const isNew=animate&&!drawn.has(n.idx)&&!dot;const d=fresh?((n.g-1)*.22).toFixed(2)+'s':'.25s';const m=(y1+y2)/2;
+  const len=Math.round(Math.hypot(x2-x1,y2-y1)*1.25+40);
+  links+=`<path class="vine${dot}${isNew?' new':''}" data-c="${n.idx}" d="M${x1} ${y1} C${x1} ${m} ${x2} ${m} ${x2} ${y2}" style="--len:${len};--d:${d}"/>`;
+  if(!dot)[.3,.64].forEach((t,k)=>{const x=bz(x1,x1,x2,x2,t),y=bz(y1,m,m,y2,t),xx=bz(x1,x1,x2,x2,t+.02),yy=bz(y1,m,m,y2,t+.02);const ang=Math.atan2(yy-y,xx-x)*180/Math.PI+(k?55:-55);links+=`<path class="leaf l${n.idx}${isNew?' new':''}" d="M0 0 C5 -7 15 -7 19 0 C15 7 5 7 0 0Z" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${ang.toFixed(0)})" style="--d:${d}"/>`})});
+ const svg=tree.querySelector('svg.links');svg.setAttribute('width',W);svg.setAttribute('height',H);svg.innerHTML=links;drawn=now;
+ all.forEach(n=>{const e=nodeEl(n);const was=!e.classList.contains('gone')&&e.dataset.placed;e.style.left=n.x+'px';e.style.top=n.y+'px';e.dataset.placed=1;
+  e.classList.toggle('gone',!n.shown);if(n.shown&&(!was||fresh)&&animate){e.classList.remove('enter');void e.offsetWidth;e.style.setProperty('--d',fresh?((n.g-1)*.22).toFixed(2)+'s':'.15s');e.classList.add('enter')}
+  const t=e.querySelector('.tog2');if(t){const op=OPEN.has(n);t.classList.toggle('open',op);t.textContent=op?'− fold':`＋ ${desc(n)} more`;t.setAttribute('aria-label',op?'Fold this branch':'Open this branch');t.style.display=n.shown?'':'none'}})};
 /* zoom and pan */
-let sc=1;const setZ=z=>{sc=Math.min(1.5,Math.max(.25,z));tree.style.transform=`scale(${sc})`;sizer.style.width=W*sc+'px';sizer.style.height=H*sc+'px'};
-const focus=n=>view.scrollTo({left:n.x*sc-view.clientWidth/2,top:n.y*sc-view.clientHeight/2.6,behavior:'smooth'});
+const setZ=z=>{sc=Math.min(1.4,Math.max(.25,z));tree.style.transform=`scale(${sc})`;sizer.style.width=W*sc+'px';sizer.style.height=H*sc+'px'};
+const focus=(n,inst)=>{view.style.scrollBehavior=inst?'auto':'';view.scrollTo({left:n.x*sc-view.clientWidth/2,top:n.y*sc-view.clientHeight/3})};
 const mid=()=>[(view.scrollLeft+view.clientWidth/2)/sc,(view.scrollTop+view.clientHeight/2)/sc];
-const zoomTo=z=>{const [cx,cy]=mid();setZ(z);view.scrollLeft=cx*sc-view.clientWidth/2;view.scrollTop=cy*sc-view.clientHeight/2};
-document.getElementById('tzi').onclick=()=>zoomTo(sc*1.25);document.getElementById('tzo').onclick=()=>zoomTo(sc/1.25);
-document.getElementById('tfit').onclick=()=>{setZ(Math.min(1,(view.clientWidth-8)/W,(view.clientHeight-8)/H*1.9));view.scrollTo({left:0,top:0})};
-let dr=null;view.addEventListener('pointerdown',e=>{if(e.target.closest('.tp')||e.pointerType!='mouse')return;dr=[e.clientX,e.clientY,view.scrollLeft,view.scrollTop];view.classList.add('drag')});
+const zoomTo=z=>{const [cx,cy]=mid();setZ(z);view.style.scrollBehavior='auto';view.scrollLeft=cx*sc-view.clientWidth/2;view.scrollTop=cy*sc-view.clientHeight/2;view.style.scrollBehavior=''};
+document.getElementById('tzi').onclick=()=>zoomTo(sc*1.2);document.getElementById('tzo').onclick=()=>zoomTo(sc/1.2);
+document.getElementById('tfit').onclick=()=>{setZ(Math.min(1,(view.clientWidth-10)/W));view.scrollTo({left:0,top:0})};
+let dr=null;view.addEventListener('pointerdown',e=>{if(e.target.closest('.tp,.tog2')||e.pointerType!='mouse')return;dr=[e.clientX,e.clientY,view.scrollLeft,view.scrollTop];view.classList.add('drag')});
 addEventListener('pointermove',e=>{if(!dr)return;view.scrollLeft=dr[2]-(e.clientX-dr[0]);view.scrollTop=dr[3]-(e.clientY-dr[1])});addEventListener('pointerup',()=>{dr=null;view.classList.remove('drag')});
-/* who is related to whom */
+/* relations */
 const card=document.getElementById('tcard'),pick=document.getElementById('tpick');
 const ref=(ni,pi)=>`${ni}.${pi}`;
-const parentsOf=(n,pi)=>{if(pi==0&&n.parent&&!n.extra)return n.parent.p.map((_,k)=>[n.parent.idx,k]);if(n.id=='rohini'&&pi==1)return SIDE.p.map((_,k)=>[SIDE.idx,k]);return []};
-const kidsOf=(n,pi)=>{if(n.side)return [[R.idx,1]];return (n.kids||[]).filter(k=>!k.extra).map(k=>[k.idx,0])};
+const parentsOf=(n,pi)=>{if(pi==0&&n.parent&&!n.extra)return n.parent.p.map((_,k)=>[n.parent.idx,k]);if(n==R&&pi==1)return SIDE.p.map((_,k)=>[SIDE.idx,k]);return []};
+const kidsOf=n=>n.side?[[R.idx,1]]:(n.kids||[]).filter(k=>!k.extra).map(k=>[k.idx,0]);
 const sibsOf=(n,pi)=>pi==0&&n.parent&&!n.extra?n.parent.kids.filter(k=>k!=n&&!k.extra).map(k=>[k.idx,0]):[];
-const lineOf=(n,pi)=>{const out=[];let a=pi==0?n.parent:(n.id=='rohini'?SIDE:null);while(a&&!a.side){out.unshift([a.idx,0]);a=a.parent}if(n.id=='rohini'&&pi==1)return SIDE.p.map((_,k)=>[SIDE.idx,k]);return out};
+const lineOf=(n,pi)=>{if(n==R&&pi==1)return SIDE.p.map((_,k)=>[SIDE.idx,k]);const out=[];let a=pi==0?n.parent:null;while(a&&!a.side){out.unshift([a.idx,0]);a=a.parent}return out};
 const nm=([ni,pi])=>all[ni].p[pi].n;
-const chip=([ni,pi])=>`<button type="button" data-go="${ref(ni,pi)}">${nm([ni,pi])}</button>`;
-const pics=p=>{const re=KW[p.n+'|'+p.r]||new RegExp(p.n.split(' ')[0]);return [...document.querySelectorAll('#bk figure.ph')].filter(f=>re.test((f.querySelector('figcaption')||{}).textContent||'')).slice(0,8).map(f=>`<a href="#${f.id}" title="${(f.querySelector('figcaption')||{}).textContent.replace(/"/g,'')}"><img src="${f.querySelector('img').getAttribute('src')}" alt="" loading="lazy"></a>`).join('')};
-const sel=(ni,pi,move)=>{const n=all[ni],p=n.p[pi];const lit=new Set();let a=n;while(a){lit.add(a);a=a.parent}const down=x=>{lit.add(x);(x.kids||[]).forEach(down)};down(n);if(n.extra||n.side)lit.add(R);if(n.id=='rohini'&&pi==1)lit.add(SIDE);
+const chip=r=>`<button type="button" data-go="${ref(...r)}">${nm(r)}</button>`;
+const pics=p=>{const re=KW[p.n+'|'+p.r]||new RegExp(p.n.split(' ')[0].replace(/[()]/g,''));return [...document.querySelectorAll('#bk figure.ph')].filter(f=>re.test((f.querySelector('figcaption')||{}).textContent||'')).slice(0,8).map(f=>`<a href="#${f.id}"><img src="${f.querySelector('img').getAttribute('src')}" alt="" loading="lazy"></a>`).join('')};
+const reveal=n=>{let a=n.parent,ch=false;while(a){if(!OPEN.has(a)){OPEN.add(a);ch=true}a=a.parent}return ch};
+const sel=(ni,pi,move)=>{const n=all[ni],p=n.p[pi];if(reveal(n))render(true,false);
+ const lit=new Set();let a=n;while(a){lit.add(a);a=a.parent}const down=x=>{lit.add(x);(x.kids||[]).forEach(down)};down(n);if(n.extra||n.side)lit.add(R);if(n==R&&pi==1)lit.add(SIDE);
  tree.classList.add('trace');tree.querySelectorAll('.tn').forEach(e=>e.classList.toggle('lit',lit.has(all[+e.dataset.n])));tree.querySelectorAll('.tp').forEach(e=>e.classList.toggle('sel',+e.dataset.n==ni&&+e.dataset.p==pi));
- tree.querySelectorAll('.vine').forEach(e=>{const m=all[+e.dataset.c];e.classList.toggle('lit',lit.has(m)&&(m.extra||m.side?true:lit.has(m.parent)))});tree.querySelectorAll('.leaf').forEach(e=>{const m=all[+e.getAttribute('class').match(/l(\d+)/)[1]];e.classList.toggle('lit',lit.has(m)&&lit.has(m.parent))});
- const sp=n.p.length>1?n.p.map((_,k)=>[ni,k]).filter(([,k])=>k!=pi):[];const par=parentsOf(n,pi),kids=kidsOf(n,pi),sib=sibsOf(n,pi),line=lineOf(n,pi),ph=pics(p);
+ tree.querySelectorAll('.vine').forEach(e=>{const m=all[+e.dataset.c];e.classList.toggle('lit',lit.has(m)&&(m.extra||m.side||lit.has(m.parent)))});tree.querySelectorAll('.leaf').forEach(e=>{const m=all[+e.getAttribute('class').match(/l(\d+)/)[1]];e.classList.toggle('lit',lit.has(m)&&lit.has(m.parent))});
+ const sp=n.p.length>1?n.p.map((_,k)=>[ni,k]).filter(([,k])=>k!=pi):[];const par=parentsOf(n,pi),kids=kidsOf(n),sib=sibsOf(n,pi),line=lineOf(n,pi),ph=pics(p);
  card.innerHTML=`<div class="hd">${cam(p)}<div><h3>${p.n}</h3><p class="rel">${p.r}</p><p class="gen">Generation ${ROM[n.g]||''}${n.side?' · his mother’s family':''}</p></div></div><p class="d">${p.d||'We know only the name so far.'}</p>`+
   (line.length?`<h4>The line</h4><div class="line2">${line.map(r=>`<button type="button" data-go="${ref(...r)}">${nm(r)}</button>`).join(' › ')} › <b>${p.n}</b></div>`:'')+
   (par.length?`<h4>Parents</h4><div class="chips2">${par.map(chip).join('')}</div>`:'')+(sp.length?`<h4>Married to</h4><div class="chips2">${sp.map(chip).join('')}</div>`:'')+
-  (sib.length?`<h4>Brothers and sisters</h4><div class="chips2">${sib.map(chip).join('')}</div>`:'')+(kids.length&&pi<2?`<h4>Children</h4><div class="chips2">${kids.map(chip).join('')}</div>`:'')+
+  (sib.length?`<h4>Brothers and sisters</h4><div class="chips2">${sib.map(chip).join('')}</div>`:'')+(kids.length?`<h4>Children</h4><div class="chips2">${kids.map(chip).join('')}</div>`:'')+
   (ph?`<h4>In the photographs</h4><div class="pics">${ph}</div>`:'')+(p.l?`<a class="more" href="#${p.l}">Read about this in the book →</a>`:'')+` <a class="more" href="#" data-clear>Show everyone</a>`;
- pick.value=ref(ni,pi);if(move)focus(n)};
-pick.innerHTML='<option value="">Choose a name…</option>'+PEOPLE.filter(x=>!x[2].tbc||!/^His family|^A sister/.test(x[2].n)).map(([ni,pi,p])=>`<option value="${ni}.${pi}">${p.n} · ${p.r}</option>`).join('');
-const intro=()=>{card.innerHTML=`<div class="hd">${cam(all.find(n=>n.id=='cr').p[0])}<div><h3>The family tree</h3><p class="rel">Eleven generations, one household</p></div></div><p class="d">Tap any portrait to follow that person’s line, from Roy Jeevban to the youngest, and to read what the family remembers of them. The gilded frame is Chira Ranjan.</p><p class="d" style="font-size:15px">Faces drawn as engravings are ancestors of whom no photograph survives.</p>`};
+ card.classList.remove('flash');void card.offsetWidth;card.classList.add('flash');pick.value=ref(ni,pi);if(move)setTimeout(()=>focus(n),reveal(n)?650:0)};
+pick.innerHTML='<option value="">Choose a name…</option>'+PEOPLE.filter(x=>!/^His family|^A sister$/.test(x[2].n)).map(([ni,pi,p])=>`<option value="${ni}.${pi}">${p.n} · ${p.r}</option>`).join('');
+const intro=()=>{card.innerHTML=`<div class="hd">${cam(CR.p[0])}<div><h3>The family tree</h3><p class="rel">Eleven generations, one household</p></div></div><p class="d">Tap any portrait to read about that person and follow their line. Tap <b>＋ more</b> under a family to grow that branch, and <b>− fold</b> to tuck it away.</p><p class="d" style="font-size:17px">The gilded frame is Chira Ranjan. Faces drawn as engravings are ancestors of whom no photograph survives.</p>`};
 const clear=()=>{tree.classList.remove('trace');tree.querySelectorAll('.lit,.sel').forEach(e=>e.classList.remove('lit','sel'));pick.value='';intro()};
-tree.addEventListener('click',e=>{const b=e.target.closest('.tp');if(b)sel(+b.dataset.n,+b.dataset.p,false)});
+tree.addEventListener('click',e=>{const t=e.target.closest('.tog2');if(t){const n=all[+t.dataset.t];if(OPEN.has(n)){const fold=x=>{OPEN.delete(x);(x.kids||[]).forEach(fold)};fold(n)}else OPEN.add(n);clear();render(true,false);setTimeout(()=>focus(n),80);return}const b=e.target.closest('.tp');if(b)sel(+b.dataset.n,+b.dataset.p,false)});
 card.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g){const [a,b]=g.dataset.go.split('.');sel(+a,+b,true)}if(e.target.closest('[data-clear]')){e.preventDefault();clear()}});
 pick.onchange=()=>{if(!pick.value)return clear();const [a,b]=pick.value.split('.');sel(+a,+b,true)};
-const play=()=>{clear();tree.classList.remove('play');void tree.offsetWidth;tree.classList.add('play');view.scrollTo({left:Math.max(0,T.x*sc-view.clientWidth/2),top:0});let t=0;const step=()=>{t++;if(t>11)return;const tgt=t<8?T:all.find(n=>n.id=='cr');view.scrollTo({left:Math.max(0,tgt.x*sc-view.clientWidth/2),top:Math.max(0,(TOP+(t-1)*ROW)*sc-view.clientHeight/3),behavior:'smooth'});setTimeout(step,360)};setTimeout(step,250)};
-document.getElementById('tplay').onclick=play;intro();
-let first=true;const onView=()=>{if(document.body.dataset.view=='family'&&first){first=false;setZ(Math.max(.55,Math.min(.8,(view.clientWidth-8)/W)));tree.classList.add('play');view.scrollTo({left:Math.max(0,T.x*sc-view.clientWidth/2),top:0})}};
+document.getElementById('tplay').onclick=()=>{clear();all.forEach(n=>{if(n.kids&&n.kids.length)OPEN.add(n)});drawn=new Set();render(true,true);setZ(Math.min(1,Math.max(.45,(view.clientWidth-10)/W)));view.scrollTo({left:Math.max(0,T.x*sc-view.clientWidth/2),top:0});let t=0;const step=()=>{t++;if(t>11)return;view.scrollTo({left:Math.max(0,(t<7?T:R).x*sc-view.clientWidth/2),top:Math.max(0,(TOP+(t-1)*ROW)*sc-view.clientHeight/3)});setTimeout(step,420)};setTimeout(step,300)};
+intro();
+let first=true;const onView=()=>{if(document.body.dataset.view=='family'&&first){first=false;setZ(view.clientWidth<700?.7:1);render(true,true);setTimeout(()=>focus(CR,true),40);view.scrollTop=0}};
 addEventListener('hashchange',()=>setTimeout(onView,30));setTimeout(onView,60);
 }
 </script>
