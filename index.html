@@ -1407,10 +1407,10 @@ $('#tiles').innerHTML=VIEWS.map((v,i)=>{let art='';
 const bk=$('#bk');const chaps=[];let cur=null;
 [...bk.childNodes].forEach(n=>{if(n.nodeType==1&&n.tagName=='H2'||!cur){cur=document.createElement('div');cur.className='chap';chaps.push(cur)}cur.appendChild(n)});
 chaps.forEach(c=>bk.appendChild(c));
-const ctitle=c=>{const h=c.querySelector('h2,h3');return h?h.textContent.replace(/\s+/g,' ').trim():'Beginning'};
+const ctitle=c=>{const h=c.querySelector('h2,h3');if(!h)return 'Beginning';const sm=h.querySelector('small');const t=[...h.childNodes].filter(n=>n!=sm).map(n=>n.textContent).join('').replace(/\s+/g,' ').trim();return sm?sm.textContent.trim()+': '+t:t};
 const sel=document.createElement('select');sel.className='csel';sel.setAttribute('aria-label','Choose a chapter');sel.innerHTML=chaps.map((c,i)=>`<option value="${i}">${ctitle(c)}</option>`).join('');bk.before(sel);
 sel.onchange=()=>{location.hash=(chaps[+sel.value].querySelector('h2,h3')||{}).id||'book'};
-chaps.forEach((c,i)=>{const b=document.createElement('div');b.className='cbar';b.innerHTML=`<button type="button" data-go="${i-1}" ${i?'':'disabled'}>← Previous</button><span class="where">${i+1} of ${chaps.length}</span><button type="button" data-go="${i+1}" ${i<chaps.length-1?'':'disabled'}>Next: ${i<chaps.length-1?ctitle(chaps[i+1]).replace(/^Chapter \d+ — /,'').slice(0,40):''} →</button>`;c.appendChild(b)});
+chaps.forEach((c,i)=>{const b=document.createElement('div');b.className='cbar';b.innerHTML=`<button type="button" data-go="${i-1}" ${i?'':'disabled'}>← Previous</button><span class="where">${i+1} of ${chaps.length}</span><button type="button" data-go="${i+1}" ${i<chaps.length-1?'':'disabled'}>Next: ${i<chaps.length-1?ctitle(chaps[i+1]).replace(/^Chapter \d+: /,'').slice(0,40):''} →</button>`;c.appendChild(b)});
 bk.addEventListener('click',e=>{const b=e.target.closest('.cbar button');if(b&&!b.disabled){const c=chaps[+b.dataset.go];location.hash=(c.querySelector('h2,h3')||{}).id||'book'}});
 const openChap=c=>{chaps.forEach(x=>x.classList.toggle('on',x==c));const i=chaps.indexOf(c);sel.value=i;const hid=new Set($$('h2[id],h3[id]',c).map(h=>h.id));$$('.toc a').forEach(a=>a.classList.toggle('on',hid.has(a.getAttribute('href').slice(1))))};
 /* history notes: tap to open */
