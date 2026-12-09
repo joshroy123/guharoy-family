@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Guha Roys of Srirampur</title>
+<meta name="claude:search" content="A family history website for the Guha Roys of Srirampur in Noakhali, East Bengal. It holds a full memoir told in the father's own voice, with family photographs, illustrated sketches of the village, an animated journey map and an eight-generation family tree. It reads like an illustrated family album and a published book, with links to archives and films.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Noto+Serif+Bengali:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: tender and literary, a family keepsake; every fact Chira Ranjan's or sourced.
+   IDEA: a bound family album, white like a laal-paar sari, its red border running through the book.
+   PICTURE: Srirampur at dusk: the khal, a donga, betel-nut palms, the atchala, fireflies.
+   COLOUR and TYPE: river teal at night, sari white, sindoor red; Fraunces titles, Literata text.
+   LAYOUT: full-bleed scene, then village sketches, journey map, family, the book, archive. */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf8,#0d1a1e);--bg2:light-dark(#f1f3ef,#13242a);--ink:light-dark(#1c2124,#e8ece9);--ink2:light-dark(#4d575b,#a9b7b9);--red:light-dark(#b2261c,#ec6a5c);--river:light-dark(#0f4650,#86c9cc);--deep:#0b2a31;--line:light-dark(#d9ddd6,#2a3f45);--wash:light-dark(#e6efe9,#183038);--ochre:light-dark(#c9a46a,#8a6f45);--leaf:light-dark(#4f7340,#7fa66a);--leaf2:light-dark(#355a2e,#5f8a4f);--mud:light-dark(#c8ab84,#7d6a52);--thatch:light-dark(#b58b4c,#8b6a3a);--tin:light-dark(#8a989c,#66767a);--water:light-dark(#9ec4c6,#2c5a62)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Literata,Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0 0 .5em}
+a{color:var(--river)}
+.band{padding:clamp(36px,6vw,88px) max(5vw,18px)}.wrap{max-width:1240px;margin:0 auto}
+.kicker{font:600 14px/1.3 Literata,serif;color:var(--red);margin:0 0 10px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--red);color:#fff;text-decoration:none;font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:3px solid var(--red)}
+.top .in{max-width:1240px;margin:0 auto;display:flex;gap:18px;align-items:center;padding:8px max(5vw,18px)}
+.brand{font:600 18px Fraunces,serif;text-decoration:none;color:var(--ink);white-space:nowrap}.brand span{font-family:'Noto Serif Bengali',serif;color:var(--red);font-size:15px;margin-left:8px}
+.nav{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}.nav a{flex:none;padding:10px 12px;border-radius:8px;color:var(--ink2);text-decoration:none;font-size:15px}.nav a:hover,.nav a:focus-visible{background:var(--bg2);color:var(--ink)}
+#prog{position:absolute;left:0;bottom:-3px;height:3px;background:var(--river);width:0}
+@media(max-width:640px){.brand span{display:none}.top .in{gap:8px}}
+</style>
+<header class="top"><div class="in"><a class="brand" href="#home">The Guha Roys<span>শ্রীরামপুর</span></a>
+<nav class="nav" aria-label="Sections"><a href="#village">The village</a><a href="#life">Village life</a><a href="#journey">The journey</a><a href="#family">The people</a><a href="#book">The book</a><a href="#words">Words</a><a href="#archive">Archive</a></nav></div><div id="prog"></div></header>
+
+<style>
+.hero{position:relative;height:clamp(540px,88vh,860px);background:var(--deep);overflow:hidden;color:#f4efe6}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .copy{position:absolute;left:max(5vw,18px);right:max(5vw,18px);bottom:clamp(28px,7vh,72px);max-width:760px}
+.hero h1{font-size:clamp(40px,6.4vw,76px);color:#fbf6ec;margin:0 0 14px;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero p{font-size:clamp(17px,1.7vw,20px);max-width:620px;margin:0 0 22px;color:#e9e2d4;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+.hero .bn{font-family:'Noto Serif Bengali',serif;font-size:20px;color:#f3b9a8;margin:0 0 8px}
+.boat{animation:drift 60s linear infinite}@keyframes drift{from{transform:translateX(-260px)}to{transform:translateX(1700px)}}
+.rip{stroke-dasharray:40 60;animation:rip 9s linear infinite}@keyframes rip{to{stroke-dashoffset:-400}}
+.ff{animation:blink 3.2s ease-in-out infinite}@keyframes blink{0%,100%{opacity:.05}50%{opacity:1}}
+.sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 7s ease-in-out infinite alternate}@keyframes sway{from{transform:rotate(-1.2deg)}to{transform:rotate(1.4deg)}}
+</style>
+<section class="hero" id="home" aria-label="Srirampur at dusk">
+<svg viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1f2a"/><stop offset=".45" stop-color="#1d4a57"/><stop offset=".72" stop-color="#b9785a"/><stop offset=".8" stop-color="#e8a56c"/></linearGradient>
+<linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d79a6a" stop-opacity=".55"/><stop offset=".25" stop-color="#2a5864"/><stop offset="1" stop-color="#08222a"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff1d2"/><stop offset=".35" stop-color="#f6c98d" stop-opacity=".55"/><stop offset="1" stop-color="#f6c98d" stop-opacity="0"/></radialGradient>
+<symbol id="betel" viewBox="-40 -300 80 300" overflow="visible"><path d="M0 0 C2 -100 -2 -200 1 -280" stroke="currentColor" stroke-width="5" fill="none"/><g fill="currentColor"><path d="M1 -280 C-25 -300 -45 -290 -55 -270 C-35 -282 -15 -284 1 -280Z"/><path d="M1 -280 C25 -300 45 -290 55 -268 C35 -282 15 -284 1 -280Z"/><path d="M1 -280 C-14 -310 -10 -330 2 -338 C-4 -318 -2 -300 1 -280Z"/><path d="M1 -280 C18 -308 30 -318 40 -320 C26 -306 14 -294 1 -280Z"/><path d="M1 -280 C-20 -306 -34 -314 -42 -316 C-28 -302 -14 -292 1 -280Z"/></g></symbol>
+<symbol id="coco" viewBox="-80 -260 160 260" overflow="visible"><path d="M0 0 C10 -80 30 -170 22 -240" stroke="currentColor" stroke-width="8" fill="none"/><g fill="currentColor"><path d="M22 -240 C-20 -262 -60 -250 -80 -210 C-50 -238 -20 -242 22 -240Z"/><path d="M22 -240 C60 -265 95 -250 110 -205 C85 -236 55 -244 22 -240Z"/><path d="M22 -240 C0 -280 -30 -290 -50 -282 C-24 -276 0 -262 22 -240Z"/><path d="M22 -240 C40 -284 70 -296 90 -288 C66 -280 44 -264 22 -240Z"/><path d="M22 -240 C10 -220 -10 -190 -24 -168 C-4 -196 10 -216 22 -240Z"/></g></symbol>
+<symbol id="hut" viewBox="0 -90 140 90" overflow="visible"><rect x="-6" y="-8" width="152" height="10" fill="currentColor" opacity=".9"/><rect x="8" y="-56" width="124" height="48" fill="currentColor"/><path d="M-14 -50 C30 -96 110 -96 154 -50 C110 -74 30 -74 -14 -50Z" fill="currentColor"/></symbol>
+</defs>
+<rect width="1440" height="800" fill="url(#sky)"/>
+<circle cx="1060" cy="520" r="160" fill="url(#glow)"/><circle cx="1060" cy="520" r="30" fill="#fff4dc" opacity=".9"/>
+<g fill="#fff" opacity=".7"><circle cx="160" cy="90" r="1.4"/><circle cx="320" cy="60" r="1"/><circle cx="520" cy="120" r="1.3"/><circle cx="700" cy="50" r="1"/><circle cx="880" cy="140" r="1.2"/><circle cx="1240" cy="80" r="1.4"/><circle cx="1360" cy="170" r="1"/><circle cx="60" cy="210" r="1"/></g>
+<g color="#1d3d44" id="far"></g>
+<g color="#142e35">
+<g id="hatch"></g>
+<g id="hhuts"></g>
+</g>
+<g color="#0f262c" id="near"></g>
+<rect y="560" width="1440" height="240" fill="url(#wat)"/>
+<rect x="990" y="562" width="140" height="160" fill="#f6c98d" opacity=".18"/>
+<g stroke="#f3cfa0" stroke-opacity=".45" stroke-width="2" fill="none"><path class="rip" d="M0 600 H1440"/><path class="rip" d="M0 640 H1440" style="animation-duration:13s"/><path class="rip" d="M0 690 H1440" style="animation-duration:11s"/><path class="rip" d="M0 750 H1440" style="animation-duration:16s"/></g>
+<g class="boat"><g transform="translate(0 628)"><path d="M0 0 C60 14 200 14 250 -4 C200 6 60 6 0 0Z" fill="#081a1f"/><path d="M150 -2 L150 -46 M150 -46 C146 -52 156 -54 154 -46" stroke="#081a1f" stroke-width="5" fill="#081a1f"/><circle cx="152" cy="-54" r="6" fill="#081a1f"/><path d="M168 -30 L206 40" stroke="#081a1f" stroke-width="3"/></g></g>
+<g id="flies" fill="#ffe7a3"></g>
+</svg>
+<div class="copy">
+<p class="bn">গুহ রায় · শ্রীরামপুর · নোয়াখালী</p>
+<h1>The Guha Roys of Srirampur</h1>
+<p>A family from a village of rivers and palms in Noakhali, East Bengal, settled there for four centuries, driven out in October 1946, rebuilt in Calcutta and Delhi. Told in his own words by Chira Ranjan Guha Roy, born there in 1937.</p>
+<a class="btn" href="#book">Read the book</a>
+</div>
+</section>
+
+<style>
+.intro{background:var(--bg);border-bottom:1px solid var(--line)}
+.intro .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.epi{font:400 clamp(24px,2.6vw,32px)/1.35 Fraunces,serif;margin:0;border-left:4px solid var(--red);padding-left:22px}
+.epi cite{display:block;font:15px Literata,serif;color:var(--ink2);margin-top:14px;font-style:normal}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:14px}.facts li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;padding-bottom:14px;border-bottom:1px solid var(--line)}.facts b{font:600 22px Fraunces,serif;color:var(--red)}
+@media(max-width:820px){.intro .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band intro"><div class="wrap grid">
+<blockquote class="epi">“I was a completely rustic boy, born and brought up in a remote village of East Bengal, a land of rivers and canals very close to the Bay of Bengal.”<cite>Chira Ranjan Guha Roy, writing in 2020</cite></blockquote>
+<ul class="facts">
+<li><b>c. 1600</b><span>The Guha Roys settle at Srirampur under Raja Lakshman Manikya of Bhulua. Chira Ranjan's tree names eight generations.</span></li>
+<li><b>1946</b><span>In October a mob of about two thousand burns the house. Chira Ranjan is nine. Muslim tenants and a Muslim neighbour shelter the family first.</span></li>
+<li><b>1969</b><span>After the refugee years in Calcutta, Chira Ranjan moves to Delhi, and in 1981 to Chittaranjan Park, the colony built for East Bengal's refugees.</span></li>
+</ul></div></section>
+
+<style>
+.sec-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:28px}
+.sec-h h2{font-size:clamp(34px,4.4vw,52px);margin:0}.sec-h p{margin:0;color:var(--ink2)}
+.sk{margin:0 0 56px}.sk .pic{background:var(--bg2);border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.sk svg{display:block;width:100%;height:auto}
+.sk figcaption{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px 40px;margin-top:18px}
+.sk h3{font-size:clamp(24px,2.4vw,30px);margin:0 0 6px}.sk .note{font-size:14px;color:var(--ink2);margin:8px 0 0}
+.legend{margin:0;padding:0;list-style:none;columns:2 260px;column-gap:28px;font-size:15px}
+.legend li{break-inside:avoid;display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;margin-bottom:8px}
+.legend li{cursor:pointer;border-radius:8px;padding:2px 4px}.legend li.hl{background:color-mix(in srgb,var(--red) 12%,transparent)}.mk.hl circle{fill:var(--river)}.mk circle{transition:fill .2s}
+.legend b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;font:600 12px Literata,serif}
+@media(max-width:760px){.sec-h,.sk figcaption{grid-template-columns:minmax(0,1fr)}}
+.lbl{font:600 15px Literata,serif;fill:var(--ink)}.lbl2{font:13.5px Literata,serif;fill:var(--ink2)}
+.smoke{animation:smoke 6s ease-out infinite;transform-box:fill-box;transform-origin:50% 100%}@keyframes smoke{0%{opacity:0;transform:translateY(8px) scale(.6)}30%{opacity:.6}100%{opacity:0;transform:translateY(-40px) scale(1.4)}}
+</style>
+<section class="band" id="village"><div class="wrap">
+<div class="sec-h"><div><p class="kicker">The village, as Chira Ranjan walked his son Josh through it</p><h2>Roysrirampur, before 1946</h2></div><p>Drawn from what Chira Ranjan told Josh in December 2026, in the manner of the thatch-and-mud villages of East Bengal at the time. Nothing is drawn that he did not describe; where he did not say where something stood, the caption says so. Not to scale.</p></div>
+
+<figure class="sk"><div class="pic"><svg id="skA" viewBox="0 0 1000 620" role="img" aria-label="Illustrated map of the way from the khal into the village"></svg></div>
+<figcaption><div><h3>The way in from the khal</h3><p>“The way in was a long, wide khal that river water flowed in and out of.” From the landing, one path led past the school, the temples and the jute godown to the atchala, and only past the atchala into the family's enclosure.</p><p class="note">Order and sides of the path as Chira Ranjan gave them; distances are not known.</p><p class="note">Real photographs: <a href="https://commons.wikimedia.org/wiki/File:Taaler_Donga_-_Scale-down_Model_-_Traditional_Boat_of_Bengal_-_Howrah_2024-02-05_5468.jpg">a taaler donga, the palm-trunk boat</a> · <a href="https://commons.wikimedia.org/wiki/Category:Boats_in_Bangladesh">country boats of Bangladesh</a> · <a href="https://commons.wikimedia.org/wiki/File:Ramganj_Upazila_mauza_geocode_map_-_Small_Area_Atlas_Lakshmipur.svg">Ramganj’s villages (mauza map)</a></p></div>
+<ol class="legend" id="legA"></ol></figcaption></figure>
+
+<figure class="sk"><div class="pic"><svg id="skB" viewBox="0 0 900 520" role="img" aria-label="Illustrated elevation of the atchala, a single-storey hall under a two-tiered thatched roof"></svg></div>
+<figcaption><div><h3>The atchala</h3><p>The clan's great open hall, “like a banquet hall”, where two or three hundred people could sit: meetings, the barber's morning work, and plays at Durga Puja. Chira Ranjan acted here once, as Panna's son in <i>Dhatri Panna</i>.</p><p class="note">One storey. Its height, twenty to twenty-five feet by Chira Ranjan's account, is all roof: a four-sloped thatch with a smaller four-sloped roof raised above it, eight slopes in all. Square, on eight thick sal posts.</p><p class="note">Real photographs: <a href="https://commons.wikimedia.org/wiki/Category:At-chala_temples">at-chala buildings of Bengal</a> · <a href="https://dcp-production-container.library.cornell.edu/catalog/ss:3856511">a chala-roofed hut (Cornell University Library)</a></p></div>
+<ol class="legend" id="legB"></ol></figcaption></figure>
+
+<figure class="sk"><div class="pic"><svg id="skC" viewBox="0 0 1000 620" role="img" aria-label="Illustrated bird's-eye view of the Purba Hissa homestead"></svg></div>
+<figcaption><div><h3>Inside the Purba Hissa</h3><p>“Our house was called the Purba Hissa,” the eastern share. Each brother had his own building, all of mud; his father's was thatched with straw, the uncles' roofed with tin.</p><p class="note">Known from Chira Ranjan: one way in, past the atchala; the brothers' houses in order; the football ground between them; behind his father's house the courtyard, the backyard, the cowshed at the far end and the latrine in a corner; the granary before the eating room; the verandah by the pond. Where the kitchen, kiln, duck house and fish tank stood he did not say; the illustrator has placed them.</p><p class="note">Real photographs: <a href="https://commons.wikimedia.org/wiki/Category:Tulsi_tala">homesteads in Noakhali and Comilla</a> · <a href="https://commons.wikimedia.org/wiki/Category:Houses_in_Bangladesh">village houses of Bangladesh</a> · <a href="https://commons.wikimedia.org/wiki/File:Village_women_of_Bangladesh.jpg">plastering a mud wall with mud and cow dung</a></p></div>
+<ol class="legend" id="legC"></ol></figcaption></figure>
+</div></section>
+
+<style>
+.life{background:var(--bg2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}.chips button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:15px Literata,serif;cursor:pointer}.chips button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.lc{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:10px}
+.lc svg{width:46px;height:46px;flex:none}.lc h3{font-size:20px;margin:0}.lc q{font-style:italic;quotes:"“" "”"}.lc p{margin:0;font-size:15.5px}.lc a{margin-top:auto;font-size:14px}
+.lc .cat{font-size:13px;color:var(--red);font-weight:600}
+</style>
+<section class="band life" id="life"><div class="wrap">
+<div class="sec-h"><div><p class="kicker">Village life</p><h2>A boy's year in Srirampur</h2></div><p>What a nine-year-old did with his days, what the family ate, the festivals and the nights, in Chira Ranjan's own words as he told them to Josh. Choose a part of life to explore.</p></div>
+<div class="chips" id="lchips" role="group" aria-label="Filter"></div>
+<div class="lgrid" id="lgrid"></div>
+</div></section>
+
+<style>
+.jr{background:var(--deep);color:#eef3f1}.jr .sec-h p{color:#b9cbcc}.jr .kicker{color:#f19a8c}
+.jgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start}
+.map{position:relative;background:#0f343c;border-radius:14px;overflow:hidden;border:1px solid #24525b}.map svg{display:block;width:100%;height:auto}
+.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}.tabs button,.ctl button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #4d7c84;background:transparent;color:#eef3f1;font:600 15px Literata,serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:#eef3f1;color:#0b2a31}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}.steps li{counter-increment:s;padding:12px 14px 12px 50px;position:relative;border-radius:10px;cursor:pointer;color:#b9cbcc}
+.steps li::before{content:counter(s);position:absolute;left:12px;top:12px;width:26px;height:26px;border-radius:50%;border:1px solid #6c979d;display:grid;place-items:center;font:600 13px Literata,serif}
+.steps li.on{background:#123f48;color:#fff}.steps li.on::before{background:#ec6a5c;border-color:#ec6a5c;color:#fff}
+.steps b{display:block;color:#fff;font-weight:600}.ctl{display:flex;gap:8px;margin-top:12px}
+.jnote{font-size:14px;color:#9fb6b8;margin-top:14px}
+.route{fill:none;stroke:#ec6a5c;stroke-width:3.5;stroke-linecap:round}.route.draw{animation:draw 2.2s ease forwards}@keyframes draw{from{stroke-dashoffset:var(--len)}to{stroke-dashoffset:0}}
+.mlab{font:600 24px Literata,serif;fill:#f4efe6}.mlab2{font:19px Literata,serif;fill:#a9c2c4}.mriv{font:italic 19px Literata,serif;fill:#7fb7bd}
+@media(max-width:900px){.jgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band jr" id="journey"><div class="wrap">
+<div class="sec-h"><div><p class="kicker">The journey</p><h2>From the khal to Chittaranjan Park</h2></div><p>Step through the autumn of 1946, then the long road after it. Places are plotted from their coordinates; the village sites Chira Ranjan could not name are marked as unrecorded.</p></div>
+<div class="tabs" role="group" aria-label="Map"><button id="t1" aria-pressed="true">Autumn 1946</button><button id="t2" aria-pressed="false">1947 to today</button></div>
+<div class="jgrid"><div class="map"><svg id="map" viewBox="0 0 1000 680" role="img" aria-label="Map of the family's journey"></svg></div>
+<div><ol class="steps" id="steps"></ol><div class="ctl"><button id="prev">Previous</button><button id="next">Next</button></div><p class="jnote" id="jnote"></p></div></div>
+</div></section>
+
+<style>
+.fam .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px)}
+.line{list-style:none;margin:0;padding:0;position:relative}.line::before{content:"";position:absolute;left:19px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--river),var(--red))}
+.line li{position:relative;padding:0 0 18px 56px}.line li::before{content:attr(data-g);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--bg);border:2px solid var(--river);display:grid;place-items:center;font:600 15px Fraunces,serif;color:var(--river)}
+.line li.me::before{background:var(--red);border-color:var(--red);color:#fff}
+.line b{display:block;font:600 20px/1.25 Fraunces,serif}.line span{color:var(--ink2);font-size:15px}
+.pchips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.pchips button{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font:15px Literata,serif;cursor:pointer}.pchips button[aria-selected=true]{background:var(--river);border-color:var(--river);color:var(--bg)}
+.pcard{border:1px solid var(--line);border-left:4px solid var(--red);border-radius:12px;padding:20px 22px;background:var(--bg2);min-height:220px}.pcard h3{font-size:26px;margin:0 0 2px}.pcard .rel{color:var(--red);font-weight:600;font-size:14.5px;margin:0 0 12px}.pcard p{margin:0 0 10px}.pcard img{float:right;width:120px;margin:0 0 10px 16px;border-radius:4px;background:#fff;padding:5px;box-shadow:0 6px 16px -8px rgba(0,0,0,.4)}.card{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--bg)}
+.card h3{font-size:19px;margin:0 0 6px}.card p{margin:0;font-size:15px;color:var(--ink2)}.card ul{margin:6px 0 0;padding-left:18px;font-size:15px}
+</style>
+<section class="band fam" id="family" style="background:var(--bg)"><div class="wrap">
+<div class="sec-h"><div><p class="kicker">The people</p><h2>Eight generations, and the people of the story</h2></div><p>On the left, the paternal line from Chira Ranjan's own ancestry tree, father to son, each with his wife; nothing is recorded before Roy Jeevban. On the right, the people of Chira Ranjan's story: choose a name to read about them.</p></div>
+<div class="cols"><ol class="line" id="line"></ol><div><div class="pchips" id="pchips" role="tablist" aria-label="People"></div><div class="pcard" id="pcard" role="tabpanel" aria-live="polite"></div></div></div>
+</div></section>
+
+<style>
+.bookhd{background:var(--bg);text-align:center;border-top:3px solid var(--red)}
+.bookhd .t{font-size:clamp(44px,7vw,84px);margin:6px 0 10px}.bookhd .s{font:italic 400 clamp(19px,2vw,24px) Literata,serif;color:var(--ink2);margin:0 0 18px}
+.bookhd .a{font:600 17px Literata,serif;margin:0}.bookhd .e{color:var(--ink2);font-size:15px;margin:4px 0 0}
+.orn{display:block;margin:26px auto 0;width:160px;height:24px;color:var(--red)}
+.reader{display:grid;grid-template-columns:260px minmax(0,1fr);gap:56px;max-width:1240px;margin:0 auto;padding:0 max(5vw,18px) 80px}
+.toc{position:sticky;top:80px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;font-size:14.5px;padding-top:40px}
+.toc p{font:600 14px Literata,serif;color:var(--red);margin:0 0 10px}.toc ol{list-style:none;margin:0;padding:0}.toc a{display:block;padding:6px 10px;border-left:2px solid var(--line);color:var(--ink2);text-decoration:none}
+.toc a.on,.toc a:hover{border-color:var(--red);color:var(--ink)}
+.bk{max-width:690px;padding-top:24px}
+.bk h2{font-size:clamp(30px,3.6vw,42px);margin:84px 0 26px;padding-top:28px;border-top:1px solid var(--line)}
+.bk h2 small{display:block;font:600 14px Literata,serif;color:var(--red);margin-bottom:10px}
+.bk h3{font-size:23px;margin:44px 0 12px}.bk p{margin:0 0 1.05em}
+.bk p.first::first-letter{float:left;font:600 4.1em/0.82 Fraunces,serif;margin:.06em .1em 0 0;color:var(--red)}
+.bk blockquote{margin:28px 0;padding:18px 22px;border-radius:12px;background:var(--bg2);font-size:15.5px;line-height:1.6}
+.bk blockquote p:last-child{margin:0}.bk blockquote strong:first-child{display:block;font:600 14px Literata,serif;margin-bottom:6px}
+.bk blockquote.hist{border-left:4px solid var(--river)}.bk blockquote.hist strong:first-child{color:var(--river)}
+.bk blockquote.fam{border-left:4px solid var(--red);background:color-mix(in srgb,var(--red) 7%,var(--bg))}.bk blockquote.fam strong:first-child{color:var(--red)}
+.bk blockquote.ed{border-left:4px solid var(--ochre)}
+.bk figure.ph{margin:38px -20px;text-align:center}.bk figure.ph img{max-width:100%;max-height:640px;height:auto;background:#fff;padding:10px;border-radius:4px;box-shadow:0 1px 2px rgba(0,0,0,.12),0 14px 34px -12px rgba(0,0,0,.35)}
+.bk figure.ph figcaption{font:italic 15px Literata,serif;color:var(--ink2);margin:14px auto 0;max-width:560px}
+.bk .xref{display:flex;gap:14px;align-items:center;margin:30px 0;padding:14px 18px;border:1px dashed var(--ochre);border-radius:12px;text-decoration:none;color:var(--ink)}.bk .xref i{font-style:normal;color:var(--red);font-weight:600}
+.bk .scroll{overflow-x:auto;margin:20px 0}.bk table{border-collapse:collapse;font-size:14.5px;min-width:560px;width:100%}.bk th,.bk td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}.bk th{font-weight:600}
+.bk hr{border:0;margin:40px auto;width:120px;border-top:2px solid var(--red)}
+.clan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin:28px 0}.clan div{border:1px solid var(--line);border-radius:12px;padding:16px}.clan b{display:block;font:600 18px Fraunces,serif;margin-bottom:6px}.clan p{font-size:15px;margin:0;color:var(--ink2)}
+@media(max-width:1000px){.reader{grid-template-columns:minmax(0,1fr);gap:0}.toc{position:sticky;top:57px;z-index:5;max-height:none;padding:8px 0;background:var(--bg);border-bottom:1px solid var(--line)}.toc p{display:none}.toc ol{display:flex;overflow-x:auto;gap:4px}.toc a{white-space:nowrap;border-left:0;border-bottom:2px solid transparent}.toc a.on{border-bottom-color:var(--red)}.bk figure.ph{margin:30px 0}}
+@media(max-width:600px){.clan{grid-template-columns:minmax(0,1fr)}body{font-size:16.5px}}
+</style>
+<section id="book">
+<div class="band bookhd"><p class="kicker">In his own voice</p><h2 class="t">The Land of Rivers</h2><p class="s">Memories of Srirampur, Partition, and a Life Rebuilt</p><p class="a">Chira Ranjan Guha Roy</p><p class="e">Edited, with historical notes, by his son Josh Guharoy</p>
+<svg class="orn" viewBox="0 0 160 24" aria-hidden="true"><path d="M0 12H58M102 12H160" stroke="currentColor" stroke-width="1.5"/><path d="M80 2C86 8 86 16 80 22C74 16 74 8 80 2ZM68 12C72 7 77 8 80 12C77 16 72 17 68 12ZM92 12C88 7 83 8 80 12C83 16 88 17 92 12Z" fill="currentColor"/></svg></div>
+<div class="reader"><nav class="toc" aria-label="Chapters"><p>Contents</p><ol><li><a href="#preface-the-two-phases-of-a-life">Preface: The Two Phases of a Life</a></li><li><a href="#chapter-1-noakhali-the-land-i-came-from">Chapter 1: Noakhali: The Land I Came From</a></li><li><a href="#chapter-2-srirampur-and-the-guha-roys">Chapter 2: Srirampur and the Guha Roys</a></li><li><a href="#chapter-3-dudu-kaka-and-the-chandpur-days">Chapter 3: Dudu Kaka and the Chandpur Days</a></li><li><a href="#chapter-4-the-gathering-storm-1946">Chapter 4: The Gathering Storm, 1946</a></li><li><a href="#chapter-5-october-1946-the-night-we-left">Chapter 5: October 1946: The Night We Left</a></li><li><a href="#chapter-6-the-camp-at-ramgunge">Chapter 6: The Camp at Ramgunge</a></li><li><a href="#chapter-7-refuge-in-chandpur">Chapter 7: Refuge in Chandpur</a></li><li><a href="#chapter-8-partition-and-the-refugee-years">Chapter 8: Partition and the Refugee Years</a></li><li><a href="#chapter-9-marriage-and-a-new-journey">Chapter 9: Marriage and a New Journey</a></li><li><a href="#chapter-10-the-family-years-1970-2020">Chapter 10: The Family Years, 1970–2020</a></li><li><a href="#epilogue-fifty-years">Epilogue: Fifty Years</a></li><li><a href="#afterword">Afterword</a></li><li><a href="#appendix-a-the-family">Appendix A: The Family</a></li><li><a href="#appendix-b-a-timeline">Appendix B: A Timeline</a></li><li><a href="#appendix-c-chapters-he-planned">Appendix C: Chapters He Planned</a></li><li><a href="#notes-and-sources">Notes and Sources</a></li></ol></nav>
+<article class="bk" id="bk"><h3 id="a-note-on-this-edition">A note on this edition</h3>
+<p>This is my father&rsquo;s book, told in his own voice. He began writing it in 2020, at eighty-three. He called it simply <em>My Book</em>. He planned it in two phases: the first ten years of his life in the village of Srirampur, in Noakhali district, East Bengal, and everything after the night in October 1946 when his family fled their burning ancestral home.</p>
+<p>His chapters are given in his words, edited only for English and arrangement. Nothing has been added to what he remembered. Where history explains what a nine-year-old boy could not have known — why the riots came, who else was caught in them, what happened to his village after he left — the editor&rsquo;s research appears in separate passages marked <strong>Historical note</strong>. Those passages draw on contemporary records and later historians, cited at the end of the book.</p>
+<p>His notes also listed chapters he planned but never wrote. In December 2026 he told several of them aloud to Josh, in Bengali: the house, the village, the people who served the family, the festivals and his own boyhood. They appear in Chapter 2, translated. The rest are listed in an appendix as he planned them.</p>
+<p>One fact emerged from the research that my father never mentions and may not have known. Delhi&rsquo;s Chittaranjan Park, where he and my mother, Monica, built their house in 1981, was founded as the East Pakistan Displaced Persons Colony, for refugees like him. The story begins and ends among people who lost Bengal and rebuilt their lives anyway.</p>
+<h2 id="preface-the-two-phases-of-a-life"><small>Preface</small>The Two Phases of a Life</h2>
+<p class="first">I seem to have been changing ever since I was born, in body and in mind, according to the law of nature.</p>
+<p>You may call my first ten years the first phase of my life. My body grew in a lyrical way. My mind was entirely receptive, taking in joy and happiness — few worries, no pain, plenty of everything — in a seamless life with my parents, my elder sister, Didi, my younger brother and my little sister.</p>
+<p>I was born in the village of Srirampur, Ramgunge thana, Noakhali district, East Bengal — now Bangladesh — eighty-three years ago. Since then the places I have called home have changed many times in this ever-changing world. But my memory of those ten years has stayed still. It would give me great pleasure to share it with you.</p>
+<p>I was never in the habit of keeping a diary. I was a completely rustic boy, born and brought up in a remote village of East Bengal, a land of rivers and canals very close to the Bay of Bengal. What I can do is tell you the stories of my childhood and give you a close-up glimpse of my very dear birthplace.</p>
+<p>To recreate those years, I would first like to give you a view, and some background, of the beautiful place where I was born.</p>
+<p><em>— Chira Ranjan Guha Roy, 2020</em></p>
+<h2 id="chapter-1-noakhali-the-land-i-came-from"><small>Chapter 1</small>Noakhali: The Land I Came From</h2>
+<p class="first">First I would like to give you a short description of Noakhali district in East Bengal — its land, its people and its history — so that you will know from what background we have arrived where we are today. Much of what follows I gathered from the old revenue records of the district.</p>
+<h3 id="the-land">The land</h3>
+<p>Noakhali covers 1,644 square miles. It takes its name from the Noakhali Khal, the canal that drains it. It is bounded by Tippera to the north, by Hill Tippera and Chittagong district to the east, and by the Meghna river to the west. The mainland ran about 55 miles from Jalia Char on the Meghna to the Big Feni river, and some 20 to 22 miles from north to south. In the far north-east a long, horn-shaped peninsula ran up into Hill Tippera.</p>
+<p>The west looks like one vast rice plain dotted with villages. Rich groves of areca-nut and coconut palms, with a dense undergrowth of mandar trees and shrubs, make every village look like a forest.</p>
+<p>To the south lie the islands of Sandwip, Badu, Siddhi and Hatia. Between Hatia and the mainland are a multitude of <em>chars</em> — river islands — that are always changing their positions and their boundaries. On the chars are villages of little clusters of houses surrounded by trees and palms, with stretches of rice field in between.</p>
+<p>The Meghna flows along the west and south of the district. In the east, the Feni subdivision is drained by the Great and Little Feni rivers. In between there are no rivers of any size, and drainage depends on a few tidal channels, or <em>khals</em>: chiefly the Noakhali Khal, the Mahendra Khal and the Bhawaniganj Khal.</p>
+<p>There are no hills in Noakhali, though the far east is raised and rolling, with spurs running out from the Tippera hills. The north and centre of the district are low marshland.</p>
+<a class="xref" href="#journey"><i>The journey map</i><span>Step through the autumn of 1946 on the animated map.</span></a><p><em>Srirampur lay two miles north-west of the Ramganj police station; Chandpur, where the family found refuge, was a day&rsquo;s boat journey away on the Meghna.</em></p>
+<h3 id="the-great-rivers">The great rivers</h3>
+<p>The Meghna is the great river that in older days marked the farthest limit of the wanderings of the Aryans. The story goes that when the Pandavas reached its banks, Bhima, the most adventurous of the brothers, was sent across to explore. On his return he spoke to his elder brother Yudhishthira in such intemperate language that Yudhishthira turned his back forever on a land that could so corrupt a man of gentle breeding. From then on, to orthodox Hindus, the country east of the Meghna was <em>Pandava Barjita Desh</em> — the land the Pandavas forsook.</p>
+<p>The Brahmaputra once turned eastward and met the Meghna. Then began a great battle of the rivers. The Brahmaputra turned back, more or less, to its old course and met the Ganges at Goalundo, and the combined waters fall into the Meghna near Chandpur. The river first touches Noakhali a little below Chandpur, at the corner of Char Ababil, where it is about four miles wide.</p>
+<p>At every full moon and new moon, and above all around the equinox, a bore — a tidal wave — comes up the river for several days in a row. It is highest at the mouth of the Feni and worst when the wind blows from the south. It looks like a wall of water, sometimes twenty feet high, moving at fifteen miles an hour. It comes in at the start of the flood tide with a roar that can be heard miles away. Navigation is extremely difficult, and accidents happen all the time.</p>
+<h3 id="tanks-palms-and-animals">Tanks, palms and animals</h3>
+<p>Tanks — ponds — are a striking feature of the district. Every village has many, large and small. In low country, house sites must be raised above the floods, and the earth dug for them leaves a tank behind; that is why a small pool sits beside almost every hamlet. The larger tanks, with wide sheets of water, mostly owe their existence to the piety, or the wish for fame, of some raja or landowner. Many have high banks to keep out the brackish water of the estuary. Overgrown with palms and trees, they add much to the beauty of the country.</p>
+<p>The most characteristic feature of the vegetation is the luxuriant growth of palms. <em>Supari</em>, the betel nut, grows more and more thickly toward the west, almost in forests along the Meghna above Lakhipur. It is always accompanied by the <em>mandar</em>, a thorny tree that shades the young betel nut and grows thick around every village. Coconut is very common in the west and on the islands. The toddy palm (<em>tal</em>) and the date palm (<em>khejur</em>) are seen everywhere. Mangoes grow freely, though the fruit is poor. The almond (<em>badam</em>) is common, and so are all the ordinary shade and fruit trees of Bengal: banyan (<em>bat</em>), tamarind (<em>tetul</em>), jackfruit (<em>kathal</em>), neem, <em>gab</em>, <em>jam</em>, plum and <em>bel</em>. There are several kinds of cane, much bamboo, and thatching grass from the mainland and the chars.</p>
+<p>Large carnivores are scarce. Tigers and leopards sometimes came down from the Tippera hills to the eastern border villages and carried off cattle and goats, and spotted deer and hog deer raided the crops there. The only large wild animals truly native to the district were the wild buffalo and the wild pig. Snakes are common: no fewer than five kinds of cobra are known, besides the <em>sankhini</em> and the <em>bora</em>. The rivers, tanks and creeks hold many kinds of sea and freshwater fish.</p>
+<p>Noakhali is known for its heavy rainfall, its even temperature, and air that stays humid the whole year round.</p>
+<h3 id="early-history">Early history</h3>
+<p>Noakhali is the youngest district of the Ganges delta, and no ancient history of it can be established. It has probably been fit for people to live in for no more than 3,000 years. No records tell us who first settled here and cleared the jungle. Perhaps they were the ancestors of today&rsquo;s Namasudras, who entered Bengal from the north-east before the Koches. Perhaps they were the Jugis, whose origins are obscure and who may have come from western India with the Pala kings. Whoever they were, the first settlers left no literature to tell us how they made their homes among the swamps and chars of the Meghna.</p>
+<p>Aryan mythology gives little help. The Ramayana describes the route east of the army sent to search for Sita, as far as Java and across the milky sea — lands of silkworms and silver, cities set in the sea, people who ate raw fish, islanders with tufted hair and golden skin. But nothing in it can be identified with Noakhali.</p>
+<p>Megasthenes, writing in the third century BC, made the Ganges the eastern border of the Gangaridae; beyond it he describes only fabulous races. Noakhali and the country to its north and east are generally identified with one of the five legendary kingdoms formed when eastern India was divided among the sons of Bali. Of it we know almost nothing. Kalidasa, in the <em>Raghuvamsha</em>, calls it a shore green with forests of palms. The Mahabharata tells how Bhima, marching from Monghyr, defeated the kings of Banga and Tamralipta and their neighbours, and the king of Shukhma, and the <em>mlechhas</em> who lived by the sea.</p>
+<h3 id="the-sur-rajas-and-the-founding-of-srirampur">The Sur rajas and the founding of Srirampur</h3>
+<p>Local tradition dates the first Hindu settlement to the twelfth century. Biswambhar Sur, ninth son of Raja Adi Sur, king of Mithila, passed through Noakhali on his way home from a pilgrimage to Chandranath in Chittagong district. Adi Sur is said to have been of Rajput descent, but Biswambhar or his successor married into the Kayastha caste, and the Surs are today a Kayastha family. Tradition names Kalyanpur as Biswambhar&rsquo;s first capital, though the author of the <em>Rajmala</em> suggests Amisapara, which has a temple and a stone image of the goddess Barahi Devi.</p>
+<p>The fourth descendant of Biswambhar Sur, Sriram Khan, is said to have founded the village of Srirampur — my village — and built a palace there, whose remains could still be seen. It is curious for a Kayastha raja to carry the title Khan, but the third, fourth and fifth rajas of the line all used it. The sixth returned to the family name Ray, and his sons took the title Manikya used by the rajas of Tippera. Some Surs were still living in Srirampur. Biswambhar&rsquo;s descendants accepted the overlordship of the Tippera rajas, who counted them first among their vassals and gave them the privilege of placing the royal red <em>tilak</em> on the forehead of the Raja of Tippera at his coronation.</p>
+<p>The most famous raja of Bhulua — the old name of Noakhali — was Lakshman Manikya, eighth in descent from Biswambhar. He brought high-class Brahmins and Kulin Kayasthas into the district and settled them at Srirampur, Khilpara and Barahinagar. He was learned in Sanskrit and wrote two works in that language. He was one of the <em>Barah Bhuiyas</em>, the twelve lords of Bengal, and lived at the end of the sixteenth century, a contemporary of Isa Khan of Khizirpur and of Kandarpa Narayan Ray of Chandradwip, today&rsquo;s Barisal.</p>
+<p>His son Balaram Ray tried to make himself independent of the Tippera rajas and refused to attend the coronation of Amar Manikya in 1597; Amar Manikya attacked Bhulua and forced him to pay tribute. Little is known of Balaram&rsquo;s successors. In 1661 some Dutch sailors shipwrecked on the coast were hospitably received by a prince of Bhulua, and in 1728 Raja Kirti Narayan is recorded as zamindar of Pargana Bhulua.</p>
+<h3 id="the-company-and-the-raj">The Company and the Raj</h3>
+<p>As early as 1756 the East India Company set up its first factories in the district, for weaving cloth, at Jagdia near the mouth of the Feni. In 1765 the <em>diwani</em> — authority over the revenues of Bengal, Noakhali included — was granted to the Company in perpetuity.</p>
+<h3 id="faith-and-the-homestead">Faith and the homestead</h3>
+<p>As a rule the Brahmins and other high-caste Hindus were Shaktas, worshippers of the goddess as Durga, Kali or Parvati. The lower castes were Vaishnavas, followers of Chaitanya.</p>
+<p>A substantial cultivator usually had four huts in his homestead, all facing one courtyard, with one or two cattle sheds and one or two storehouses. Two huts were sleeping rooms, one for the men and one for the women. The third was the kitchen. The fourth was the <em>baithak khana</em>, the sitting room where visitors were received and the men sat and smoked in the evening. The huts stood on raised plinths plastered with clay and cow dung. Their walls were hill bamboo woven onto wooden posts, and their roofs were thatch laid on a bamboo frame. Those who could afford it roofed their houses with corrugated iron, and sometimes built the walls of it too — as protection against arson, which was not uncommon in the district.</p>
+<blockquote class="hist">
+<p><strong>Historical note — Chira Ranjan&rsquo;s sources.</strong> The description above follows, often closely, the <em>Eastern Bengal District Gazetteer: Noakhali</em> compiled by J. E. Webster of the Indian Civil Service and published in 1911 — the &ldquo;revenue records&rdquo; Chira Ranjan consulted. Where his copy was garbled, it has been corrected against the Gazetteer&rsquo;s own wording. Two of the Gazetteer&rsquo;s phrases deserve a modern caution: its speculation about the &ldquo;origin&rdquo; of the district&rsquo;s first peoples reflects colonial ethnography of its day, not current scholarship; and its talk of a &ldquo;land of utter barbarism&rdquo; is the Pandava legend speaking, not history. What the Gazetteer gets right, and what he remembered, is a drowned and fertile country of rivers, tanks and palms, where a house was a raised mound of earth and travel meant a boat.</p>
+</blockquote>
+<h2 id="chapter-2-srirampur-and-the-guha-roys"><small>Chapter 2</small>Srirampur and the Guha Roys</h2>
+<p class="first">I was born on 14 June 1937 in the village of Srirampur, Noakhali district, East Bengal, into an affluent Kayastha family whose ancestry in that place goes back to about 1600. Our part of the village was known as Roysrirampur. The Guha Roys had been settled there for 350 to 400 years, through the hospitality of Raja Lakshman Manikya, who brought Kulin Kayasthas into Bhulua. I have records of the names of eight generations of Guha Roys; they are set out in Appendix A.</p>
+<p>Srirampur was an important village in Noakhali. When I think of it my memory freshens and I grow nostalgic for its rustic beauty. It was a land surrounded by canals, big ponds and vast paddy fields; big fruit gardens and fisheries; boats of every size; the joint-family houses of the Guha Roys and our relatives; the cattle and other animals; my young friends; and all the people who worked for us in the fields, looked after our animals, and looked after us children.</p>
+<h3 id="how-the-clan-was-organised">How the clan was organised</h3>
+<p>We Guha Roys traditionally lived on agricultural income. The clan as a whole held large landed properties. Some were held jointly, called <em>ejmali</em> property; others were individual holdings.</p>
+<p>The clan was divided mainly into four <em>hissas</em>, or shares: the Guha Roys settled in the north, the south, the east and the west of the family lands. Further houses and family branches belonged to each of these four — north-east, north-west, south-east, south-west, and so on.</p>
+<p>All this land was cultivated, growing fruit and vegetables. Large fruit gardens were called <em>baris</em>, and the Guha Roys had several. For fish there were several ponds, some ejmali and some belonging to a single hissa.</p>
+<p>The large ejmali lands and baris were run by a joint committee headed by the head of the Guha Roys. Its members were called the <strong>Bara Karta</strong>, the <strong>Mejha Karta</strong>, the <strong>Sejha Karta</strong> and the <strong>Chhota Karta</strong> — the eldest, second, third and youngest masters. Individual lands, baris and properties were run by the Guha Roys who owned them.</p>
+<div class="clan"><div><b>Ejmali: the clan's joint property</b><p>Large lands, fruit gardens (<em>baris</em>) and ponds, run by a joint committee of the four Kartas: Bara, Mejha, Sejha and Chhota.</p></div><div><b>Individual holdings</b><p>Lands, baris and ponds of a single hissa or household, run by the Guha Roys who owned them.</p></div></div><h3 id="my-father-rohini-mohan">My father, Rohini Mohan</h3>
+<p>At the time of the Noakhali riots, the Bara Karta was the eldest Guha Roy of the clan and head of its decision-making body. My father, <strong>Rohini Mohan Guha Roy</strong>, was the Mejha Karta, next in line. He was also Chairman of the Union Board for several villages, and politically influential, with connections to the local administration — the thana, the Union Board, the station house officer and higher officials. We were an affluent family of agriculturists and exporters.</p>
+<p>Among my grandfather&rsquo;s sons were Bara Jethamasai, the eldest; Mejha Jethamasai; my father; and the youngest, whom we called Dudu Kaka. Among the brothers, the elders decided that my father should stay at Srirampur and look after all the family&rsquo;s business and property there. He knew the most about land, had a flair for public speaking and for making connections, and a knack for local affairs.</p>
+<p>During the Second World War, when the Japanese were bombing Bengal, all my grandfather&rsquo;s sons moved back home to Srirampur and stayed there.</p>
+<blockquote class="fam">
+<p><strong>From the family&rsquo;s memory.</strong> Chira Ranjan&rsquo;s children remember being told that Rohini Mohan was the president of the Union Board of Srirampur itself, and that alongside the family&rsquo;s land and trade he ran a money-lending business on the side — a common source of rural credit at the time, and one that made the family wealthy and its head a man every household in the area knew. In the Bengal of the 1940s, the landlord-moneylender was exactly the figure that the agitators of 1946 told poor tenants to blame for their debts. It helps explain why the elders of the clan were watched so closely in the weeks after the attack, and why they were not allowed to leave.</p>
+<p><strong>From the family&rsquo;s memory, and the record.</strong> The family remembers that, as president of the Union Board, Rohini Mohan belonged to the Krishak Praja Party, A. K. Fazlul Huq&rsquo;s party of peasants and tenants, which took that name in 1936 out of the All Bengal Tenants&rsquo; Association. After the 1937 election Huq became the first Prime Minister of Bengal. The party campaigned against zamindars and money-lenders. Its member of the Bengal Legislative Assembly for Ramganj-cum-Raipur from 1937 was Ghulam Sarwar Husseini, the pir of Dayra Sharif at Shyampur, who lost his seat to the Muslim League in 1946 and whom the Governor of Bengal later named as the man whose provocative speech set off the violence of October 1946. Whether Rohini Mohan was a member of the party or a supporter, and whether he knew Husseini, is not recorded.</p>
+<p><strong>Historical note — the Union Board.</strong> Union Boards were created by the <a href="https://www.courtkutchehry.com/bare-acts/bengal-village-self-government-act-1919">Bengal Village Self-Government Act of 1919</a>, which replaced the old chaukidari panchayats and union committees with a single elected body for each group of villages. A board had six to nine members, two-thirds elected by ratepaying residents and one-third nominated by the District Magistrate, and the members chose a president from among themselves, who served as its chief executive. The board supervised the <em>chaukidars</em>, the village watchmen, and looked after sanitation and public health, roads, bridges and waterways, and, at its discretion, schools and dispensaries, under the eye of a Circle Officer (<a href="https://en.banglapedia.org/index.php/Local_Government">Banglapedia, &ldquo;Local Government&rdquo;</a>). Where the government set them up, Union Courts and Union Benches tried petty civil suits and minor criminal cases in the village itself. The president of a Union Board was, in short, the elected head of local government, watch and petty justice for his villages — the role Rohini Mohan held for Srirampur and, Chira Ranjan writes, for several villages. On the party: <a href="https://en.banglapedia.org/index.php/Krishak_Praja_Party">Banglapedia, &ldquo;Krishak Praja Party&rdquo;</a>; on Husseini: <a href="https://en.wikipedia.org/wiki/Gholam_Sarwar_Husseini">&ldquo;Gholam Sarwar Husseini&rdquo;</a>.</p>
+</blockquote>
+<h3 id="our-household">Our household</h3>
+<p>We were two brothers and two sisters. My sister Maya — Didi — was the eldest, and I was second. After me came my younger brother, Mihir, and then my youngest sister. And there was Gopal Da, who belongs in every chapter of this story, and who stood by my father through the worst of it.</p>
+<h3 id="gopal-da">Gopal Da</h3>
+<p><em>Told by Chira Ranjan to his son Josh in December 2026, translated from Bengali.</em></p>
+<p>Gopal Da came to our house because of my mother. My mother, Amiya, was married very young — she was about nine and a half years old, and my father was twenty-eight. After the wedding, my mother&rsquo;s mother, my didima, sent Gopal Da to our house to look after her.</p>
+<p>Gopal Da&rsquo;s father lived in my didima&rsquo;s village and was a tenant of her family. He brought his little son, a boy of seven, and left him with us to look after my mother. Gopal Da was so young that he did not understand anything of what was happening.</p>
+<p>Slowly Gopal Da grew up. My mother went back to her parents&rsquo; home for a time, and when she was fourteen she came back to us. Gopal Da had gone back to his own home as well, and he returned with her. From then on he looked after my mother, and loved her as if she were his own mother.</p>
+<p>When my Didi was born, Gopal Da carried her about in his arms and looked after her. Slowly we children grew up, and then I was born.</p>
+<blockquote class="fam">
+<p><strong>From the family&rsquo;s memory.</strong> Gopal Da stayed with the family his whole life. Josh, who called him Jethu, grew up around him and heard from him his first stories of <em>desh</em>, the homeland in East Bengal.</p>
+</blockquote>
+<h3 id="how-i-came-to-be-born">How I came to be born</h3>
+<p>There is a story about my birth. My mother had had two daughters, and so my parents went to pray at the Meher Kali Bari. To reach it you must cross the Dakatia river, and they went by boat — a hard, fierce crossing. At Meher Kali Bari there was no image of Kali. The goddess was a banyan tree, and everyone worshipped the tree. It stood on an island, and animals were offered there in sacrifice. My parents made their offering for a son. They came home, and then I was born.</p>
+<p>After I was born, my father did what the sannyasi at the Meher Kali Bari had told him. The holy man had said: when your first son is born, you must sell him, and after that you may buy him back. So my father sold me for five <em>kori</em> — cowrie shells, which in those days were still used for payment. He sold me to a dhobi&rsquo;s house, a washerman&rsquo;s family, and I became the washerwoman&rsquo;s son. Then my father bought me back, again for five kori.</p>
+<p>In this way I grew up.</p>
+<p>The dhobi&rsquo;s family lived nearby, on our own land. All the people who served our household lived on our land. We had given them plots to build their houses on, and in return they did all our work: the dhobi washed our clothes, the <em>napit</em> — the barber — shaved us, and so on.</p>
+<p>I too went there once, by boat.</p>
+<blockquote class="ed">
+<p><strong>Editor&rsquo;s note.</strong> Of the two daughters born before Chira Ranjan, one was Maya, his Didi. The other died in childhood; her name, her age when she died, and whether she was born before or after Maya are not recorded. Customs like the one he describes, in which a precious infant is ritually &ldquo;sold&rdquo; to a humble household so that illness and death will pass him by, have been recorded elsewhere in eastern India. How long he stayed in the washerman&rsquo;s household is not recorded.</p>
+</blockquote>
+<h3 id="the-way-into-our-village">The way into our village</h3>
+<p><em>The sections that follow were told by Chira Ranjan to his son Josh in December 2026, in Bengali, and are translated here.</em></p>
+<p>In our part of the country there were very few roads. Noakhali lies right against the Bay of Bengal, and in those days most of the land was low. It was hard to build a house on it. So our ancestors dug many ponds and used that earth to raise the foundations of their houses. Around our houses there were seven or eight ponds.</p>
+<p>To reach our house you came by a long, wide <em>khal</em>, a small canal. River water came in and went out through it, and our boats ran on it. On land my father had a bicycle. There was no other vehicle. For the women there was a <em>palki</em>, and Muslims carried it. The Muslims did not live right beside us; their houses were some distance away.</p>
+<p>Where you stepped off the khal, Roysrirampur began. It was a big village with many <em>baris</em>: a Chakraborty bari, a Bose bari, a Rajbari and others. A bari was like ours, a group of houses where one family lived together.</p>
+<p>The first thing as you came in was our school. It was a pucca building, with two ponds beside it, and it went up to class four. Children came to it from the whole village, and there were many teachers. After the school was a huge field where we played, and beside it a huge <em>badam</em> tree. Its nuts were big. We cracked them and ate what was inside, and the outer fruit was pink and sweet.</p>
+<p>From the school a path led toward our house. On the right was a big mango orchard, and after it the cremation ground. On the left was a big pond, with fruit gardens beside it. A little past the cremation ground was the Sheetala tala, where a huge cactus was worshipped as the patron of the snakes. There was a Thakur bari with the temple of Lakshmi-Gobinda. Then came the post office, and after it the Thakur bari where the Durga image was made and the puja was held, in a <em>mandap</em>, with the temple beside it and an open ground in front. Every afternoon after the puja they scattered <em>batasha</em> — <em>batasha loot</em>, we called it — and we children grabbed them. After that there was a jute godown, where the jute was kept after the harvest. And opposite it was our big <em>atchala</em>.Our houses stood inside one big enclosure. There was only one way in, and it went past the atchala.</p>
+<a class="xref" href="#village"><i>Sketch: the way in from the khal</i><span>See it drawn, with every place he named.</span></a><p><em>The walk as he gave it, from the canal to the family&rsquo;s gate. The order is his; the distances are not.</em></p>
+<h3 id="the-atchala">The atchala</h3>
+<p>The atchala was a huge hall, two or three storeys high, twenty or twenty-five feet, square, on eight posts. It was built of thick <em>sal</em> timber, with a thatched roof, and wooden <em>chowkis</em> were set out inside. Two or three hundred people could sit in it, like a banquet hall. Everyone sat there and did all kinds of work. First there was <em>kheuri</em>: shaving and cutting nails. Our <em>napit</em> came and did it. The napits were not Muslims; they were napits. Meetings were held there. And there was a big stage, and at Durga Puja, at night, plays were put on: historical stories like <em>Chandragupta</em> and <em>Siraj-ud-Daulah</em>, and many others.</p>
+<p>Once they put me in a play. It was <em>Dhatri Panna</em>, and they made me Panna&rsquo;s son, a little child. Dhatri Panna gave away her own son, for her master.</p>
+<p>Outside the atchala there was a big pump. The water came from very deep in the ground. Everyone carried it home in buckets and kept it in the house. We did not drink it straight; it was boiled.</p>
+<a class="xref" href="#village"><i>Sketch: the atchala</i><span>A single-storey hall under an eight-sloped thatched roof.</span></a><p><em>No photograph of the atchala is known to survive. This impression follows Chira Ranjan&rsquo;s description and the eight-sloped roof that gives such halls their name.</em></p>
+<h3 id="our-house">Our house</h3>
+<p>Our part of the family was called the <em>Purba Hissa</em>, the eastern share. In our compound each brother had his own house: my father&rsquo;s, and beside it my Bara Jethamasai&rsquo;s, then my Mejo Jethamasai&rsquo;s, and so on.</p>
+<p>The houses were all of mud. Our roof was thatched with straw; my uncles&rsquo; houses had tin roofs. To build pucca walls, the family had set up its own big brick kiln. I remember it being fired while we were there, so that the bricks would bake, and when the bricks were ready the walls were to be built. Some of our relatives already had pucca houses.</p>
+<p>My father&rsquo;s house had four rooms: three bedrooms and a <em>baithakkhana</em>, a drawing room. There was no latrine in the house. Behind the house was a huge courtyard, and behind that a huge backyard. The latrine was in a corner of the backyard, and the cowshed was at the far end. At night we did not go out to it, because there was the fear of thieves and dacoits.</p>
+<p>Inside, before the eating room, was the <em>dhaner gola</em>, a long granary into which the paddy was poured. In my uncles&rsquo; houses we kept coconuts — we had many coconut trees, and there would be a hundred or two hundred ripe coconuts at a time — and jute, and <em>supari</em> from our own betel-nut trees. These were sold. In the middle of all the houses was a ground, and all the children played football there.</p>
+<p>By the pond there was a big verandah. When I was small they kept me there in a <em>khoar</em>, a pen of split bamboo, a playpen, so that I could not wander off, and my <em>thakuma</em>, my father&rsquo;s mother, Annada Sundari, sat beside it. Everyone was afraid of her. She could not see well. If any outsider came into the house from the back, she would call out &ldquo;<em>Ke re? Ke re?</em>&rdquo; — Who&rsquo;s there? — and since she could not see, she would curse him and throw something at him.</p>
+<p>My Bara Jethamasai was a lawyer; he had passed his law and was an educated man. He was Kanu-da&rsquo;s father. My Bara Jethima was a rich man&rsquo;s daughter, from a big zamindar family of Galimpur, with many guns, gold and plenty of money. As part of her marriage, every year her family sent food to our house by boat: rice, dal, onions, all kinds of vegetables. Every year.</p>
+<a class="xref" href="#village"><i>Sketch: inside the Purba Hissa</i><span>The homestead, house by house.</span></a><p><em>The enclosure as he remembers it. Where he did not say where something stood, it sits in the box below.</em></p>
+<h3 id="our-kitchen-and-our-food">Our kitchen and our food</h3>
+<p>The kitchen was a separate building, only for cooking and eating, and it had two parts. In one part only my thakuma&rsquo;s food was cooked, all vegetarian. In the other part the <em>amish</em> food was cooked, the fish and meat. Chicken was not allowed. Chicken was called Muslim, and it was completely forbidden in our house. We had ducks and duck eggs, fish, and goat meat. We did not keep goats.</p>
+<p>The eating room was very big, and we sat on the floor to eat. There was nothing called breakfast. In the morning we ate at home in our own house, as my mother arranged it: <em>muri</em>, <em>khoi</em>, <em>chira</em>, <em>sabu</em> with milk, bananas, mangoes and other fruit, and <em>pitha</em>. At lunch and dinner the grown-ups sat and ate together. We children ate separately — my Didi, my little brother and I — and sometimes they fed us by hand.</p>
+<h3 id="our-animals">Our animals</h3>
+<p>We had twenty or thirty ducks, with their own duck house. In the morning the eggs were collected and the ducks were fed, and then they walked off to the pond by themselves and came back after dark. Sometimes they did not come back, often the young ones, and we children went to look. They would be out in the middle of the pond, because of the jackals. The jackals often carried off a duck. We were afraid of the jackals.</p>
+<p>We had a big cowshed with about a dozen cattle: six or eight bullocks for ploughing and four or five cows for milk. Muslim workers came every morning to milk the cows and bring us the milk. We did not sell the milk; we drank it ourselves. The same men took the bullocks out to plough.</p>
+<p>On Poila Baisakh there was a ritual. The house was decorated with <em>alpana</em> in rice paste, and everyone had to bathe with turmeric, neem leaves and other things. The women of the house arranged it all and lit the lamps. We children made garlands of a flower — I don&rsquo;t remember which flower — with little bells, and these were put on the cattle, and alpana was painted on their foreheads.</p>
+<h3 id="the-land-and-the-people-who-worked-it">The land and the people who worked it</h3>
+<p>We Guha Roys had many <em>praja</em>. The family gave them land to farm and to build their houses on, and a monthly allowance for their keep. In return there was the dhobi bari — the washerman&rsquo;s house, where I was sold — who washed and ironed our clothes; there was the napit bari; there was the <em>teli</em> bari, who made oil, mustard oil and others; and many other households. It was a whole economy. The Muslims supplied labour, ran errands and did other work, and in winter they tapped the date palms for the juice and made <em>gur</em>.</p>
+<p>Our fields were outside the homestead, huge fields, and each one had its own name. You could not see them from the house; you had to go there. We hardly went. The Muslims did all the work, and my father and uncles supervised. We grew <em>mete alu</em> — not sweet potato, a kind of yam, big ones dug out of the ground — and chillies, lots of chillies, and tomatoes and cucumbers, and peas. The mangoes and lychees were sold. Jute was sold: sacks and sacks of jute went to the jute mills. All of these were cash crops, and all were sold.</p>
+<p>We wove nets and set them in the paddy fields, and <em>koi</em> fish were caught in them. There were <em>chanda</em>, <em>chapila</em>, <em>shing</em>, <em>magur</em>, prawns and others. The <em>tal</em> trees, the palmyras, had two uses. From the trunk they made the <em>donga</em>, a narrow boat that went very fast. In the monsoon it was essential, because it was the only way to reach the fields. And a trunk was hollowed out, closed at one end, with holes cut in it and some food put inside, and sunk in the water. When it was lifted after two or three months it was full of countless fish. We did not sell those fish. We kept them alive in a <em>chaubachcha</em>, a water tank. There were small turtles too; they were kept outside, and they were eaten.</p>
+<h3 id="festivals-and-visitors">Festivals and visitors</h3>
+<p>Once a month, in the evening, there was a <em>mela</em> at the place of a Muslim <em>pir</em>. I have forgotten his name. First everyone sang, and then <em>sinni</em> was made and handed out, in the late afternoon and evening.</p>
+<p>In Shraban, people came to the house dressed as Shiva. It was their profession. They danced in Shiva&rsquo;s guise and we gave them money, and we children watched. Many came dressed as Kali too.</p>
+<h3 id="a-boy-s-day">A boy&rsquo;s day</h3>
+<p>I was a nine-year-old boy. What activities would I have? I went to school, I made mischief all day, I played. We caught <em>phoring</em>, dragonflies, and tied thread to their tails. We made kites and flew them, and put <em>manja</em> on the strings. We made all kinds of animals out of coconut leaves. We peeled the bark from the palm and made a <em>dugdugi</em>, a little drum, and played it. Nobody taught us; we children did it ourselves.</p>
+<p>I played with boys like me, of our own family: Kanu-da, and Nikhil, and Kartik, and many others.</p>
+<p>Next door someone sold peanuts, whole, in the shell. We hunted for fallen <em>supari</em>, sold them, and with the money bought peanuts and ate them.</p>
+<p>We caught <em>tiktiki</em>, house lizards, found their eggs and kept them warm under our arms to hatch them. We caught butterflies. In the evening, before going to the temple, there were fireflies glowing all around. We put them inside a <em>dhutura</em> flower, closed its mouth, and carried it like a torch. That is what we boys did. Proper play.</p>
+<p>The older boys of our family went to Calcutta to study. We had Suju Dada, of the Purba Hissa, who studied at Calcutta University, and we gave him great respect. When he came home, he had a small two-storey room, Japanese style, up a staircase, and he played gramophone records there. We would go and watch.</p>
+<h3 id="bhajal-mia">Bhajal Mia</h3>
+<p>Bhajal Mia was my caretaker. For six months of the year he worked on the ships as a <em>khalasi</em>, a seaman, and for six months he was here. On the ships he went all over the world, to London and everywhere. One day he brought <em>pitha</em> from his own home and fed it to me. For that, Bhajal Mia was scolded.</p>
+<h3 id="nights-in-the-village">Nights in the village</h3>
+<p>There was no electricity, only hurricane lanterns. When the sun set, the day was over, and everyone went inside. People in the village were afraid of ghosts. At night Gopal Da had to go down to the pond to wash the fish.</p>
+<p>We were afraid of thieves too. Our houses were mud, so thieves would cut through the wall and tunnel into a room. One night they got into the room where my sister was and tore the necklace from her neck. She screamed, &ldquo;<em>O Ma go!</em>&rdquo; We did not understand that thieves had come. They told her, &ldquo;Say <em>Durga, Durga</em>, and it will go away.&rdquo; In the morning we saw that the wall had been cut through and all the gold was gone. The police were far away, at the Ramganj thana, five to seven kilometres, and to get there you had to go by boat. There was no telephone.</p>
+<blockquote class="hist">
+<p><strong>Historical note — ducks and chickens.</strong> For centuries caste Hindus in Bengal treated chicken, hens&rsquo; eggs, onions and garlic as &ldquo;Muslim food&rdquo; and kept them out of their kitchens; the taboo on chicken lasted in many Hindu households until the mid-twentieth century. Duck and duck eggs took their place. An old saying held that you could tell a village household&rsquo;s religion from its yard: ducks for a Hindu family, chickens for a Muslim one.</p>
+<p><strong>Historical note — the atchala.</strong> Bengal&rsquo;s builders named a roof by its <em>chalas</em>, its sloping faces. A <em>do-chala</em> has two, a <em>char-chala</em> four, and an <em>at-chala</em> eight: a double roof with four slopes on each level. The same forms were used for Bengal&rsquo;s temples.</p>
+<p><strong>Historical note — Bhajal Mia&rsquo;s ships.</strong> Noakhali was one of the districts that crewed Britain&rsquo;s merchant fleet. From the eighteenth century, lascars, as Asian seamen were called, were recruited from Sylhet, Noakhali and Chittagong, and crew lists show the deck and engine crews of many British ships drawn largely from Sylhet and Noakhali. In 1903 more than 36,000 of the 247,000 seamen on British merchant ships were lascars.</p>
+<p><strong>Historical note — Dhatri Panna.</strong> Panna Dai was the nurse of Udai Singh II, the infant prince of Mewar, in the sixteenth century. When an assassin came for the prince, she put her own son, Chandan, in his place, and saved the prince at the cost of her child. The story has been told in Bengali by Sachin Sengupta among others; which version the village staged is not recorded.</p>
+<p><strong>Historical note — the donga.</strong> The palmyra-trunk dugout Chira Ranjan describes is still made and sold in Bangladesh. Its trade peaks in the monsoon months of Shraban and Bhadro, when flooded fields can only be crossed by boat.</p>
+<p><strong>Historical note — Shiva at the door.</strong> The performers Chira Ranjan remembers were <em>bahurupis</em>, &ldquo;people of many forms&rdquo;: folk artists who dressed as Shiva, Kali and other deities and went from village to village, living for centuries on the alms of the households they visited.</p>
+<p><strong>Editor&rsquo;s note.</strong> Chira Ranjan names the cactus shrine as Sheetala&rsquo;s. In Bengal the goddess of snakes is usually Manasa, whose sacred plant is the cactus-like <em>sij</em>; Sheetala is the goddess of smallpox. Which goddess was worshipped there is not recorded. Nor is the name of the sister whose necklace was taken, or the end of the story of Bhajal Mia.</p>
+<p><strong>Historical note — Srirampur in numbers.</strong> When Gandhi&rsquo;s party arrived in Srirampur in November 1946, his secretary Pyarelal recorded that the village had 582 families before the riots: 382 Muslim and 200 Hindu. The figure fits the district as a whole. In the 1941 census Noakhali was more than four-fifths Muslim, one of the most heavily Muslim districts of Bengal, while much of the land was held by Hindu families like the Guha Roys and much of it was farmed by Muslim tenants. That arrangement of landlord and tenant, divided along religious lines, is part of what the propagandists of 1946 would exploit.</p>
+<p><strong>Historical note — the Japanese bombing.</strong> Chira Ranjan&rsquo;s &ldquo;Japanese bombing&rdquo; refers to the air raids of the Second World War, after Japan occupied Burma in 1942. Calcutta was bombed in December 1942 and again in December 1943, and Chittagong, the next district east of Noakhali, became a front-line base. Many Bengali families who worked in the towns sent their households back to their ancestral villages, as the Guha Roy brothers did.</p>
+</blockquote>
+<h2 id="chapter-3-dudu-kaka-and-the-chandpur-days"><small>Chapter 3</small>Dudu Kaka and the Chandpur Days</h2>
+<p class="first">My Chhota Kaka, my father&rsquo;s youngest brother, was the favourite of the whole Guha Roy family. We children lovingly called him Dudu Kaka.</p>
+<p>Because the eldest brother was so much older than the others, Mejha Jethamasai, my father and Dudu Kaka grew up very close to one another. They respected Bara Jethamasai next only to my grandfather, as the guardian of the family, and Bara Jethima was like a second mother to them. She treated Dudu Kaka as her own son.</p>
+<p>Mejha Jethamasai was in government service in the Revenue Department, first as an <em>amin</em>, a land surveyor, and later as a tehsildar, a revenue officer. It was a transferable job that moved him from district to district.</p>
+<h3 id="a-bank-manager-on-the-meghna">A bank manager on the Meghna</h3>
+<p>After Dudu Kaka graduated in Comilla, Bara Jethamasai, who had influence there, helped him get the post of manager at the Comilla Banking Corporation, and he was posted to Chandpur. The bank gave him a two-storey manager&rsquo;s bungalow in a fine neighbourhood on the bank of the Meghna.</p>
+<p>Chandpur stands where the great rivers meet. The Brahmaputra joins the Ganges at Goalundo, and their combined waters fall into the Meghna near Chandpur, so that below the town the river is about four miles wide.</p>
+<p>Except in the rains, Dudu Kaka cycled home to Srirampur every Saturday and rode back to Chandpur on Monday for the office. Srirampur was only 15 kilometres away by road. In the rainy season he came by boat.</p>
+<p>After their marriage Dudu Kaka and Kakima made their home in Chandpur. Because of his position they soon came to know the town&rsquo;s elite and its business and government circles, and their circle of friends grew — Nirmal Guha Roy, Bhuta Bose, Sheetal Guha Roy, Nakul Guha Roy, Prithis Roy and others. Kakima was a very modern, fashionable and educated lady, and popular in Chandpur society. They lived there about seven years, and those years were very memorable for them.</p>
+<p>Both their children, Jhuntu (Pinaki Ranjan) and Layla, were born in Chandpur. The <em>annaprashan</em> — the first-rice ceremony — of each was held at Srirampur with great pomp.</p>
+<p>Two things happened in their Chandpur years that are worth telling.</p>
+<h3 id="the-storm-on-the-meghna">The storm on the Meghna</h3>
+<p>One beautiful Sunday, Dudu Kaka hired a <em>bajra</em>, a large houseboat, for an evening on the Meghna with Kakima and some friends. They were enjoying themselves with music and cards.</p>
+<p>When the boat was well out into the river, the weather suddenly turned stormy. The boatman lost control. The bajra pitched and bucked, and Kakima was thrown overboard into the storm. There was a great commotion; Kakima was not a strong swimmer. By God&rsquo;s grace, and with the help of boatmen nearby, she was rescued. All through that stormy night those boatmen kept watch over the bajra, with great difficulty, and brought it safely back.</p>
+<h3 id="the-journey-to-meher-kali-bari">The journey to Meher Kali Bari</h3>
+<p>The second happened about six months before Jhuntu was born. Dudu Kaka and Kakima decided to go to Meher Kali Bari, a renowned Shakta <em>pithasthan</em> — a seat of the goddess — to make a vow, a <em>manat</em>.</p>
+<p>Hindu and Muslim pilgrims alike believe the goddess there is truly <em>jagrata</em>, awake. Whatever boon you hope for, once you receive Devi Maa&rsquo;s blessing, it is surely granted by her grace. But there is a catch. You must have her permission to come. Without it, no one succeeds in reaching her and praying for her blessing. I do not know whether Dudu Kaka and Kakima received a message from her in a dream. But they decided to go.</p>
+<p>To reach the shrine you go by boat, crossing part of the Meghna and the Dakatia rivers. There the goddess is present in the form of a very large banyan tree. It is said that the great tantric <em>sadhak</em> Sarbananda meditated beneath it some five hundred years ago, had a vision of Devi Maa, and attained his goal.</p>
+<p>Dudu Kaka and Kakima made every preparation and set out by boat from Chandpur. They travelled for two nights and could not get there. Near a char in the Meghna their boat capsized, and they could go no farther. They had to give up the journey and return to Chandpur.</p>
+<p><em>The shrine had answered my own parents&rsquo; prayer. See &ldquo;How I came to be born,&rdquo; in Chapter 2.</em></p>
+<blockquote class="hist">
+<p><strong>Historical note — the bank and the shrine.</strong> The Comilla Banking Corporation was founded in Comilla in 1914 by Narendra Chandra Dutta and became one of the great Bengali-owned banks of the east. In December 1950 it merged with three other Bengal banks to form the United Bank of India, which was in turn absorbed into Punjab National Bank in 2020. The Meher Kali Bari stands today at Shahrasti in Chandpur district, Bangladesh, and still draws thousands of pilgrims at Kali Puja. Tradition there holds that Sarbananda attained his vision of the goddess in her ten forms on Poush Sankranti, which made the place a <em>siddha pitha</em>. There is still no image of Kali in the shrine; worship is offered at an altar beneath a tree. Chira Ranjan remembered it as a banyan; local accounts today call it a <em>jina</em> tree.</p>
+</blockquote>
+<h2 id="chapter-4-the-gathering-storm-1946"><small>Chapter 4</small>The Gathering Storm, 1946</h2>
+<p><em>A historical chapter by the editor. Chira Ranjan was nine in 1946 and saw only what came to his own door. This chapter sets out what was happening around Srirampur in the months before that night.</em></p>
+<h3 id="calcutta-august">Calcutta, August</h3>
+<p>By the summer of 1946 the end of British rule was in sight, and the question was what would replace it. A British Cabinet Mission had proposed a loose union; negotiations between the Indian National Congress and the Muslim League collapsed. The League, led by Muhammad Ali Jinnah, called on Muslims across India to observe 16 August 1946 as &ldquo;Direct Action Day&rdquo; in support of a separate homeland, Pakistan. In Bengal, where the League governed under Chief Minister H. S. Suhrawardy, the day was declared a public holiday.</p>
+<p>What followed in Calcutta became known as the Great Calcutta Killing. For four days the city burned. Muslims attacked Hindus and Hindus and Sikhs attacked Muslims; the army was called in only after the violence was well under way. Around 4,000 people were killed and some 100,000 left homeless. The Viceroy, Lord Wavell, told London that the Hindus and Sikhs had been &ldquo;every bit as fierce&rdquo; as the Muslims, and that more Muslims than Hindus had probably died. Each community came away convinced of its own grievance.</p>
+<h3 id="noakhali-september">Noakhali, September</h3>
+<p>The news, and rumours far worse than the news, travelled east by steamer and by word of mouth. Noakhali was more than four-fifths Muslim, a district of small cultivators, many of them tenants on land owned by Hindu families. Through September, contemporary reports describe a campaign of pressure on Hindus across the Ramganj and Begumganj police-station areas — the area around Srirampur. Hindu shops were boycotted and picketed. Muslim boatmen refused to carry Hindu passengers. In the first week of September, Hindu shops in the Sahapur market were looted. A Hindu Congressman&rsquo;s son, Devi Prasanna Guha of Babupur village, also under Ramganj police station, was murdered. Hindu villagers petitioned the District Magistrate for protection and offered to pay for it themselves.</p>
+<p>The most powerful voice in the area was Gulam Sarwar Husseini, the <em>pir</em> of Shyampur Dayra Sharif and a former member of the Bengal legislature. His speeches that autumn urged revenge for Calcutta. Chira Ranjan remembered &ldquo;fundamentalists brought in from outside,&rdquo; preaching that the land belonged to the Muslims and that Hindus must convert or leave. Contemporary reporters also described organisers from outside the district, including demobilised soldiers who had served in the Second World War, though others insisted that most attackers were local men.</p>
+<h3 id="kojagari-lakshmi-puja-10-october">Kojagari Lakshmi Puja, 10 October</h3>
+<p>The violence began on 10 October 1946, the night of Kojagari Lakshmi Puja, when Hindu households were at worship. After a meeting at the Sahapur bazar, crowds attacked Hindu shops and moved on to the zamindari office of Surendranath Bose at Narayanpur. Another crowd marched on Karpara, the home of Rajendralal Roychowdhury, president of the Noakhali Bar and a leader of the Hindu Mahasabha. His family and neighbours held off the attackers for a day. On 11 October the house was overrun and Rajendralal was killed; most of his family died with him.</p>
+<p>Over the following week the violence spread across the Ramganj, Begumganj, Raipur, Lakshmipur, Chhagalnaiya and Sandwip police-station areas of Noakhali, and into the Hajiganj, Faridganj, Chandpur, Laksham and Chauddagram areas of neighbouring Tippera — more than two thousand square miles. Witnesses described the same pattern again and again. Crowds of hundreds or thousands arrived at a Hindu homestead and demanded a &ldquo;subscription&rdquo; to the League. Then they looted the house and set it on fire. Families were told to convert to Islam or die, and men were made to recite the <em>kalma</em>. Temples and household images were destroyed. Women&rsquo;s conch-shell bangles were broken and the vermilion wiped from their foreheads. Roads were dug up and boats stopped on the canals so that no one could escape. Many women were abducted and forcibly married.</p>
+<p>News reached Calcutta only after several days. Acharya J. B. Kripalani, then president of the Congress, toured the district with his wife Sucheta in late October. He concluded that the attacks had been prepared in advance, that local officials had been warned and had done nothing, and that the police had not intervened. The army took about ten days to reach the edge of the affected area, and more than a month to comb the countryside.</p>
+<h3 id="how-many">How many?</h3>
+<p>No one knows how many died. The Bengal government&rsquo;s official figure was about 200. Other contemporary estimates ran into the thousands. Historians generally agree that the number of deaths was far smaller than in Calcutta, but that the scale of forced conversion, abduction, looting and arson was unprecedented, and that it was aimed at driving out an entire community. Somewhere between 50,000 and 75,000 Hindus fled the area alive; tens of thousands more were trapped in their villages, converted under duress and living at the mercy of their neighbours. The Guha Roys were among those who got out.</p>
+<p>The chain of reprisal did not stop in Noakhali. From late October, Hindu mobs in Bihar killed Muslims in their thousands, in revenge for Noakhali; then came the Punjab. Within ten months India was partitioned. Noakhali became part of East Pakistan, and later of Bangladesh.</p>
+<h2 id="chapter-5-october-1946-the-night-we-left"><small>Chapter 5</small>October 1946: The Night We Left</h2>
+<p class="first">Then, suddenly, a great change came into our lives. We renounced our age-old ancestral house and became refugees.</p>
+<p>In October 1946, in still-undivided India, came the great Hindu–Muslim riot of Noakhali. Fundamentalist Muslims brought in from outside were preaching that all the land belonged to the Muslims; that the Hindus were exploiting them and enjoying all the fruits and benefits at their cost; and that therefore, as Hindus, they did not deserve to be there. Either they must convert to Islam and stay, or leave the place. Otherwise they would be eliminated.</p>
+<p>Our ancestral house was burnt out and completely destroyed by goons. Driven out by a Muslim mob of about two thousand armed men carrying all kinds of weapons, we left in the dead of night and made for the protection of the Ramgunge thana, the police station, where the Bengal Government of the day had laid out temporary camps.</p>
+<p>I was nine years old. The second phase of my life began that night.</p>
+<p>Our large joint family had broken apart. We were now a single unit: my parents, my elder sister, myself, my younger brother, my youngest sister — and Gopal Da.</p>
+<h3 id="the-night-we-went-into-the-jungle">The night we went into the jungle</h3>
+<p><em>Told to Josh, December 2026, translated from Bengali.</em></p>
+<p>When we first came out of the house, we went to the houses of our Muslim tenants — poor tenants. They were very poor. They let us stay, but they were in no position to keep us there. Then they themselves said it was not safe for us there. Go to Chhadu Bhuiyan, they said — I think that was his name, Chhadu Bhuiyan, something like that. It had been arranged with him; we were to go to his house. He was a very well-known man among the Muslims of our area.</p>
+<p>We went there. At Chhadu Bhuiyan&rsquo;s house they gave us something to eat — no, eating was not allowed; we drank some water. Then Chhadu Bhuiyan told us it was not safe there either, and that we should go into the jungle. In a little while, he said, your house will be burned. Go there before that, or the men may come here. That jungle was a jungle of <em>kochu</em> plants. So we went there. Then we heard the sound of our house burning: <em>thus, thas, thas</em>.</p>
+<p>My mother and I hid there. Didi was not with us. She was in Chandpur, studying.</p>
+<blockquote class="fam">
+<p><strong>From the family&rsquo;s memory.</strong> The family remembers that Maya, Chira Ranjan&rsquo;s Didi, fourteen in 1946, had been sent ahead to Chandpur because they feared she would be abducted. Mihir was four and the youngest sister, Nupur, one; whether they were in the jungle with him and his mother is not recorded. His mother, Amiya, used to say the name of the man who sheltered them; the family remembers it as a name with an &ldquo;N&rdquo; in it, and Chira Ranjan remembers &ldquo;Chhadu Bhuiyan&rdquo;. Which is right is not settled. Historians of Noakhali record both sides of that October: Muslims who attacked their Hindu neighbours, and Muslims who hid and protected them (Parvez Rahaman, <em>Hindu-Muslim Relations during the Long Partition of Bengal: The Case of Noakhali, 1946–65</em>, 2024). The Guha Roys owed their first shelter to poor Muslim tenants and to a Muslim notable who warned them before the fire.</p>
+<p><strong>Historical note — Ramganj.</strong> The Ramganj police station that the Guha Roys fled to stood at the centre of the worst-affected area; the riots had begun a few miles away, at Sahapur and Karpara. Accounts of the time describe Hindus sheltering with relatives or in makeshift camps across the Ramganj police-station area. Srirampur itself, Gandhi&rsquo;s party later recorded, was two miles to the north-west.</p>
+</blockquote>
+<h2 id="chapter-6-the-camp-at-ramgunge"><small>Chapter 6</small>The Camp at Ramgunge</h2>
+<p class="first">Our life in the makeshift camp at Ramgunge was lived under great threat.</p>
+<p>We were put in a <em>pat gudam</em>, a tin-roofed warehouse for jute. About a hundred people — men and women, the old and the children — slept in one gudam. There were ten or twelve of these tin godowns, holding thousands of refugees like us from the villages all around. Ours stood on the bank of a big khal where boats plied for transport.</p>
+<p>Twice a day <em>khichuri</em> — rice and lentils cooked together — was made in the kitchens and handed out. The sanitary conditions were pathetic. The bad sanitation, and the poor, unhygienic food and water, made people ill. Security around the camps was lax.</p>
+<p>We lived an uncertain stretch of time there as forcibly displaced people. Life was very dull and sad, and the women and children lived in constant fear. Not knowing what would become of us made us very sad and gloomy. When it rained, it was worse.</p>
+<h3 id="the-elders-who-stayed-behind">The elders who stayed behind</h3>
+<p>The Muslims did not allow my father, or the other heads of the Guha Roy clan, who were senior to him, to join us in the camp. Here I must explain how the clan&rsquo;s whole system of decision-making worked.</p>
+<p>Because of their positions, the Bara Karta and the Mejha Karta — my father — stayed behind in our burnt-out house, under pressure from the local Muslims. With the Chhota Karta, the heads of the clan remained in the village to try to bring some peace. They were watched all the time. They tried to calm the anger of the poor Muslims, but everything was in vain because of the fundamentalists imported from outside. Their effort, of course, failed.</p>
+<p>The fundamentalist propaganda in Noakhali grew day by day, and with it the threat to the lives of the Bara Karta and the Mejha Karta. In the camp we were terribly worried and prayed for their safety all the time. Gopal Da stayed with my father throughout, to look after him, and we were very worried for him too.</p>
+<p>My father was willing to join us in the camp. But the Bara Karta refused to leave his ancestral house, where the Guha Roys had lived for 350 or 400 years.</p>
+<blockquote class="hist">
+<p><strong>Historical note — the camps.</strong> Ramganj was a market town on a navigable canal, and its <em>pat gudams</em> — the corrugated-iron warehouses where jute was stored before shipment — were among the few large covered spaces in the district. The Bengal government later offered a rehabilitation grant of Rs 250 per affected household — counting a whole joint family as one household, a decision relief workers protested. When Gandhi lived at Srirampur that winter, a social worker asked him whether the refugees in the &ldquo;Ramgunj refugee camp&rdquo; should be told to go home to Srirampur. Not yet, Gandhi said; they should wait.</p>
+</blockquote>
+<h2 id="chapter-7-refuge-in-chandpur"><small>Chapter 7</small>Refuge in Chandpur</h2>
+<p class="first">After about a month in the camp we finally got permission, and an armed military escort, to leave by boat for my Jethamasai&rsquo;s house in Chandpur town. This time my father and Gopal Da were able to come with us.</p>
+<p>Mejha Jethamasai, my father&rsquo;s elder brother, was by then the tehsildar of Chandpur, a senior government official. He had a beautiful two-storey bungalow on the bank of a tributary of the Padma, and we stayed there under his hospitality.</p>
+<p>My parents were in a miserable condition, in body and in mind. My father fell ill; perhaps he had developed a heart problem. The uncertainty of providing for a family of five gave him terrible nightmares. My mother, too, became unwell.</p>
+<p>While we were in Chandpur, Dudu Kaka came to see us from Narayanganj, near Dhaka, where he was by then posted as manager of a large bank.</p>
+<blockquote class="hist">
+<p><strong>Historical note — Gandhi in Noakhali.</strong> Gandhi reached Noakhali late. The violence began on 10 October 1946; he landed at Chandpur on 6 November, almost four weeks later, and on 20 November settled in Srirampur itself, where, his secretary Pyarelal recorded, only three of the village&rsquo;s two hundred Hindu families remained. He stayed until 2 January 1947 and then walked from village to village through the district until March. The families who escaped remember two things about him: that he came late, though what was happening was known to everyone, and that he urged them to go back to their villages — to appease, as they saw it, the very people who meant to loot them again — when every house had been burned and looted and there was nothing to go back to. (His party also recorded one exchange in which he told the refugees at the Ramganj camp to wait before going home.) Gopal Da, Josh remembers, used to say that he gave Gandhi goat&rsquo;s milk when Gandhi came. For the history of his mission, see the sources at the end of this book and <a href="https://www.mkgandhi.org/newannou/Gandhis-search-for-harmony-in-Noakhali.php">Gandhi&rsquo;s search for harmony in Noakhali</a>.</p>
+</blockquote>
+<h2 id="chapter-8-partition-and-the-refugee-years"><small>Chapter 8</small>Partition and the Refugee Years</h2>
+<p class="first">After the Partition of India in 1947, we migrated to West Bengal, leaving behind all our physical assets. From a life of affluence my family went to a life of frugality. We were now called refugees, and as refugees we went on living.</p>
+<p>With only his mental assets, my father managed to start a small business in a place called Baruipur, in South 24 Parganas, and in time he was able to build a small house there. I lived with my uncle in Bhawanipur, in Kolkata, to pursue my studies.</p>
+<p>Even in those difficult times, my parents and my family wanted us to be well educated. I worked to become an articulate, educated man, and I qualified as a Chartered Accountant at a young age. My earning life began at nineteen. My small earnings were precious: they kept my studies going and gave my parents a little help.</p>
+<h3 id="my-father">My father</h3>
+<p>Then, suddenly, a heartbreaking thing happened. My father died in 1962. It was an after-effect of Partition, and of all the toil and difficulty of rehabilitating us. His body was worn out, his mind and heart were broken, and he died before his time. It was a very sad moment in our lives.</p>
+<p>All the responsibility of the family fell on me, though I knew very little about life.</p>
+<figure class="ph"><img src="photos/0ca1db07f5.jpg" alt="Thakurma in a white sari among coconut palms" loading="lazy"><figcaption>Amiya, Chira Ranjan&rsquo;s mother, in the white sari she wore after Rohini Mohan&rsquo;s death in 1962.</figcaption></figure>
+<figure class="ph"><img src="photos/33ef1d44a8.jpg" alt="The Guha Roy family in front of a house, sepia" loading="lazy"><figcaption>The family, in the years after 1962. Left to right: Chira Ranjan&rsquo;s younger brother Mihir; his elder sister Maya, his Didi, and her husband, Anil Ray; his youngest sister, Nupur, in spectacles, half-hidden behind their mother; their mother, Amiya; the wife of his cousin, the youngest son of his Jethamasai, whom he calls Boudi; and Chira Ranjan.</figcaption></figure>
+<figure class="ph"><img src="photos/7a4b62a917.jpg" alt="The same family group, rearranged" loading="lazy"><figcaption>The same day, rearranged. Chira Ranjan stands at the far left, his brother Mihir at the far right.</figcaption></figure>
+<figure class="ph"><img src="photos/d4a76a640b.jpg" alt="Baba as a young man in a suit and tie" loading="lazy"><figcaption>Chira Ranjan as a young man.</figcaption></figure>
+<figure class="ph"><img src="photos/c6a7084042.jpg" alt="Baba leaning on his Standard car, WBC 4335" loading="lazy"><figcaption>Chira Ranjan with his Standard car, West Bengal registration WBC 4335, the roof piled with luggage.</figcaption></figure>
+<blockquote class="hist">
+<p><strong>Historical note — the refugees of Bengal.</strong> The Guha Roys were part of one of the largest migrations of the twentieth century. Unlike the Punjab, where populations crossed the new border in a few terrible months of 1947, Bengal&rsquo;s Hindus left East Pakistan in waves over decades — after Noakhali in 1946, at Partition in 1947, after the riots of 1950, and again and again after that. The 1951 census of India counted about 2.5 million refugees from East Bengal, some 2 million of them in West Bengal; refugees made up more than a quarter of Calcutta&rsquo;s population. Many families like the Guha Roys — educated, landed, and suddenly landless — rebuilt their lives in the suburbs and small towns south of the city, places like Baruipur. A whole generation of their sons, like Chira Ranjan, put themselves through school and professional examinations while supporting parents who had lost everything. Rohini Mohan Guha Roy, who had been the Mejha Karta of a clan that ran its own lands for four centuries, died a refugee fifteen years after leaving Srirampur.</p>
+</blockquote>
+<h2 id="chapter-9-marriage-and-a-new-journey"><small>Chapter 9</small>Marriage and a New Journey</h2>
+<p class="first">After both my sisters were married, my mother and my elder sister decided it was time for me to marry. I was thirty-one. The match came from the family of some distant relatives of ours.</p>
+<p>On 4 December 1968, Monica came into my life and became my loving wife. It was my pleasant journey from bachelorhood to married life. We started our life together — a new journey.</p>
+<figure class="ph"><img src="photos/ba51be9010.jpg" alt="Baba and Monica seated at their wedding" loading="lazy"><figcaption>The wedding, 4 December 1968. Chira Ranjan wears the groom&rsquo;s white topor; Monica wears the bride&rsquo;s crown.</figcaption></figure>
+<figure class="ph"><img src="photos/8441c17e31.jpg" alt="The bride and groom, with children crowding in" loading="lazy"><figcaption>The wedding, with the children of the house crowding in to watch.</figcaption></figure>
+<p>Our daughter Mishti was born on 29 September 1969.</p>
+<p>On 28 December 1969 I left Kolkata for Delhi with a job, and I have lived there ever since to pursue my work. Monica and Mishti joined me in Delhi on 18 June 1970.</p>
+<p>Our life went on in Delhi, and we met the new challenges of life. There were many ups and downs, and we travelled successfully through all of them.</p>
+<blockquote class="hist">
+<p><strong>Historical note — a Bengali wedding.</strong> The tall white headdress Chira Ranjan wears in the wedding photographs is the <em>topor</em>, and Monica&rsquo;s crown the <em>mukut</em>; both are made of <em>shola</em>, the pith of a marsh plant carved by hand by Bengal&rsquo;s craftsmen, and worn only once. In a Bengali Hindu wedding the bride and groom first see each other in the <em>shubho drishti</em>, the auspicious glance, before the priest joins their hands in <em>sampradan</em>. In a family that had lost its ancestral house two decades earlier, the rituals were one of the few things that had crossed the border whole.</p>
+</blockquote>
+<h2 id="chapter-10-the-family-years-1970-2020"><small>Chapter 10</small>The Family Years, 1970–2020</h2>
+<p class="first">New visitors came into our lives. God gave us two beautiful gifts: our sweet daughter, Mishti, and our son, Josh.</p>
+<figure class="ph"><img src="photos/c2e2f63937.jpg" alt="Monica in profile" loading="lazy"><figcaption>Monica.</figcaption></figure>
+<h3 id="the-1970s-the-world-udaipur-and-josh">The 1970s: the world, Udaipur, and Josh</h3>
+<p>In August 1972 we went on a tour of Europe and saw the Olympic Games in Munich. In August 1974 we toured Europe and America.</p>
+<p>In April 1976 we went to Udaipur. On 10 May 1977, Josh was born in Calcutta. In May 1978 we left Udaipur for Kolkata.</p>
+<figure class="ph"><img src="photos/11b2ca66cd.jpg" alt="Monica with a baby in a garden" loading="lazy"><figcaption>Monica&rsquo;s youngest sister with Josh as a baby.</figcaption></figure>
+<h3 id="the-1980s-a-house-of-our-own">The 1980s: a house of our own</h3>
+<p>In January 1980 we came back to Delhi. In December 1981 we moved into our own house in CR Park.</p>
+<p>On 4 June 1984 my younger brother, Mihir, passed away. It was a tragic death at a young age: he was forty-six, and he suffered a cerebral stroke. [Editor&rsquo;s note: the family remembers Mihir as four years old in October 1946, which would make him about forty-two in 1984.] That same year I left DLF and started my own business.</p>
+<figure class="ph"><img src="photos/48f5a27871.jpg" alt="Baba being garlanded" loading="lazy"><figcaption>Chira Ranjan at his farewell from Hindustan Zinc, garlanded by the man who later became the company&rsquo;s chairman.</figcaption></figure>
+<p>In 1985 Maa and Gopal Da came to live with us in Delhi.</p>
+<p>In April 1988 Josh went away to school in Gwalior. On 18 December 1988, Maa passed away.</p>
+<figure class="ph"><img src="photos/d919cb765a.jpg" alt="Thakurma reading" loading="lazy"><figcaption>Amiya, his mother, reading, in the Delhi years.</figcaption></figure>
+<figure class="ph"><img src="photos/db27e2e0ec.jpg" alt="Baba smiling in a striped shirt" loading="lazy"><figcaption>Chira Ranjan at home in the 1980s.</figcaption></figure>
+<p>In May 1989 all four of us went to Europe and America together.</p>
+<h3 id="the-1990s-mishti-s-family-and-josh-to-america">The 1990s: Mishti&rsquo;s family, and Josh to America</h3>
+<p>Mishti was engaged on 24 June 1990 and married Indranil on 8 June 1991. Their son, Abheek, was born on 24 January 1994, and their daughter, Harsha, in June 1997.</p>
+<p>Josh came back to Delhi from Gwalior in March 1993 and studied in Delhi from 1993 to 1995. In August 1995 he went to the USA for his studies.</p>
+<p>In April 1996 came the public issue of Floratech.</p>
+<figure class="ph"><img src="photos/3b271e8cea.jpg" alt="Monica on a red sofa" loading="lazy"><figcaption>Monica at home.</figcaption></figure>
+<figure class="ph"><img src="photos/4d5c4ea730.jpg" alt="A family picnic on a lawn" loading="lazy"><figcaption>At the farmhouse Chira Ranjan bought in the 1990s at Behrampur, near Gurgaon: Chira Ranjan seated, Monica under her umbrella, with Nandita, the wife of his late brother Mihir, and their daughter Nina.</figcaption></figure>
+<h3 id="the-2000s">The 2000s</h3>
+<p>In February 2001 Nina, my late brother Mihir&rsquo;s daughter, was married in Delhi. That year Josh came back from the USA. In 2003 he went back to Boston for his MBA.</p>
+<p>In 2004 I had a heart attack.</p>
+<p>In 2005 Josh was engaged to Elizabeth in the USA, and in 2006 Josh and Liz were married in Delhi.</p>
+<h3 id="the-2010s-grandchildren-and-hard-years">The 2010s: grandchildren, and hard years</h3>
+<p>In 2010 Josh came back to India to start his own business, and that year Ella was born. In 2011 Josh went back to the USA for a job. Amiya, named after my mother, was born in 2013.</p>
+<p>In July 2014 Monica had her accident.</p>
+<p>In 2015 and 2016 we travelled to the UK and the USA. In 2017 I was very sick. In 2018 Josh and Liz separated. In 2019 we went to the UK and the USA again.</p>
+<p>In March 2020 came the menace of the COVID-19 virus.</p>
+<figure class="ph"><img src="photos/21027d6f2c.jpg" alt="Monica playing Chinese checkers with grandchildren" loading="lazy"><figcaption>Monica at a game of Chinese checkers with the grandchildren.</figcaption></figure>
+<figure class="ph"><img src="photos/17e78ac045.jpg" alt="Baba and Monica on a trip to the hills" loading="lazy"><figcaption>Chira Ranjan and Monica on a winter trip to the hills, with their son, Josh.</figcaption></figure>
+<h3 id="where-we-are">Where we are</h3>
+<p>Both our children are settled abroad. Indranil and Mishti live in London with Abheek and Harsha. Josh is settled in San Francisco with his two beautiful daughters, Ella and Amiya. We are very proud of them. They are in constant touch with us through FaceTime and visits. We are a happy family.</p>
+<figure class="ph"><img src="photos/af894e71af.jpg" alt="Baba seated, Monica standing beside him" loading="lazy"><figcaption>Chira Ranjan and Monica.</figcaption></figure>
+<figure class="ph"><img src="photos/23a238a73a.jpg" alt="Baba and Monica in a gondola in Venice" loading="lazy"><figcaption>Venice, on one of their journeys abroad.</figcaption></figure>
+<figure class="ph"><img src="photos/dc76473cf5.jpg" alt="Baba and Monica sharing a stein" loading="lazy"><figcaption>Chira Ranjan and Monica share a stein of beer on one of their journeys abroad.</figcaption></figure>
+<figure class="ph"><img src="photos/90ab108d95.jpg" alt="Baba and Monica dancing" loading="lazy"><figcaption>Dancing together, later in life.</figcaption></figure>
+<blockquote class="hist">
+<p><strong>Historical note — Chittaranjan Park.</strong> The house Chira Ranjan and Monica moved into in December 1981 stood in a colony built for people like him. In 1954, East Bengali refugees working in Delhi formed the East Pakistan Displaced Persons Association and lobbied for land. In the early 1960s the government laid out the EPDP Colony on rocky ground near Kalkaji: about 2,150 plots in blocks A to K, open to people displaced from East Pakistan who were gainfully employed in Delhi. Its residents first called it Purbachal, &ldquo;the eastern land&rdquo;; it was later renamed Chittaranjan Park, after the patriot C. R. Das. Today it is Delhi&rsquo;s &ldquo;mini-Bengal,&rdquo; famous for its Durga Pujas. Thirty-five years after fleeing Srirampur in the night, the boy from Noakhali came home to a neighbourhood made by, and for, the refugees of East Bengal.</p>
+<p><strong>Historical note — Munich, 1972.</strong> The Games of the XX Olympiad ran from 26 August to 11 September 1972. They are remembered above all for the attack on the Israeli team in the Olympic Village on 5–6 September, in which eleven Israeli athletes and coaches were killed. Chira Ranjan&rsquo;s note records only that he and Monica saw the Olympics in August, at the start of the Games.</p>
+</blockquote>
+<h2 id="epilogue-fifty-years"><small>Epilogue</small>Fifty Years</h2>
+<p><em>From Chira Ranjan&rsquo;s words to family and friends on his and Monica&rsquo;s fiftieth wedding anniversary, 4 December 2018.</em></p>
+<p>Friends,</p>
+<p>Fifty years ago, on 4 December 1968, I married Monica. It was my pleasant journey from bachelorhood to married life.</p>
+<p>We Guha Roys belong to the erstwhile East Bengal — then a part of India, before Partition in 1947 — to the district of Noakhali, to the village named Roysrirampur. My father was a leading man in the village and held an important position on the Union Board. We were an affluent family of agriculturists and exporters. We were two brothers and two sisters; I was second in line, my sister being the eldest. All but one of us are still here. My younger brother had a tragic death at a young age, at forty-six; he suffered a cerebral stroke.</p>
+<p>After the Partition we migrated to West Bengal, leaving behind all our physical assets. From a life of affluence, we went to a life of frugality. But even in difficult times my parents wanted us to be well educated, and I became a Chartered Accountant at a young age. My father died in 1962, broken by all he had been through, and the responsibility of the family fell on me, knowing very little about life.</p>
+<p>After both my sisters were married, my mother and my elder sister decided I should marry, and Monica came into my life and became my loving wife. From Kolkata I left for Delhi with a job, and our life went on there, meeting new challenges. There were many ups and downs, and we travelled successfully through this journey. God gave us two beautiful gifts, Mishti and Josh. Both are settled abroad now — Mishti with Indranil, Abheek and Harsha in London, Josh with his two beautiful daughters, Ella and Amiya, in San Francisco. We are very proud of them. They are in constant touch with us through FaceTime and visits. We are a happy family.</p>
+<p>This is not the end of the story. Today Monica and I are here to celebrate, and to meet all of you, our friends and relatives, and to greet you with a young heart and great hope for the future. We pray to Almighty God for your well-being and a smooth journey through life.</p>
+<p>With our best wishes.</p>
+<h2 id="afterword">Afterword</h2>
+<p class="first">My father finished these pages in 2020 and left some of the chapters he had planned unwritten. In December 2026, when he was eighty-nine, I sat with him with a recorder and asked him to tell them. He spoke in Bengali. I have translated him as closely as I can, and his words from those conversations are in Chapter 2.</p>
+<p>He walked me into his village from the canal. He told me about the ducks that slept out in the middle of the pond for fear of the jackals; the play at Durga Puja in which he was cast as the son a mother gave away; the Muslim seaman who fed him rice cakes from his own home; and the fireflies the boys carried to the temple in a datura flower.</p>
+<p>Some things he did not tell me: which night of October 1946 the mob came, what became of the elders who stayed behind, the name of the sister who died young. Where his memory stops, this book stops too. The rest is here, in his words.</p>
+<p><em>— Josh Guharoy, December 2026</em></p>
+<h2 id="appendix-a-the-family"><small>Appendix A</small>The Family</h2>
+<p class="first">The family as Chira Ranjan names it in his notes. Names the notes do not give are left out, not guessed.</p>
+<p><strong>The eight generations.</strong> Chira Ranjan&rsquo;s own ancestry tree names the paternal line, father to son, each with his wife:</p>
+<ol>
+<li>Roy Jeevban Guha Roy and Maheswari</li>
+<li>Kalika Prasanna Guha Roy and Nandamukhi</li>
+<li>Roy Saran Guha Roy and Hari Priya</li>
+<li>Sree Krishna Guha Roy and Annapurna</li>
+<li>Kasiswar Guha Roy and Uma Sundari</li>
+<li>Kalicharan Guha Roy and Annada Sundari — his grandparents</li>
+<li>Rohini Mohan Guha Roy and Amiya — his parents</li>
+<li>Chira Ranjan Guha Roy, the author of this book</li>
+</ol>
+<p>His mother&rsquo;s parents were Chandra Mohan Sur Roy and Suhasini Sur Roy. The family&rsquo;s gotra on his father&rsquo;s side is Kashyapa; on his mother&rsquo;s side, Bashyaba. Nothing is recorded of the generations before Roy Jeevban. Kalicharan and Annada Sundari had both died before 1946.</p>
+<a class="xref" href="#family"><i>The family tree</i><span>Eight generations, and the people of the story.</span></a><h2 id="appendix-b-a-timeline"><small>Appendix B</small>A Timeline</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>In Chira Ranjan&rsquo;s life</th>
+<th>In the world around him</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>c. 1600</td>
+<td>Guha Roys settle at Srirampur under Raja Lakshman Manikya</td>
+<td>Bhulua is one of the twelve <em>bhuiya</em> lordships of Bengal</td>
+</tr>
+<tr>
+<td>1937</td>
+<td>14 June: born at Srirampur, Ramgunge thana, Noakhali</td>
+<td>Provincial elections in British India</td>
+</tr>
+<tr>
+<td>1942–44</td>
+<td>Grandfather&rsquo;s sons return home to Srirampur</td>
+<td>Japanese air raids on Bengal; Bengal famine of 1943</td>
+</tr>
+<tr>
+<td>16 Aug 1946</td>
+<td>—</td>
+<td>Direct Action Day; Great Calcutta Killing</td>
+</tr>
+<tr>
+<td>10 Oct 1946</td>
+<td>—</td>
+<td>Noakhali riots begin, Ramganj police-station area</td>
+</tr>
+<tr>
+<td>Oct 1946</td>
+<td>Family shelters with poor Muslim tenants, then at Chhadu Bhuiyan&rsquo;s house; Chira Ranjan and his mother hide in a kochu jungle and hear the house burn; then the Ramgunge camp. He is nine; his Didi, Maya, is already in Chandpur</td>
+<td>Violence spreads across Noakhali and Tippera</td>
+</tr>
+<tr>
+<td>c. Nov 1946</td>
+<td>Family leaves the camp by boat for Chandpur, under military escort</td>
+<td>20 Nov: Gandhi settles in Srirampur</td>
+</tr>
+<tr>
+<td>15 Aug 1947</td>
+<td>After Partition, family migrates to West Bengal</td>
+<td>Partition; Noakhali becomes part of East Pakistan</td>
+</tr>
+<tr>
+<td>c. 1956</td>
+<td>Begins earning, at nineteen</td>
+<td>—</td>
+</tr>
+<tr>
+<td>1962</td>
+<td>Father, Rohini Mohan, dies</td>
+<td>—</td>
+</tr>
+<tr>
+<td>4 Dec 1968</td>
+<td>Marries Monica</td>
+<td>—</td>
+</tr>
+<tr>
+<td>29 Sep 1969</td>
+<td>Mishti born</td>
+<td>—</td>
+</tr>
+<tr>
+<td>28 Dec 1969</td>
+<td>Moves to Delhi for a job</td>
+<td>—</td>
+</tr>
+<tr>
+<td>18 Jun 1970</td>
+<td>Monica and Mishti join him in Delhi</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Aug 1972</td>
+<td>Europe tour; Munich Olympics</td>
+<td>Games of the XX Olympiad</td>
+</tr>
+<tr>
+<td>Aug 1974</td>
+<td>Europe and America tour</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Apr 1976</td>
+<td>Goes to Udaipur</td>
+<td>—</td>
+</tr>
+<tr>
+<td>10 May 1977</td>
+<td>Josh born</td>
+<td>—</td>
+</tr>
+<tr>
+<td>May 1978</td>
+<td>Leaves Udaipur for Kolkata</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Jan 1980</td>
+<td>Returns to Delhi</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Dec 1981</td>
+<td>Moves into own house in CR Park</td>
+<td>—</td>
+</tr>
+<tr>
+<td>4 Jun 1984</td>
+<td>Younger brother Mihir dies of a stroke</td>
+<td>—</td>
+</tr>
+<tr>
+<td>1984</td>
+<td>Leaves DLF, starts own business</td>
+<td>—</td>
+</tr>
+<tr>
+<td>1985</td>
+<td>Maa and Gopal Da come to Delhi</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Apr 1988</td>
+<td>Josh goes to school in Gwalior</td>
+<td>—</td>
+</tr>
+<tr>
+<td>18 Dec 1988</td>
+<td>Maa dies</td>
+<td>—</td>
+</tr>
+<tr>
+<td>May 1989</td>
+<td>All four travel to Europe and America</td>
+<td>—</td>
+</tr>
+<tr>
+<td>24 Jun 1990</td>
+<td>Mishti engaged</td>
+<td>—</td>
+</tr>
+<tr>
+<td>8 Jun 1991</td>
+<td>Mishti marries Indranil</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Mar 1993</td>
+<td>Josh returns to Delhi from Gwalior</td>
+<td>—</td>
+</tr>
+<tr>
+<td>24 Jan 1994</td>
+<td>Grandson Abheek born</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Aug 1995</td>
+<td>Josh leaves for the USA to study</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Apr 1996</td>
+<td>Floratech public issue</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Jun 1997</td>
+<td>Granddaughter Harsha born</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Feb 2001</td>
+<td>Nina, Mihir&rsquo;s daughter, married in Delhi</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2001</td>
+<td>Josh returns from the USA</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2003</td>
+<td>Josh goes to business school in Boston</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2004</td>
+<td>Heart attack</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2005</td>
+<td>Josh engaged to Elizabeth</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2006</td>
+<td>Josh and Liz married in Delhi</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2010</td>
+<td>Josh returns to India; granddaughter Ella born</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2011</td>
+<td>Josh returns to the USA</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2013</td>
+<td>Granddaughter Amiya born</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Jul 2014</td>
+<td>Monica&rsquo;s accident</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2015–16</td>
+<td>Travels to the UK and USA</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2017</td>
+<td>Very sick</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2018</td>
+<td>Josh and Liz separate</td>
+<td>—</td>
+</tr>
+<tr>
+<td>4 Dec 2018</td>
+<td>Fiftieth wedding anniversary</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2019</td>
+<td>Travels to the UK and USA</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Mar 2020</td>
+<td>—</td>
+<td>COVID-19 pandemic; India&rsquo;s national lockdown</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="appendix-c-chapters-he-planned"><small>Appendix C</small>Chapters He Planned</h2>
+<p class="first">Chira Ranjan&rsquo;s plan for the first phase of his life included these chapters. His notes list them but do not fill them.</p>
+<ul>
+<li>The landscape of our village</li>
+<li>The landscape of our community living</li>
+<li>The landscape of our house, with sketches</li>
+<li>The constitution of our community and its power structure: the shared buildings and facilities; the land allotted to the people who served us all; the religious festivals; the school, post office, temple, meeting place and bored well</li>
+<li>Our direct joint family, its houses, and visits during puja, festivals and ceremonies</li>
+<li>How the elders worked, and how we children behaved</li>
+<li>Our religious and other festivals, and how we enjoyed them</li>
+<li>My personal memories of events, of my relatives and of my parents</li>
+<li>Gopal Da&rsquo;s later years, and what became of him</li>
+<li>One day in the refugee camp, and how much worse it was in the rain</li>
+<li>How the clan&rsquo;s whole system of decision-making worked</li>
+</ul>
+<p><em>In December 2026 Chira Ranjan told his son Josh about the house, the village, the shared buildings, the people who served the family, the festivals and his own boyhood. Those accounts appear in Chapter 2, with sketches drawn from them. The visits between the four hissas&rsquo; houses, the elders&rsquo; working day and a day in the camp were not recorded.</em></p>
+<h2 id="notes-and-sources">Notes and Sources</h2>
+<p class="first">Chira Ranjan&rsquo;s own notes, written in 2020, are the source for every passage in his voice. The historical notes draw on the sources below. Quotations from them are kept short.</p>
+<p><strong>Noakhali before 1946</strong></p>
+<ul>
+<li>J. E. Webster, <em>Eastern Bengal District Gazetteers: Noakhali</em> (Allahabad: Pioneer Press, 1911) — the &ldquo;revenue records&rdquo; behind Chapter 1.</li>
+</ul>
+<p><strong>The riots of 1946</strong></p>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Noakhali_riots">Noakhali riots</a>, Wikipedia — dates, affected police stations, Kojagari Lakshmi Puja, Rajendralal Roychowdhury, Gulam Sarwar Husseini, official and other casualty estimates.</li>
+<li>Contemporary reports quoted in the Noakhali and Partition literature, including S. L. Ghosh&rsquo;s reports for the <em>Amrita Bazar Patrika</em> (October–November 1946) and Acharya J. B. Kripalani&rsquo;s findings after his visit of 22 October 1946.</li>
+<li>For the wider Bengal story, see Joya Chatterji, <em>The Spoils of Partition: Bengal and India, 1947–1967</em> (Cambridge, 2007).</li>
+<li><a href="https://www.thestatesman.com/opinion/gandhis-struggle-in-noakhali-1503501726.html">The Statesman, &ldquo;Gandhi&rsquo;s struggle in Noakhali&rdquo;</a> — Calcutta Killing casualty figures.</li>
+</ul>
+<p><strong>Further history: Gandhi in Noakhali</strong></p>
+<ul>
+<li><a href="https://paperspast.natlib.govt.nz/newspapers/NA19461107.2.59">Northern Advocate, 7 November 1946</a> — Gandhi&rsquo;s arrival at Chandpur by train and steamer.</li>
+<li><a href="https://www.pressreader.com/india/hindustan-times-lucknow/20200815/281900185570496">Hindustan Times, 15 August 2020</a> — the Chandpur meeting and the two deputations.</li>
+<li><em>The Collected Works of Mahatma Gandhi</em>, vol. 86 — statement to the press and prayer speech at Srirampur, 20 November 1946.</li>
+<li>Pyarelal, <a href="https://www.mkgandhi.org/ebks/last-phase-vol-9-part2.pdf"><em>Mahatma Gandhi: The Last Phase</em></a> (Ahmedabad: Navajivan) — Srirampur&rsquo;s location, its 582 families, Gandhi&rsquo;s cottage, the Ramgunj refugee camp.</li>
+<li>Rajmohan Gandhi, <a href="https://rajmohangandhi.com/index.php/articles/long-road-noakhali-manipur">&ldquo;The long road from Noakhali to Manipur&rdquo;</a> — six weeks at Srirampur; departure on 2 January 1947.</li>
+<li>Nirmal Kumar Bose, <a href="https://www.mkgandhi.org/ebks/my-days-with-gandhi-nirmalkumar-bose.pdf"><em>My Days with Gandhi</em></a> (Calcutta: Nishana, 1953).</li>
+</ul>
+<p><strong>Chandpur and the Meher Kali Bari</strong></p>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/United_Bank_of_India">United Bank of India</a>, Wikipedia — the Comilla Banking Corporation, 1914–1950.</li>
+<li><a href="https://www.bssnews.net/district/443693">BSS News, 9 November 2026</a> — the Meher Kali Bari at Shahrasti today. On ritual child-&ldquo;selling&rdquo; in eastern India, see the <a href="https://www.ebsco.com/articles/religion-and-philosophy/8cc646f0-9126-5546-8e93-1cab4da262f4/customary-child-selling-and-the-untouched-mother-in-western-odisha-india-understanding-the-legitimatization-of-caste-hierarchy">Journal of the Royal Anthropological Institute, vol. 30, no. 4 (2024)</a>; on cowries as currency in Bengal, <a href="https://livehistoryindia.com/story/eras/slave-trade-bengal">Live History India</a>.</li>
+</ul>
+<p><strong>Chapter 2, village life</strong> (Chira Ranjan&rsquo;s interviews with Josh, December 2026, and the following)</p>
+<ul>
+<li><a href="https://www.jawharsircar.com/articles/are-bengalis-turning-vegetarian.html">Jawhar Sircar, &ldquo;Are Bengalis Turning Vegetarian?&rdquo;</a>, and <a href="https://www.business-standard.com/article/opinion/the-politics-of-vegetarianism-118010501285_1.html">Business Standard, &ldquo;The politics of vegetarianism&rdquo;</a>: chicken as &ldquo;Muslim food&rdquo;; ducks in Hindu yards.</li>
+<li><a href="https://en.wikipedia.org/wiki/Bengal_roofs">Bengal roofs</a>, Wikipedia: the at-chala.</li>
+<li><a href="https://www.rmg.co.uk/stories/blog/library-archive/researching-asian-crew-members-archives">Royal Museums Greenwich, &ldquo;Researching Asian crew members&rdquo;</a>; Journal of Global History (Cambridge); Victoria University of Wellington thesis, <em>Unfortunate Strangers: Lascars in the British Maritime World</em>: lascars from Noakhali, and the 1903 figures.</li>
+<li><a href="https://dailypioneer.com/2017/state-editions/hindi-play-panna-dhai-staged-at-bharat-bhavan.html">The Daily Pioneer, 31 May 2017</a>: Panna Dai.</li>
+<li><a href="https://www.tbsnews.net/node/736662">The Business Standard (Bangladesh), &ldquo;Narail&rsquo;s donga market&rdquo;</a>, and The Independent (Dhaka), 2 August 2017: the donga.</li>
+<li><a href="https://www.outlooktraveller.com/explore/story/72155/bengals-masters-of-disguise">Outlook Traveller, &ldquo;Bengal&rsquo;s Masters of Disguise&rdquo;</a>: the bahurupis.</li>
+<li><a href="https://www.britannica.com/topic/Manasa">Manasa</a>, Britannica.</li>
+</ul>
+<p><strong>Refugees and Chittaranjan Park</strong></p>
+<ul>
+<li>Shibaji Pratim Basu, <a href="https://ir.vidyasagar.ac.in/jspui/bitstream/123456789/4511/1/Shibaji%20Pratim%20Basu.pdf">refugee study</a>, Vidyasagar University — 1951 census refugee figures.</li>
+<li><a href="https://en.wikipedia.org/wiki/East_Bengali_refugees">East Bengali refugees</a>, Wikipedia.</li>
+<li><a href="https://en.wikipedia.org/wiki/Chittaranjan_Park">Chittaranjan Park</a>, Wikipedia; <a href="https://www.outlookindia.com/opinion/opinion-chittaranjan-park-delhis-mini-bengal-turns-salt-and-pepper-50-news-366130">Outlook, &ldquo;Chittaranjan Park: Delhi&rsquo;s Mini Bengal Turns Salt-and-Pepper 50&rdquo;</a>.</li>
+</ul>
+<p><strong>Archival pictures for the print edition</strong></p>
+<p>Photographs of the 1946 events belong to archives and must be licensed before printing. The collections most worth approaching: the Photo Division, Government of India, and the Nehru Memorial Museum and Library for Gandhi in Noakhali; Margaret Bourke-White&rsquo;s <em>LIFE</em> photographs of the Calcutta Killing; the Wikimedia Commons images of the Roychowdhury house at Karpara; and, for Srirampur and Ramganj today, a commissioned photographer or the Gandhi Ashram Trust at Joyag, Noakhali.</p>
+<p><em>Photographs: the Guha Roy family collection.</em></p></article></div>
+</section>
+
+<style>
+.words input{width:100%;max-width:420px;min-height:48px;font:16px Literata,serif;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);margin-bottom:22px}
+.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 28px;margin:0;padding:0;list-style:none}.wgrid li{padding:10px 0;border-bottom:1px solid var(--line)}.wgrid b{font:600 18px Fraunces,serif;color:var(--river)}.wgrid span{display:block;font-size:15px;color:var(--ink2)}
+.gl{cursor:help;text-decoration:underline dotted var(--ochre);text-underline-offset:4px}
+#pop{position:absolute;z-index:30;max-width:280px;background:var(--ink);color:var(--bg);font:15px/1.45 Literata,serif;padding:10px 14px;border-radius:10px;box-shadow:0 10px 30px -10px rgba(0,0,0,.5);display:none}
+</style>
+<section class="band words" id="words"><div class="wrap">
+<div class="sec-h"><div><p class="kicker">Words from desh</p><h2>A small glossary</h2></div><p>The Bengali words in the book. In the book they are underlined with dots: tap one to see what it means.</p></div>
+<label for="wq" class="kicker" style="display:block">Find a word</label><input id="wq" type="search" placeholder="khal, atchala, pitha…" autocomplete="off">
+<ul class="wgrid" id="wgrid"></ul></div></section>
+<div id="pop" role="tooltip"></div>
+
+<style>
+.arc{background:var(--bg2)}.agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+.agrid h3{font-size:21px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--red)}
+.agrid ul{list-style:none;margin:0;padding:0}.agrid li{margin:0 0 14px}.agrid a{font-weight:600;text-decoration-thickness:1px;text-underline-offset:3px}.agrid span{display:block;font-size:14.5px;color:var(--ink2)}
+.film a::before{content:"▶ ";color:var(--red);font-size:12px}
+</style>
+<section class="band arc" id="archive"><div class="wrap">
+<div class="sec-h"><div><p class="kicker">Archive and films</p><h2>Where to look further</h2></div><p>The sources behind the historical notes, and places to find the villages today. Links open on the original sites.</p></div>
+<div class="agrid">
+<div><h3>Noakhali and Srirampur</h3><ul>
+<li><a href="https://www.archive.org/details/noakhali00webs">Noakhali District Gazetteer, 1911</a><span>J. E. Webster's survey, the “revenue records” Chira Ranjan drew on for Chapter 1.</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Bhulua_Kingdom">The kingdom of Bhulua</a><span>The Sur rajas, Sriram Khan's Srirampur and Lakshman Manikya.</span></li>
+<li><a href="https://en.banglapedia.org/index.php/Ramganj_Upazila">Ramganj Upazila, Banglapedia</a><span>The thana where the family sheltered, today in Lakshmipur district.</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Bengal_roofs">Bengal roofs: chala and at-chala</a><span>The eight-sloped roof form of the village atchala.</span></li>
+<li><a href="https://www.openstreetmap.org/?mlat=23.105&amp;mlon=90.875#map=13/23.115/90.862">Ramganj and its surroundings on OpenStreetMap</a><span>Pyarelal placed Srirampur two miles north-west of the Ramganj police station.</span></li>
+</ul></div>
+<div><h3>1946</h3><ul>
+<li><a href="https://en.wikipedia.org/wiki/Noakhali_riots">The Noakhali riots</a><span>Dates, the police-station areas affected, and the contested death tolls.</span></li>
+<li><a href="https://en.banglapedia.org/index.php/Local_Government">Union Boards and local government, Banglapedia</a><span>The Bengal Village Self-Government Act of 1919 and the office Dadu held.</span></li>
+<li><a href="https://en.banglapedia.org/index.php/Krishak_Praja_Party">Krishak Praja Party, Banglapedia</a><span>Fazlul Huq's party of peasants and tenants, Dadu's party.</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Gholam_Sarwar_Husseini">Ghulam Sarwar Husseini</a><span>The Ramganj member of the Assembly from 1937, and his part in October 1946.</span></li>
+<li><a href="https://jewlscholar.mtsu.edu/bitstreams/b8fa80c5-4442-4ebd-8b94-b2a3ae7c1cc0/download">Parvez Rahaman, Hindu-Muslim Relations in Noakhali, 1946–65</a><span>A 2024 study of the Muslims who attacked and the Muslims who protected.</span></li>
+<li><a href="https://www.mkgandhi.org/newannou/Gandhis-search-for-harmony-in-Noakhali.php">Further history: Gandhi in Noakhali</a><span>He arrived late, settled in emptied Srirampur on 20 November 1946, and urged the families to go home. Archival film: <a href="https://player.bfi.org.uk/free/film/watch-mahatma-gandhi-noa-khali-march-1947-online">BFI, 1947</a>.</span></li>
+</ul></div>
+
+<div><h3>Pictures to explore</h3><ul>
+<li><a href="https://commons.wikimedia.org/wiki/Category:At-chala_temples">At-chala buildings</a><span>The eight-sloped roof of the village atchala, in photographs.</span></li>
+<li><a href="https://commons.wikimedia.org/wiki/Category:Houses_in_Bangladesh">Village houses of Bangladesh</a><span>Mud walls, thatch and tin, much as Chira Ranjan describes his family's houses.</span></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Boat_and_ship_heritage_of_Bengal.png">The boats of Bengal</a><span>An illustrated chart of the region's traditional boats.</span></li>
+<li><a href="https://commons.wikimedia.org/wiki/Category:Ramganj_Upazila">Ramganj today</a><span>Photographs and maps of the upazila where Srirampur lies.</span></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Ramganj_Upazila_mauza_geocode_map_-_Small_Area_Atlas_Lakshmipur.svg">Mauza map of Ramganj</a><span>Bangladesh Bureau of Statistics map of the upazila's villages, 2017.</span></li>
+</ul></div>
+<div><h3>After Partition</h3><ul>
+<li><a href="https://www.bssnews.net/district/443693">Meher Kalibari, Shahrasti, Chandpur</a><span>The shrine where Chira Ranjan's parents prayed for a son, still crowded at Kali Puja (BSS, 2026).</span></li>
+<li><a href="https://en.wikipedia.org/wiki/Chittaranjan_Park">Chittaranjan Park, Delhi</a><span>Begun as the East Pakistan Displaced Persons Colony; Chira Ranjan's home from 1981.</span></li>
+<li><a href="https://1947partitionarchive.org/">The 1947 Partition Archive</a><span>Oral histories of Partition survivors, and a place to record Chira Ranjan's.</span></li>
+</ul></div>
+</div></div></section>
+
+<style>
+.foot{background:var(--deep);color:#b9cbcc;font-size:15px}.foot .wrap{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between}.foot b{color:#fff;font:600 20px Fraunces,serif}.foot p{margin:4px 0}
+</style>
+<footer class="band foot"><div class="wrap"><div><b>The Guha Roys of Srirampur</b><p>Chira Ranjan Guha Roy's words are his own, edited only for English. Historical notes are sourced in the book.</p></div><div><p>Edited by Josh Guharoy</p><p>Last updated 9 December 2026</p></div></div></footer>
+
+<script>
+{
+const NS='http://www.w3.org/2000/svg';
+const R=(a,b)=>a+Math.random()*(b-a);
+/* hero: tree lines and fireflies */
+const far=document.getElementById('far'),near=document.getElementById('near'),fl=document.getElementById('flies');
+let s='';for(let x=-20;x<1460;x+=R(26,48)){const h=R(150,240);s+=`<use href="#betel" x="${x}" y="${560-h}" width="${h*.27}" height="${h}" class="sway" style="animation-delay:${R(-6,0)}s"/>`}
+for(let x=-40;x<1460;x+=R(90,160)){const h=R(80,130);s+=`<ellipse cx="${x}" cy="560" rx="${h*.8}" ry="${h*.45}" fill="currentColor"/>`}
+far.innerHTML=s;
+s='';[[40,300],[150,240],[620,330],[700,260],[1250,310],[1350,250]].forEach(([x,h])=>{s+=`<use href="#coco" x="${x}" y="${566-h}" width="${h*.6}" height="${h}" class="sway" style="animation-duration:${R(6,9)}s"/>`});
+s+='<path d="M0 568 C200 556 400 572 700 562 C1000 552 1200 570 1440 560 V572 H0Z" fill="currentColor"/>';near.innerHTML=s;
+s='';for(let i=0;i<34;i++){s+=`<circle class="ff" cx="${R(20,1420)}" cy="${R(330,560)}" r="${R(1.6,3)}" style="animation-delay:${R(-3,0)}s;animation-duration:${R(2.2,4.6)}s"/>`}fl.innerHTML=s;
+
+/* drawing kit for the sketches */
+const K={
+tree:(x,y,r,c='var(--leaf)')=>`<path d="M${x} ${y} V${y-r*1.1}" stroke="var(--mud)" stroke-width="${r/5}"/><circle cx="${x-r*.45}" cy="${y-r*1.3}" r="${r*.7}" fill="${c}"/><circle cx="${x+r*.45}" cy="${y-r*1.35}" r="${r*.75}" fill="${c}"/><circle cx="${x}" cy="${y-r*1.85}" r="${r*.8}" fill="${c}"/><circle cx="${x+r*.25}" cy="${y-r*2}" r="${r*.35}" fill="#fff" opacity=".12"/>`,
+palm:(x,y,h)=>`<path d="M${x} ${y} C${x+2} ${y-h*.4} ${x-2} ${y-h*.7} ${x+1} ${y-h}" stroke="var(--ink2)" stroke-width="2" fill="none"/><g fill="var(--leaf2)"><path d="M${x+1} ${y-h} c-8 -6 -16 -4 -20 4 c7 -4 13 -5 20 -4z"/><path d="M${x+1} ${y-h} c8 -6 16 -4 20 4 c-7 -4 -13 -5 -20 -4z"/><path d="M${x+1} ${y-h} c-3 -9 -1 -15 3 -18 c-2 6 -2 12 -3 18z"/><path d="M${x+1} ${y-h} c6 -8 11 -10 15 -10 c-5 4 -10 7 -15 10z"/><path d="M${x+1} ${y-h} c-6 -8 -11 -10 -15 -10 c5 4 10 7 15 10z"/></g>`,
+hut:(x,y,w,h,roof='var(--thatch)',wall='var(--mud)',mono)=>{const d=w*.5,dx=d*.6,dy=-d*.34,rh=w*.3,R=mono||roof,Wl=mono||wall,P=mono||'var(--ochre)',I=mono?'':'var(--ink)',ey=t=>y-h+3-Math.sin(Math.PI*t)*5,ry=t=>y-h-rh+dy/2-Math.sin(Math.PI*t)*4;let o=mono?'':`<ellipse cx="${x+w/2+dx/2}" cy="${y+4+dy/2}" rx="${w*.66}" ry="7" fill="#000" opacity=".1"/>`;
+o+=`<path d="M${x-7} ${y+5} H${x+w+7} l${dx} ${dy} H${x-7+dx}Z" fill="${P}" opacity="${mono?1:.75}"/><rect x="${x-7}" y="${y}" width="${w+14}" height="7" fill="${P}"/>`;
+o+=`<path d="M${x+w} ${y} L${x+w+dx} ${y+dy} V${y+dy-h} L${x+w+dx/2} ${y+dy/2-h-rh+3} L${x+w} ${y-h}Z" fill="${Wl}"/>`+(mono?'':`<path d="M${x+w} ${y} L${x+w+dx} ${y+dy} V${y+dy-h} L${x+w+dx/2} ${y+dy/2-h-rh+3} L${x+w} ${y-h}Z" fill="#000" opacity=".16"/>`);
+o+=`<rect x="${x}" y="${y-h}" width="${w}" height="${h}" fill="${Wl}"/>`+(mono?'':`<rect x="${x+w*.42}" y="${y-h*.72}" width="${w*.16}" height="${h*.72}" fill="var(--ink)" opacity=".55"/><rect x="${x+w*.12}" y="${y-h*.66}" width="${w*.12}" height="${h*.26}" fill="var(--ink)" opacity=".35"/>`);
+o+=`<path d="M${x+w+dx/2} ${y-h-rh+dy/2+2} L${x+w+9+dx/2} ${y-h-rh+dy/2} L${x+w+4+dx} ${y-h+3+dy} L${x+w+dx} ${y-h+dy+6}Z" fill="${R}"/>`;
+o+=`<path d="M${x-9} ${ey(0)} Q${x+w/2} ${y-h-8} ${x+w+9} ${ey(1)} L${x+w+9+dx/2} ${ry(1)} Q${x+w/2+dx/2} ${y-h-rh+dy/2-9} ${x-9+dx/2} ${ry(0)}Z" fill="${R}"/>`;
+if(!mono){for(let i=1;i<14;i++){const t=i/14,X=x-9+t*(w+18);o+=`<path d="M${X} ${ey(t)} L${X+dx/2} ${ry(t)}" stroke="${I}" stroke-opacity="${roof.includes('tin')?.22:.16}" stroke-width="1"/>`}o+=`<path d="M${x-9} ${ey(0)} Q${x+w/2} ${y-h-8} ${x+w+9} ${ey(1)}" stroke="${I}" stroke-opacity=".45" stroke-width="2" fill="none"/>`}
+return o},
+atchala:(cx,y,s,mono)=>{const T=mono||'var(--thatch)',W=mono||'#7a5a3a',P=mono||'var(--ochre)',k=v=>v*s;let o='';
+o+=`<rect x="${cx-k(300)}" y="${y-k(12)}" width="${k(600)}" height="${k(12)}" fill="${P}"/>`;
+[-280,-150,150,280].forEach(d=>{o+=`<rect x="${cx+k(d)-k(7)}" y="${y-k(96)}" width="${k(14)}" height="${k(84)}" fill="${W}"/>`});
+o+=`<path d="M${cx-k(318)} ${y-k(86)} Q${cx} ${y-k(104)} ${cx+k(318)} ${y-k(86)} L${cx+k(168)} ${y-k(160)} L${cx-k(168)} ${y-k(160)}Z" fill="${T}"/>`;
+o+=`<rect x="${cx-k(160)}" y="${y-k(180)}" width="${k(320)}" height="${k(22)}" fill="${W}"/>`;
+if(!mono)[-110,-40,30,100].forEach(d=>{o+=`<rect x="${cx+k(d)}" y="${y-k(176)}" width="${k(24)}" height="${k(13)}" fill="var(--ink)" opacity=".45"/>`});
+o+=`<path d="M${cx-k(190)} ${y-k(170)} Q${cx} ${y-k(186)} ${cx+k(190)} ${y-k(170)} L${cx+k(46)} ${y-k(292)} Q${cx} ${y-k(296)} ${cx-k(46)} ${y-k(292)}Z" fill="${T}"/>`;
+if(!mono){for(let i=1;i<24;i++){const t=i/24,x1=cx-k(318)+t*k(636),x2=cx-k(168)+t*k(336);o+=`<path d="M${x1} ${y-k(86)-Math.sin(Math.PI*t)*k(9)} L${x2} ${y-k(160)}" stroke="var(--ink)" stroke-opacity=".14"/>`}
+for(let i=1;i<18;i++){const t=i/18,x1=cx-k(190)+t*k(380),x2=cx-k(46)+t*k(92);o+=`<path d="M${x1} ${y-k(170)-Math.sin(Math.PI*t)*k(8)} L${x2} ${y-k(292)}" stroke="var(--ink)" stroke-opacity=".14"/>`}
+o+=`<path d="M${cx-k(318)} ${y-k(86)} Q${cx} ${y-k(104)} ${cx+k(318)} ${y-k(86)} M${cx-k(190)} ${y-k(170)} Q${cx} ${y-k(186)} ${cx+k(190)} ${y-k(170)}" stroke="var(--ink)" stroke-opacity=".4" stroke-width="${Math.max(1,k(2))}" fill="none"/><path d="M${cx-k(46)} ${y-k(292)} Q${cx} ${y-k(296)} ${cx+k(46)} ${y-k(292)}" stroke="var(--ink)" stroke-opacity=".5" stroke-width="${Math.max(1.5,k(5))}" fill="none"/>`}
+return o},
+pucca:(x,y,w,h,c='#c4785c')=>`<rect x="${x}" y="${y-h}" width="${w}" height="${h}" fill="${c}"/><rect x="${x-3}" y="${y-h-6}" width="${w+6}" height="7" fill="var(--ink2)" opacity=".7"/>${[...Array(Math.max(1,Math.floor(w/22)))].map((_,i)=>`<rect x="${x+8+i*22}" y="${y-h+9}" width="10" height="13" fill="var(--ink)" opacity=".5"/>`).join('')}`,
+shed:(x,y,w,h)=>`<rect x="${x}" y="${y-h}" width="${w}" height="${h}" fill="var(--tin)" opacity=".75"/><path d="M${x-6} ${y-h+2} L${x+w/2} ${y-h-14} L${x+w+6} ${y-h+2}Z" fill="var(--tin)"/>${[...Array(Math.floor(w/8))].map((_,i)=>`<path d="M${x+i*8+4} ${y-h} v${h}" stroke="var(--ink)" stroke-opacity=".18"/>`).join('')}`,
+temple:(x,y,s=1)=>`<rect x="${x-14*s}" y="${y-4*s}" width="${28*s}" height="${5*s}" fill="var(--ochre)"/><rect x="${x-11*s}" y="${y-26*s}" width="${22*s}" height="${22*s}" fill="#f2ede3"/><path d="M${x-15*s} ${y-24*s} C${x-8*s} ${y-44*s} ${x+8*s} ${y-44*s} ${x+15*s} ${y-24*s}Z" fill="#e7dccb" stroke="var(--ink)" stroke-opacity=".35"/><path d="M${x} ${y-40*s} v-${9*s}" stroke="var(--red)" stroke-width="${1.6*s}"/><rect x="${x-4*s}" y="${y-16*s}" width="${8*s}" height="${12*s}" fill="var(--red)" opacity=".7"/>`,
+mandap:(x,y)=>`<rect x="${x-26}" y="${y-5}" width="52" height="6" fill="var(--ochre)"/>${[-20,0,20].map(d=>`<rect x="${x+d-2}" y="${y-30}" width="4" height="26" fill="var(--mud)"/>`).join('')}<path d="M${x-32} ${y-28} C${x-14} ${y-48} ${x+14} ${y-48} ${x+32} ${y-28}Z" fill="var(--thatch)"/>`,
+pond:(x,y,rx,ry)=>`<ellipse cx="${x}" cy="${y}" rx="${rx+6}" ry="${ry+5}" fill="var(--leaf)" opacity=".35"/><ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="var(--water)"/><path d="M${x-rx*.5} ${y-ry*.2} q${rx*.15} -4 ${rx*.3} 0 M${x+rx*.1} ${y+ry*.3} q${rx*.15} -4 ${rx*.3} 0" stroke="#fff" stroke-opacity=".6" fill="none"/>`,
+cactus:(x,y)=>`<g fill="var(--leaf2)"><rect x="${x-6}" y="${y-52}" width="12" height="52" rx="6"/><rect x="${x-22}" y="${y-36}" width="10" height="26" rx="5"/><rect x="${x+12}" y="${y-42}" width="10" height="30" rx="5"/><rect x="${x-16}" y="${y-16}" width="10" height="7"/><rect x="${x+6}" y="${y-18}" width="10" height="7"/></g>`,
+boat:(x,y,s=1)=>`<path d="M${x} ${y} c${30*s} ${8*s} ${100*s} ${8*s} ${126*s} ${-3*s} c${-26*s} ${4*s} ${-96*s} ${4*s} ${-126*s} ${3*s}z" fill="var(--ink)" opacity=".75"/><path d="M${x+80*s} ${y-2} v${-22*s}" stroke="var(--ink)" stroke-width="2" opacity=".75"/><circle cx="${x+80*s}" cy="${y-26*s}" r="${4*s}" fill="var(--ink)" opacity=".75"/><path d="M${x+86*s} ${y-16*s} l${22*s} ${30*s}" stroke="var(--ink)" stroke-width="1.5" opacity=".75"/>`,
+duck:(x,y)=>`<ellipse cx="${x}" cy="${y}" rx="7" ry="4" fill="#fff"/><circle cx="${x+6}" cy="${y-4}" r="3" fill="#fff"/><path d="M${x+9} ${y-4} l4 1 l-4 1z" fill="#e2a74c"/>`,
+fig:(x,y,s=1,c='var(--ink)')=>`<circle cx="${x}" cy="${y-30*s}" r="${4.5*s}" fill="${c}"/><path d="M${x} ${y-25*s} v${14*s} M${x} ${y-11*s} l${-5*s} ${11*s} M${x} ${y-11*s} l${5*s} ${11*s} M${x} ${y-21*s} l${-6*s} ${7*s} M${x} ${y-21*s} l${6*s} ${7*s}" stroke="${c}" stroke-width="${2.4*s}" stroke-linecap="round"/>`,
+sit:(x,y,c='var(--ink)')=>`<circle cx="${x}" cy="${y-19}" r="4" fill="${c}"/><path d="M${x} ${y-15} v9 l7 0 M${x} ${y-6} l-6 6" stroke="${c}" stroke-width="2.4" stroke-linecap="round" fill="none"/>`,
+n:(k,x,y)=>`<g class="mk" data-k="${k}" style="cursor:pointer"><circle cx="${x}" cy="${y}" r="12" fill="var(--red)"/><text x="${x}" y="${y+4.5}" text-anchor="middle" fill="#fff" font-family="Literata,serif" font-weight="600" font-size="12.5">${k}</text></g>`
+};
+document.getElementById('hatch').innerHTML=K.atchala(1010,562,.6,'#142e35');document.getElementById('hhuts').innerHTML=K.hut(250,556,120,46,'','', '#122a31')+K.hut(440,552,100,40,'','','#13303a');
+const legend=(id,items)=>{document.getElementById(id).innerHTML=items.map((t,i)=>`<li><b>${i+1}</b><span>${t}</span></li>`).join('')};
+
+/* sketch A: the way in */
+{let o=`<rect width="1000" height="620" fill="var(--wash)"/>`;
+o+=`<path d="M0 455 C120 495 210 560 300 620 L0 620Z" fill="var(--water)"/><path d="M0 470 C110 505 190 560 270 620" stroke="#fff" stroke-opacity=".5" fill="none"/>`;
+o+=K.boat(40,520,.9)+K.boat(120,585,.7);
+o+=`<path d="M230 560 l26 -6 l4 10 l-26 6z M236 548 l26 -6 l4 10 l-26 6z" fill="var(--ochre)"/>`;
+const P='M250 560 C300 520 360 490 420 468 S520 420 570 385 S650 340 700 300 S780 240 820 205 S890 150 915 110 S950 70 965 40';
+o+=`<path d="${P}" stroke="var(--ochre)" stroke-width="16" stroke-linecap="round" fill="none" opacity=".85"/><path d="${P}" stroke="#fff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 10" fill="none"/>`;
+o+=K.pond(240,486,26,10)+K.pond(272,420,24,9)+K.pucca(305,465,70,32);
+o+=`<rect x="390" y="520" width="140" height="56" rx="6" fill="var(--leaf)" opacity=".45"/><path d="M398 548 h10 M522 548 h-10" stroke="#fff" stroke-width="2"/>`;
+o+=K.tree(450,410,26,'var(--leaf2)');
+[[560,450],[592,456],[624,462],[572,486],[604,492],[636,498]].forEach(([x,y])=>o+=K.tree(x,y,11));
+o+=`<rect x="680" y="410" width="88" height="50" rx="4" fill="var(--mud)" opacity=".35" stroke="var(--ink2)" stroke-dasharray="4 4"/>`;
+o+=K.pond(520,300,58,24);[[450,290],[470,262],[590,268],[600,296],[520,258]].forEach(([x,y])=>o+=K.tree(x,y,10));
+o+=K.cactus(618,320);
+o+=K.temple(790,330,1.1)+K.hut(632,238,40,20,'var(--tin)','#e9e1d2');
+o+=K.mandap(868,262)+K.temple(905,262,.9)+`<rect x="842" y="268" width="80" height="22" rx="4" fill="var(--ochre)" opacity=".35"/>`;
+o+=`<g transform="rotate(-38 945 170)">${K.shed(915,185,64,22)}</g>`;
+o+=K.atchala(770,122,.16);
+o+=`<path d="M935 20 h50 v60" stroke="var(--leaf2)" stroke-width="6" fill="none" stroke-dasharray="2 5"/>`+K.hut(950,60,34,16)+K.palm(925,70,48)+K.palm(990,90,56);
+[[150,410,60],[180,420,50],[360,380,70],[700,520,62],[840,470,58],[880,480,70],[980,300,64],[40,300,58],[80,360,66]].forEach(([x,y,h])=>o+=K.palm(x,y,h));
+const N=[[1,214,525],[2,340,415],[3,460,598],[4,486,352],[5,600,530],[6,724,478],[7,520,230],[8,648,318],[9,822,350],[10,660,192],[11,868,300],[12,970,214],[13,770,66],[14,935,30]];
+N.forEach(([k,x,y])=>o+=K.n(k,x,y));
+o+=`<text class="mriv" x="40" y="600" fill="var(--river)" font-style="italic" font-size="14">the khal</text>`;
+document.getElementById('skA').innerHTML=o;
+legend('legA',['The khal and the landing. The family’s boats ran on it.','The school, brick, up to class four, for the whole village, with two ponds beside it.','A huge playing field.','A huge <i>badam</i> tree, its big nuts cracked for the kernel.','On the right, a big mango orchard.','Then the cremation ground.','On the left, a big pond with fruit gardens beside it.','The <i>Sheetala tala</i>, where a huge cactus was worshipped as the patron of the snakes.','A Thakur bari with the temple of Lakshmi-Gobinda.','The post office.','The Thakur bari of Durga Puja: the <i>mandap</i>, the temple beside it, the ground in front where <i>batasha</i> were scattered.','The jute godown.','Opposite it, the great atchala.','The only way in, past the atchala, to the Guha Roys’ houses.'])}
+
+/* sketch B: the atchala, one storey */
+{let o=`<rect width="900" height="520" fill="var(--wash)"/><rect y="440" width="900" height="80" fill="var(--leaf)" opacity=".25"/>`;
+[[48,440,170],[858,440,180],[812,440,150],[22,440,130]].forEach(([x,y,h])=>o+=K.palm(x,y,h));
+o+=K.tree(112,440,30,'var(--leaf2)');
+o+=`<rect x="300" y="268" width="300" height="150" fill="var(--ink)" opacity=".07"/>`;
+o+=`<rect x="560" y="394" width="120" height="24" fill="#9b7a52"/><path d="M560 394 h120" stroke="var(--ink)" stroke-opacity=".4"/>`;
+o+=`<rect x="236" y="404" width="80" height="6" fill="#8b6a46"/><rect x="330" y="404" width="80" height="6" fill="#8b6a46"/>`+K.sit(258,404)+K.sit(284,404)+K.sit(354,404)+K.sit(384,404);
+o+=K.fig(620,394,1,'var(--red)');
+o+=K.atchala(450,440,1);
+o+=`<rect x="74" y="380" width="8" height="60" fill="var(--tin)"/><path d="M78 384 l34 -14" stroke="var(--tin)" stroke-width="5" stroke-linecap="round"/><path d="M74 404 h-14 v8" stroke="var(--tin)" stroke-width="5" fill="none"/><path d="M50 428 h22 l-3 12 h-16z" fill="var(--tin)"/>`+K.fig(130,440,1.05);
+o+=`<path d="M790 440 V148" stroke="var(--red)" stroke-width="1.5"/><path d="M782 440 h16 M782 148 h16" stroke="var(--red)" stroke-width="1.5"/>`;
+[[1,450,214],[2,214,330],[3,330,452],[4,166,392],[5,270,386],[6,620,366],[7,96,358],[8,812,300]].forEach(([k,x,y])=>o+=K.n(k,x,y));
+document.getElementById('skB').innerHTML=o;
+legend('legB',['The upper roof: a steep four-sloped thatch over the hall, on a short timber band.','The lower roof: four gentler slopes of thatch all round, like a skirt over the outer posts. With the upper roof, eight slopes: <i>at-chala</i>.','The raised earth plinth, above the floods.','Posts of thick sal timber; Chira Ranjan remembers it square, on eight.','<i>Chowkis</i>, low wooden benches, where the elders sat and met.','The big stage, for plays at Durga Puja, at night.','The tube well outside the atchala: deep water, carried home in buckets and boiled.','About 20 to 25 feet to the top, a single storey: the height is all roof.'])}
+
+/* sketch C: the Purba Hissa homestead */
+{let o=`<rect width="1000" height="620" fill="var(--wash)"/>`;
+for(let x=20;x<990;x+=38){o+=K.palm(x,58+Math.sin(x)*6,40+((x*7)%20))}
+for(let y=110;y<600;y+=46){o+=K.palm(18,y,36)+K.palm(985,y+20,36)}
+o+=`<rect x="40" y="90" width="210" height="300" rx="8" fill="var(--leaf)" opacity=".18"/><rect x="60" y="250" width="170" height="120" rx="6" fill="var(--ochre)" opacity=".28"/>`;
+o+=K.hut(70,190,80,26,'var(--thatch)')+`<rect x="64" y="200" width="14" height="10" fill="var(--ink2)"/>`;
+o+=`<rect x="190" y="108" width="40" height="26" fill="var(--mud)" opacity=".8"/><path d="M186 110 l24 -14 l24 14z" fill="var(--thatch)"/>`;
+o+=K.hut(110,470,150,40,'var(--thatch)')+`<rect x="150" y="488" width="70" height="14" fill="var(--ochre)" opacity=".5"/>`;
+o+=K.hut(300,230,120,34,'var(--tin)')+K.hut(470,214,120,34,'var(--tin)')+K.hut(640,230,120,34,'var(--tin)');
+[[318,236],[330,240],[342,236]].forEach(([x,y])=>o+=`<circle cx="${x}" cy="${y}" r="5" fill="#8a6a3a"/>`);
+o+=`<rect x="330" y="290" width="330" height="150" rx="10" fill="var(--leaf)" opacity=".42"/><rect x="345" y="355" width="10" height="24" fill="#fff" opacity=".8"/><rect x="635" y="355" width="10" height="24" fill="#fff" opacity=".8"/><circle cx="470" cy="372" r="6" fill="#fff"/>`+K.fig(420,420,.8)+K.fig(520,400,.8)+K.fig(580,430,.8);
+o+=K.hut(790,350,150,40,'var(--thatch)')+`<path d="M865 316 v-34" stroke="var(--ink)" stroke-opacity=".3"/>`;
+o+=`<rect x="700" y="378" width="60" height="30" rx="14" fill="var(--thatch)"/><rect x="706" y="390" width="48" height="18" fill="var(--mud)"/>`;
+o+=`<rect x="868" y="398" width="50" height="22" fill="#c9c3b6"/><rect x="872" y="402" width="42" height="12" fill="var(--water)"/>`;
+o+=K.pond(840,528,110,48);[[800,520],[830,540],[860,512],[880,536]].forEach(([x,y])=>o+=K.duck(x,y));
+o+=`<rect x="660" y="500" width="70" height="40" fill="var(--mud)"/><path d="M652 504 C680 482 712 482 740 504Z" fill="var(--thatch)"/><rect x="672" y="520" width="26" height="18" fill="none" stroke="#7a5a3a" stroke-width="2"/>`+K.sit(716,540,'#f2ede3');
+o+=`<rect x="945" y="440" width="30" height="22" fill="var(--mud)"/><path d="M941 442 l19 -12 l19 12z" fill="var(--thatch)"/>`;
+o+=`<path d="M880 150 l50 0 l-6 -40 l-38 0z" fill="#a8543b"/><g class="smoke"><ellipse cx="905" cy="100" rx="10" ry="7" fill="var(--ink2)" opacity=".4"/></g><g class="smoke" style="animation-delay:-3s"><ellipse cx="912" cy="96" rx="8" ry="6" fill="var(--ink2)" opacity=".35"/></g>`;
+o+=`<path d="M470 620 V560 C470 520 500 480 500 440" stroke="var(--ochre)" stroke-width="16" fill="none" stroke-linecap="round" opacity=".8"/><path d="M380 600 C400 590 430 590 450 600 L438 588 C428 584 412 584 402 588Z" fill="var(--thatch)"/>`;
+[[1,500,598],[2,90,148],[3,230,92],[4,184,420],[5,354,178],[6,530,162],[7,700,178],[8,460,300],[9,865,300],[10,730,368],[11,895,430],[12,690,470],[13,960,522],[14,905,170],[15,145,300]].forEach(([k,x,y])=>o+=K.n(k,x,y));
+document.getElementById('skC').innerHTML=o;
+legend('legC',['The only way in, past the atchala.','The cowshed at the far end of the backyard: six to eight bullocks and four or five milch cows.','The latrine, in a corner of the backyard.','His father’s house: thatched with straw; three bedrooms and a <i>baithakkhana</i>.','Bara Jethamasai’s house, tin-roofed; coconuts and jute were stored in the uncles’ houses.','Mejo Jethamasai’s house.','“Chhoto Jethamasai’s” house.','The football ground, in the middle of all the houses.','The kitchen, its own building: one part for his grandmother’s vegetarian cooking, one for fish and meat, and a very big eating room.','The <i>dhaner gola</i>, the paddy granary, before the eating room.','The <i>chaubachcha</i>, where the fish were kept alive. “An aquarium, Josh.”','The verandah by the pond, and the split-bamboo playpen where his grandmother sat beside him.','The duck house; the ducks rode out the night in the middle of the pond, away from the jackals.','The family’s own brick kiln, fired for walls that were never built before 1946.','Behind his father’s house: the courtyard, then the backyard.'])}
+
+/* journey map */
+const svg=document.getElementById('map');
+const M={
+a:{box:[90.42,91.32,22.92,23.42],title:'Autumn 1946',steps:[
+{t:'Srirampur, home',d:'The Guha Roys’ village, two miles north-west of the Ramganj police station.',show:['sri'],ring:'sri'},
+{t:'Muslim tenants, then Chhadu Bhuiyan',d:'Poor Muslim tenants take the family in, then send them to a Muslim notable who warns them the house will soon be burned. Where these houses stood is not recorded.',show:['sri','unk'],ring:'unk'},
+{t:'The kochu jungle',d:'Chira Ranjan and his mother hide among the kochu plants and hear the house burn: “thus, thas, thas.” Didi, Maya, is already in Chandpur.',show:['sri','unk'],ring:'unk'},
+{t:'The Ramganj camps',d:'In the dead of night, to the jute godowns at Ramganj thana: about a hundred people to a godown, for about a month.',show:['sri','ram'],route:[['sri','ram']],ring:'ram'},
+{t:'By boat to Chandpur',d:'With permission and an armed military escort, by boat to Mejha Jethamasai, the tehsildar, at Chandpur. His father, Rohini Mohan, and Gopal Da come too.',show:['sri','ram','cha','hj'],route:[['ram','hj','cha']],ring:'cha',dash:1}]},
+b:{box:[71.5,93,20.8,30.2],title:'1947 to today',steps:[
+{t:'Chandpur, 1946',d:'The family waits in Mejha Jethamasai’s bungalow by the river.',show:['cha'],ring:'cha'},
+{t:'West Bengal, after Partition',d:'His father starts a small business at Baruipur, south of Calcutta. Chira Ranjan lives with an uncle in Bhawanipur to study. How they travelled is not recorded.',show:['cha','kol','bar'],route:[['cha','kol']],ring:'bar',dash:1},
+{t:'Delhi, 28 December 1969',d:'Chira Ranjan leaves Kolkata for a job in Delhi. Monica and Mishti follow in June 1970.',show:['kol','del'],route:[['kol','del']],ring:'del'},
+{t:'Udaipur, 1976',d:'In April 1976 to Udaipur; Josh is born in Calcutta on 10 May 1977.',show:['del','udp','kol'],route:[['del','udp']],ring:'udp'},
+{t:'Kolkata, then home to Delhi',d:'May 1978 to Kolkata; January 1980 back to Delhi.',show:['udp','kol','del'],route:[['udp','kol','del']],ring:'kol'},
+{t:'Chittaranjan Park, 1981',d:'A house of their own in the colony first called Purbachal, built by and for East Bengal’s refugees. The children later settle in London and San Francisco.',show:['sri','del'],route:[['sri','del']],ring:'del',dash:1}]}};
+const PL={sri:[23.125,90.852,'Srirampur'],ram:[23.103,90.877,'Ramganj'],cha:[23.233,90.651,'Chandpur'],hj:[23.25,90.85,'Hajiganj'],meh:[23.22,90.97,'Meher Kali Bari'],unk:[23.16,90.80,'tenants, Bhuiyan, jungle: not recorded'],kol:[22.57,88.36,'Kolkata'],bar:[22.36,88.44,'Baruipur'],del:[28.54,77.25,'Delhi'],udp:[24.58,73.71,'Udaipur'],lak:[22.94,90.83,'Lakshmipur'],com:[23.46,91.18,'Comilla']};
+let mode='a',step=0;
+const prj=(b,lat,lon)=>{const W=1000,H=680,k=Math.cos(((b[2]+b[3])/2)*Math.PI/180),sx=(b[1]-b[0])*k,sy=b[3]-b[2],sc=Math.min(W/sx,H/sy),ox=(W-sx*sc)/2,oy=(H-sy*sc)/2;return[ox+(lon-b[0])*k*sc,oy+(b[3]-lat)*sc]};
+const km=(a,b)=>{const r=Math.PI/180,d=Math.sin((b[0]-a[0])*r/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin((b[1]-a[1])*r/2)**2;return 12742*Math.asin(Math.sqrt(d))};
+function base(b){let o=`<rect width="1000" height="680" fill="#0f343c"/>`;
+for(let la=Math.ceil(b[2]);la<=b[3];la+=(mode=='a'?.1:2)){const[,y]=prj(b,la,b[0]);o+=`<path d="M0 ${y} H1000" stroke="#1e4b54" stroke-width="1"/>`}
+for(let lo=Math.ceil(b[0]);lo<=b[1];lo+=(mode=='a'?.1:2)){const[x]=prj(b,b[2],lo);o+=`<path d="M${x} 0 V680" stroke="#1e4b54" stroke-width="1"/>`}
+const line=(pts,w,c,op)=>`<path d="${pts.map((p,i)=>{const[x,y]=prj(b,p[0],p[1]);return(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}).join(' ')}" stroke="${c}" stroke-width="${w}" stroke-opacity="${op}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+if(mode=='a'){o+=line([[23.5,90.6],[23.3,90.61],[23.23,90.63],[23.1,90.66],[22.95,90.7],[22.85,90.74]],46,'#2f6f78',.7);
+o+=line([[23.3,91.25],[23.27,91.1],[23.24,90.98],[23.245,90.85],[23.235,90.72],[23.233,90.655]],6,'#3f8790',.9);
+o+=line([[23.245,90.89],[23.103,90.877],[23.0,90.95],[22.93,91.05]],3,'#3f8790',.7);
+let [x,y]=prj(b,23.33,90.585);o+=`<text class="mriv" x="${x}" y="${y}" transform="rotate(-84 ${x} ${y})">Meghna</text>`;[x,y]=prj(b,23.262,91.02);o+=`<text class="mriv" x="${x}" y="${y}">Dakatia</text>`;[x,y]=prj(b,23.02,90.94);o+=`<text class="mriv" x="${x}" y="${y}">canal (schematic)</text>`}
+else{const[x,y]=prj(b,21.3,89.6);o+=`<text class="mriv" x="${x}" y="${y}" font-size="16">Bay of Bengal</text>`;const[x2,y2]=prj(b,25.4,80.5);o+=`<text class="mriv" x="${x2}" y="${y2}" font-size="15">the Gangetic plain</text>`}
+return o}
+function render(anim){const m=M[mode],b=m.box,st=m.steps[step];let o=base(b);
+(st.route||[]).forEach(r=>{const d=r.map((k,i)=>{const[x,y]=prj(b,PL[k][0],PL[k][1]);return(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}).join(' ');o+=`<path class="route" d="${d}" ${st.dash?'stroke-dasharray="2 9"':''}/>`});
+const keys=new Set(mode=='a'?['sri','ram','cha','hj','meh','lak','com',...st.show]:['cha','kol','bar','del','udp',...st.show]);
+keys.forEach(k=>{if(k=='unk'&&!st.show.includes('unk'))return;const p=PL[k];let[x,y]=prj(b,p[0],p[1]);const on=st.show.includes(k);
+if(k=='unk'){o+=`<circle cx="${x}" cy="${y}" r="26" fill="none" stroke="#f3cfa0" stroke-dasharray="3 5"/><text class="mlab2" x="${x-34}" y="${y-34}" text-anchor="end">${p[2]}</text>`;return}
+const anchor=(k=='cha'||k=='bar'||k=='sri'&&mode=='a')?'end':'start',dx=anchor=='end'?-12:12,dy=(k=='ram')?18:(k=='bar'?16:-8);
+o+=`<circle cx="${x}" cy="${y}" r="${on?7:4.5}" fill="${on?'#f4efe6':'#6f9aa0'}"/><text class="${on?'mlab':'mlab2'}" x="${x+dx}" y="${y+dy}" text-anchor="${anchor}">${p[2]}</text>`});
+if(st.ring&&PL[st.ring]){const[x,y]=prj(b,PL[st.ring][0],PL[st.ring][1]);o+=`<circle cx="${x}" cy="${y}" r="16" fill="none" stroke="#ec6a5c" stroke-width="2.5"><animate attributeName="r" values="12;22;12" dur="2.4s" repeatCount="indefinite"/></circle>`}
+o+=`<text class="mlab2" x="16" y="664">${mode=='a'?'Schematic; rivers and village sites approximate':'Places plotted by coordinates; route lines are straight, not the roads or rivers taken'}</text>`;
+svg.innerHTML=o;
+svg.querySelectorAll('.route').forEach(p=>{const L=p.getTotalLength();if(!p.getAttribute('stroke-dasharray')){p.style.setProperty('--len',L);p.style.strokeDasharray=L;p.style.strokeDashoffset=anim?L:0;if(anim)p.classList.add('draw')}});
+document.getElementById('steps').innerHTML=m.steps.map((s,i)=>`<li class="${i==step?'on':''}" data-i="${i}"><b>${s.t}</b>${i==step?s.d:''}</li>`).join('');
+const n=document.getElementById('jnote');if(mode=='a'){n.textContent='Srirampur to Chandpur: about '+Math.round(km(PL.sri,PL.cha))+' km in a straight line.'}else{n.textContent='Srirampur to Delhi: about '+(Math.round(km(PL.sri,PL.del)/10)*10).toLocaleString()+' km in a straight line.'}}
+const setMode=x=>{mode=x;step=0;document.getElementById('t1').setAttribute('aria-pressed',x=='a');document.getElementById('t2').setAttribute('aria-pressed',x=='b');render(true)};
+document.getElementById('t1').onclick=()=>setMode('a');document.getElementById('t2').onclick=()=>setMode('b');
+document.getElementById('steps').onclick=e=>{const li=e.target.closest('li');if(li){step=+li.dataset.i;render(true)}};
+document.getElementById('prev').onclick=()=>{if(step>0){step--;render(true)}};
+document.getElementById('next').onclick=()=>{if(step<M[mode].steps.length-1){step++;render(true)}else if(mode=='a'){setMode('b')}};
+render(false);
+
+/* family line */
+const GEN=[['Roy Jeevban Guha Roy','and Maheswari'],['Kalika Prasanna Guha Roy','and Nandamukhi'],['Roy Saran Guha Roy','and Hari Priya'],['Sree Krishna Guha Roy','and Annapurna'],['Kasiswar Guha Roy','and Uma Sundari'],['Kalicharan Guha Roy','and Annada Sundari, Chira Ranjan’s grandparents; both had died before 1946'],['Rohini Mohan Guha Roy','and Amiya. Mejha Karta, Union Board president; d. 1962. Amiya d. 18 December 1988, Delhi'],['Chira Ranjan Guha Roy','b. 14 June 1937, Srirampur; m. Monica, 4 December 1968']];
+document.getElementById('line').innerHTML=GEN.map((g,i)=>`<li data-g="${i+1}" class="${i==7?'me':''}"><b>${g[0]}</b><span>${g[1]}</span></li>`).join('')+`<li data-g="·"><b>Chira Ranjan’s mother’s family</b><span>Chandra Mohan Sur Roy and Suhasini Sur Roy. Gotra on his father’s side, Kashyapa; on his mother’s, Bashyaba.</span></li>`;
+
+/* people of the story */
+const PH={baba:'photos/d4a76a640b.jpg',amiya:'photos/0ca1db07f5.jpg',fam:'photos/33ef1d44a8.jpg',monica:'photos/ba51be9010.jpg'};
+const PEOPLE=[
+['baba','Chira Ranjan','Chira Ranjan Guha Roy, born 1937','Born on 14 June 1937 at Srirampur. On a sannyasi’s instruction the newborn was “sold” for five cowries to the washerman’s family on the Guha Roy land, and bought back. Nine years old when the house was burned in October 1946. He put himself through school in Calcutta, qualified as a Chartered Accountant, moved to Delhi in 1969, and in 2020 began writing “My Book”.','how-i-came-to-be-born','baba'],
+['amiya','Amiya, his mother','Chira Ranjan’s mother, d. 1988','Married at about nine and a half to Rohini Mohan, who was twenty-eight; she came to live with him at fourteen. She prayed at Meher Kali Bari for a son. In October 1946 she hid with Chira Ranjan in the kochu jungle. She came to Delhi with Gopal Da in 1985 and died there on 18 December 1988. Her great-granddaughter Amiya carries her name.','gopal-da','amiya'],
+['rohini','Rohini Mohan, his father','Chira Ranjan’s father, d. 1962','Mejha Karta, second of the four elders who ran the clan’s lands, and president of the Srirampur Union Board, chairman for several villages, which the family remembers he held for the Krishak Praja Party. Under the Bengal Village Self-Government Act of 1919 a Union Board of six to nine members, two-thirds elected, chose its president as chief executive; it kept the village watchmen and saw to roads, waterways, sanitation and schools, and Union Courts and Benches heard petty cases in the village. The KPP was Fazlul Huq’s party of peasants and tenants; its Assembly member for Ramganj from 1937 was Ghulam Sarwar Husseini. Rohini Mohan also ran a money-lending business beside the land. In 1946 he was kept in the burnt village; he died in 1962, a refugee.','my-father-rohini-mohan','',[['The Bengal Village Self-Government Act, 1919','https://www.courtkutchehry.com/bare-acts/bengal-village-self-government-act-1919'],['Union Boards in the history of local government (Banglapedia)','https://en.banglapedia.org/index.php/Local_Government'],['The Krishak Praja Party (Banglapedia)','https://en.banglapedia.org/index.php/Krishak_Praja_Party'],['A. K. Fazlul Huq, first Prime Minister of Bengal','https://en.wikipedia.org/wiki/A._K._Fazlul_Huq'],['Ghulam Sarwar Husseini, KPP member for Ramganj','https://en.wikipedia.org/wiki/Gholam_Sarwar_Husseini']]],
+['annada','Annada Sundari','Chira Ranjan’s grandmother','Wife of Kalicharan Guha Roy. She could barely see, and everyone was afraid of her. She had her own vegetarian kitchen, and she sat beside little Chira Ranjan’s split-bamboo playpen on the verandah by the pond, calling “Ke re? Ke re?” at any outsider. She had died before 1946.','our-house'],
+['gopal','Gopal Da','Of the household, a lifetime','The seven-year-old son of a tenant of Amiya’s mother’s family, sent to look after the child bride. He carried Maya as a baby, stayed by Rohini Mohan in the burnt village in 1946, came to Delhi with Amiya in 1985, and stayed with the family his whole life. To Josh he was Jethu, the one who told him stories of desh.','gopal-da'],
+['maya','Maya, his Didi','Chira Ranjan’s Didi, and Anil Ray','The eldest, fourteen in 1946, studying in Chandpur and sent there ahead of the violence for fear she would be abducted. She married Anil Ray, Josh’s Boro Pishe; the two stand together in the family photograph.','the-night-we-went-into-the-jungle','fam'],
+['mihir','Mihir, his brother','Chira Ranjan’s younger brother, d. 1984','Four years old in 1946. He died of a stroke on 4 June 1984, “a tragic death at a young age”. His wife was Nandita; their daughter Nina was married in Delhi in February 2001.','chapter-10-the-family-years-1970-2020'],
+['nupur','Nupur, his youngest sister','Chira Ranjan’s youngest sister','One year old in October 1946. In the family photograph of the 1960s she stands in spectacles, half-hidden behind her mother.','chapter-8-partition-and-the-refugee-years','fam'],
+['uncles','The uncles','Rohini Mohan’s brothers','Bara Jethamasai, the eldest, was a lawyer, father of Kanu-da; his wife came from the zamindars of Galimpur, who sent food by boat every year. Mejha Jethamasai was the tehsildar of Chandpur, whose riverside bungalow sheltered the family after the camp. Dudu Kaka, the youngest, was a bank manager, and cycled home every Saturday.','my-father-rohini-mohan'],
+['bhajal','Bhajal Mia','Chira Ranjan’s caretaker','A Muslim of the village who looked after the small boy, and for six months of every year sailed as a lascar on the ships, “all over abroad, London and so on”. One day he brought pitha from his own home and fed it to the boy. How that story ended, Chira Ranjan has not yet said.','bhajal-mia'],
+['chhadu','Chhadu Bhuiyan','Who sheltered them, October 1946','A well-known Muslim of the area. When the poor tenants who first took the family in could not keep them, he did; he warned them the house would soon be burned and sent them to hide. Chira Ranjan is not sure of the name; his mother, Amiya, used to say one with an N in it.','the-night-we-went-into-the-jungle'],
+['suju','Suju Dada','Of the Purba Hissa','An older cousin who studied at Calcutta University. When he came home he played records on a gramophone in his little two-storey room, and the boys went to watch.','a-boy-s-day'],
+['monica','Monica, his wife','Chira Ranjan’s wife','Married Chira Ranjan on 4 December 1968, and joined him in Delhi with the baby Mishti on 18 June 1970. They celebrated fifty years together on 4 December 2018.','chapter-9-marriage-and-a-new-journey','monica']];
+const pch=document.getElementById('pchips'),pcd=document.getElementById('pcard');
+pch.innerHTML=PEOPLE.map((p,i)=>`<button role="tab" id="pt-${p[0]}" aria-selected="${i==0}">${p[1]}</button>`).join('');
+const showP=i=>{const p=PEOPLE[i];pch.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-selected',j==i));
+pcd.innerHTML=(p[5]&&PH[p[5]]&&!PH[p[5]].startsWith('{{')?`<img src="${PH[p[5]]}" alt="">`:'')+`<h3>${p[1]}</h3><p class="rel">${p[2]}</p><p>${p[3]}</p><a href="#${p[4]}">Read this in Chira Ranjan’s book</a>`+(p[6]?`<p class="rel" style="margin-top:16px">Background</p><ul>${p[6].map(l=>`<li><a href="${l[1]}">${l[0]}</a></li>`).join('')}</ul>`:'')};
+pch.onclick=e=>{const b=e.target.closest('button');if(b)showP([...pch.children].indexOf(b))};showP(0);
+
+/* village life */
+const LIFE=[
+['play','Kites','“Flew kites, made kites, put manja on the string.” Manja: string coated with ground glass, to cut a rival kite loose.','a-boy-s-day'],
+['play','Dragonflies','“We caught phoring and tied thread to their tails.”','a-boy-s-day'],
+['play','Coconut-leaf animals','“Made all kinds of animals out of coconut leaves.” Nobody taught them: “we children did it ourselves.”','a-boy-s-day'],
+['play','A drum of palm bark','“From the dab palm we peeled the bark and made a dugdugi and played it”, a little hand drum.','a-boy-s-day'],
+['play','Supari for peanuts','The boys hunted for fallen betel nuts, sold them, and spent the money on peanuts from next door. “That’s why he still loves peanuts,” someone in the room said.','a-boy-s-day'],
+['play','Gecko eggs','“We caught tiktiki, found their eggs, and kept them warm under our arms to hatch them.”','a-boy-s-day'],
+['play','Football','A ground in the middle of all the houses, where all the children played together.','a-boy-s-day'],
+['play','The gramophone','Suju Dada, home from Calcutta University, played records in his little upstairs room. “We’d go and watch.”','a-boy-s-day'],
+['water','Nets in the paddy','“We wove nets and set them in the paddy fields. Koi fish got caught in them.” Shing needed another way.','nights-in-the-village'],
+['water','The palm-trunk trap','A hollowed palmyra trunk, closed at one end, holes cut, a little food inside, sunk for two or three months: lifted, it was full of fish.','nights-in-the-village'],
+['water','The aquarium','The fish were not sold. They were kept alive in the chaubachcha. “An aquarium, Josh.”','nights-in-the-village'],
+['water','The donga','The narrow palm-trunk boat, so fast “it goes shaa!”, the only way to the fields in the monsoon.','nights-in-the-village'],
+['water','Ducks and jackals','Twenty or thirty ducks waddled to the pond each morning. Some nights they stayed out in the middle, away from the jackals, and the children went down to look.','our-animals'],
+['food','No breakfast','“There was nothing called breakfast”: muri, khoi, chira, sago with milk, bananas, mangoes and pitha in the morning.','our-kitchen-and-our-food'],
+['food','Two kitchens','One part only for his grandmother’s vegetarian food, the other for fish and meat. Duck and goat, never chicken: “Chicken was called Muslim.”','our-kitchen-and-our-food'],
+['food','Milk from home','A dozen cattle: bullocks for the plough and four or five milch cows. The milk was never sold; the family drank it.','our-animals'],
+['feast','Poila Baisakh','Rice-paste alpana on the house, baths with turmeric and neem, garlands with little bells for the cattle and alpana painted on their foreheads.','festivals-and-visitors'],
+['feast','Batasha loot','Every afternoon of Durga Puja, after the puja, sugar drops were scattered and the children grabbed them.','the-way-into-our-village'],
+['feast','Plays in the atchala','Chandragupta, Siraj-ud-Daulah, and Dhatri Panna, in which Chira Ranjan played the son a mother gave away.','the-atchala'],
+['feast','The pir’s fair','Once a month, at a Muslim pir’s place: first everyone sang, then sinni was made and handed out.','festivals-and-visitors'],
+['feast','Shiva and Kali at the door','In Shraban, village men came dressed as Shiva, and as Kali, danced, and were paid. “We children watched.”','festivals-and-visitors'],
+['night','Fireflies in a flower','“We’d put them inside a dhutura flower, close up its mouth, and carry it like a torch” to the temple at dusk.','nights-in-the-village'],
+['night','Indoors at sunset','No electricity, only hurricane lanterns. “When the sun set, the day was over.” The village was afraid of ghosts.','nights-in-the-village'],
+['night','The thieves','Thieves cut through the mud wall and tore a necklace from his sister’s neck. Thinking it a bad dream, the house told her to say “Durga, Durga”.','nights-in-the-village'],
+['people','A whole economy','The dhobi, the napit, the teli and others lived on Guha Roy land with a monthly allowance, in return for their work. “It was a whole economy.”','the-land-and-the-people-who-worked-it'],
+['people','Bhajal Mia','The lascar who had been to London, and who fed the small boy pitha from his own home.','bhajal-mia'],
+['people','The tube well','A big pump outside the atchala drew deep water; everyone carried it home in buckets and boiled it.','the-atchala']];
+const CATS=[['all','Everything'],['play','A boy’s day'],['water','Water and fish'],['food','Food'],['feast','Festivals'],['night','Nights'],['people','People and work']];
+const ICON={play:'<path d="M10 34 L24 8 L38 34 Z" fill="var(--red)" opacity=".85"/><path d="M24 34 C22 40 28 42 24 46" stroke="var(--ink2)" fill="none" stroke-width="1.5"/>',water:'<path d="M6 26 C14 20 20 32 28 26 S40 20 44 26" stroke="var(--river)" stroke-width="3" fill="none"/><path d="M16 18 C22 12 32 14 36 18 C32 22 22 24 16 18Z M36 18 L42 13 L42 23Z" fill="var(--river)"/>',food:'<path d="M8 22 H40 C40 34 32 40 24 40 C16 40 8 34 8 22Z" fill="var(--ochre)"/><path d="M14 22 C14 16 34 16 34 22" fill="#f2ede3"/>',feast:'<path d="M24 6 C30 16 30 26 24 34 C18 26 18 16 24 6Z" fill="var(--red)"/><path d="M14 40 H34" stroke="var(--ochre)" stroke-width="4"/>',night:'<circle cx="24" cy="24" r="14" fill="#2c4f57"/><circle cx="18" cy="20" r="2.4" fill="#ffe7a3"/><circle cx="30" cy="28" r="2" fill="#ffe7a3"/><circle cx="27" cy="16" r="1.6" fill="#ffe7a3"/>',people:'<circle cx="17" cy="16" r="6" fill="var(--river)"/><circle cx="31" cy="16" r="6" fill="var(--red)"/><path d="M7 40 C7 28 27 28 27 40Z" fill="var(--river)"/><path d="M21 40 C21 28 41 28 41 40Z" fill="var(--red)" opacity=".85"/>'};
+const lch=document.getElementById('lchips'),lg=document.getElementById('lgrid');let cat='all';
+const drawLife=()=>{lch.innerHTML=CATS.map(c=>`<button data-c="${c[0]}" aria-pressed="${c[0]==cat}">${c[1]}</button>`).join('');
+lg.innerHTML=LIFE.filter(l=>cat=='all'||l[0]==cat).map(l=>`<article class="lc"><svg viewBox="0 0 48 48" aria-hidden="true">${ICON[l[0]]}</svg><span class="cat">${CATS.find(c=>c[0]==l[0])[1]}</span><h3>${l[1]}</h3><p>${l[2]}</p><a href="#${l[3]}">In the book</a></article>`).join('')};
+lch.onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;drawLife()}};drawLife();
+
+/* sketches: tap a number or a legend line */
+document.querySelectorAll('.sk').forEach(f=>{const sv=f.querySelector('svg'),ol=f.querySelector('.legend');
+const hl=k=>{sv.querySelectorAll('.mk').forEach(m=>m.classList.toggle('hl',m.dataset.k==k));ol.querySelectorAll('li').forEach((li,i)=>li.classList.toggle('hl',String(i+1)==k))};
+sv.addEventListener('click',e=>{const m=e.target.closest('.mk');if(m){hl(m.dataset.k);const li=ol.children[m.dataset.k-1];if(li)li.scrollIntoView({block:'nearest',behavior:'smooth'})}});
+ol.addEventListener('click',e=>{const li=e.target.closest('li');if(li)hl(String([...ol.children].indexOf(li)+1))});
+ol.querySelectorAll('li').forEach(li=>{li.tabIndex=0;li.onkeydown=e=>{if(e.key=='Enter')li.click()}})});
+
+/* glossary */
+const GL={khal:'A canal or tidal channel; the village’s road of water.',atchala:'A hall under an eight-sloped thatched roof; the clan’s meeting hall.',hissa:'A share of the clan’s land and homesteads; the Purba Hissa was the eastern share.',hissas:'Shares of the clan’s land and homesteads.',ejmali:'Land held jointly by the whole clan.',karta:'A head of the clan’s council: Bara, Mejha, Sejha, Chhota, eldest to youngest.',baithakkhana:'The sitting room where visitors were received.','baithak khana':'The sitting room where visitors were received.',uthan:'The open courtyard of a homestead.','dhaner gola':'The paddy granary.',chaubachcha:'A water tank; here, where fish were kept alive.',donga:'A narrow, fast dugout made from a palmyra trunk.',pitha:'Rice cakes.',muri:'Puffed rice.',khoi:'Popped paddy.',chira:'Flattened rice.',sinni:'Sweetened food offered at a pir’s shrine and shared out.',pir:'A Muslim holy man, or his shrine.',batasha:'Little sugar drops.','batasha loot':'The scramble for sugar drops scattered after puja.',alpana:'Patterns painted with rice paste.',kochu:'Taro, a broad-leaved plant of wet ground. The family hid among it in 1946.',desh:'Homeland; for East Bengal’s refugees, the country they lost.','pat gudam':'A jute warehouse.','pat gudams':'Jute warehouses.',khichuri:'Rice and lentils cooked together.',topor:'The groom’s tall white headdress, carved from shola pith.',mukut:'The bride’s crown.',shola:'The pith of a marsh plant, carved for wedding headdresses.',thakuma:'Grandmother, father’s mother.',khoar:'A pen of split bamboo; little Chira Ranjan’s playpen.',mandap:'The pavilion where the goddess is worshipped.',kori:'Cowrie shell.',manat:'A vow made to a deity.',pithasthan:'A seat of the goddess.',chowkis:'Low wooden benches.',supari:'Betel nut.',mandar:'A thorny tree planted to shade young betel palms.',badam:'Here, the big nut of the Indian almond tree.',tal:'The palmyra palm.',khejur:'The date palm.',kalma:'The Muslim declaration of faith.',diwani:'The right to collect a province’s revenue.',chars:'River islands that rise and vanish.',bhuiya:'One of the twelve lords of Bengal.','barah bhuiyas':'The twelve lords of Bengal.',haat:'A market.',praja:'A tenant.',masohara:'A monthly allowance.',kheuri:'Shaving and nail-cutting.',phoring:'Dragonfly.',tiktiki:'House gecko.',jonaki:'Firefly.',dhutura:'The datura flower.',dugdugi:'A small hand drum.',manja:'Kite string coated with ground glass.',koi:'Climbing perch, a hardy fish of the paddy fields.',magur:'A walking catfish.',shing:'A stinging catfish.',chanda:'A small glassfish.',chapila:'A small river shad.',kachim:'A small turtle.',hatiyars:'Weapons.','shubho drishti':'The bride and groom’s first auspicious look at each other.',sampradan:'The giving of the bride.',amish:'Non-vegetarian: fish and meat.',adda:'Long, easy conversation among friends.',purbachal:'“The eastern land”, the first name of Chittaranjan Park.',bari:'A homestead, or a large fruit garden.',baris:'Homesteads, or large fruit gardens.','sheetala tala':'The place of the goddess Sheetala.'};
+const pop=document.getElementById('pop');const k=t=>t.toLowerCase().replace(/[^a-z ]/g,'').trim();
+document.querySelectorAll('#bk em').forEach(e=>{const d=GL[k(e.textContent)];if(d){e.classList.add('gl');e.tabIndex=0;e.dataset.d=d}});
+const show=e=>{const t=e.target.closest('.gl');if(!t){pop.style.display='none';return}pop.textContent=t.dataset.d;pop.style.display='block';const r=t.getBoundingClientRect();pop.style.left=Math.max(8,Math.min(innerWidth-300,r.left+scrollX))+'px';pop.style.top=(r.bottom+scrollY+8)+'px'};
+document.addEventListener('click',show);document.addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.classList&&e.target.classList.contains('gl'))show(e);if(e.key=='Escape')pop.style.display='none'});
+const wg=document.getElementById('wgrid'),wq=document.getElementById('wq');const WL=Object.entries(GL).filter(([w])=>!/s$/.test(w)||!GL[w.slice(0,-1)]).sort((a,b)=>a[0].localeCompare(b[0]));
+const drawW=()=>{const q=k(wq.value);wg.innerHTML=WL.filter(([w,d])=>!q||w.includes(q)||d.toLowerCase().includes(q)).map(([w,d])=>`<li><b>${w}</b><span>${d}</span></li>`).join('')||'<li>No word matches.</li>'};
+wq.oninput=drawW;drawW();
+
+/* reading: progress and contents */
+const bk=document.getElementById('bk'),prog=document.getElementById('prog'),links=[...document.querySelectorAll('.toc a')];
+const heads=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+e.target.id));const on=links.find(a=>a.classList.contains('on'));if(on&&innerWidth<1000)on.scrollIntoView({block:'nearest',inline:'center'})}})},{rootMargin:'-20% 0px -70% 0px'});
+heads.forEach(h=>io.observe(h));
+addEventListener('scroll',()=>{const r=bk.getBoundingClientRect(),t=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));prog.style.width=(r.top<innerHeight&&r.bottom>0?t*100:0)+'%'},{passive:true});
+}
+</script>
+</body>
+</html>
