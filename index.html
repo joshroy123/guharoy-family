@@ -243,7 +243,8 @@ a{color:var(--river)}
 
 <style>
 .jr{background:var(--bg);color:var(--ink)}.jr .sec-h p{color:var(--ink2)}.jr .kicker{color:var(--red)}
-.jgrid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:28px;align-items:start}
+.jr.ovl>.wrap{padding-left:clamp(18px,3vw,48px);padding-right:clamp(18px,3vw,48px)}
+.jgrid{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:28px;align-items:start}
 .map{position:relative;background:#ece8df;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px -28px rgba(0,0,0,.55)}
 .map img.jb{display:block;width:100%;height:auto}.map svg{position:absolute;left:0;top:0;width:100%;height:auto}
 .tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap;align-items:center}.tabs button,.ctl button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--river);background:var(--bg);color:var(--river);font:600 15px Literata,serif;cursor:pointer}
@@ -259,9 +260,9 @@ a{color:var(--river)}
 .mlab{font-family:Literata,serif;font-weight:700;fill:#1d1916;stroke:#fffdf8;stroke-width:7px}.mlab2{font-family:Literata,serif;font-weight:600;fill:#3a332c;stroke:#fffdf8;stroke-width:6px}.mriv{font-family:Literata,serif;font-style:italic;font-weight:600;fill:#1b5a85;stroke:#fffdf8;stroke-width:6px}
 .map.sat .mlab{fill:#fff;stroke:#10180f}.map.sat .mlab2{fill:#f3efe6;stroke:#10180f}.map.sat .mriv{fill:#d7efff;stroke:#0b2230}.map.sat .route0{stroke:#10180f;stroke-opacity:.6}.map.sat .route{stroke:#ff7a5c}
 .pl{fill:#c0392b;stroke:#fffdf8;stroke-width:3px}.unk{fill:rgba(255,253,248,.18);stroke:#c0392b;stroke-width:2.5px;stroke-dasharray:6 7}
-.pin{cursor:pointer}.pinr{fill:none;stroke:#fffdf8;stroke-width:4px}.pin.on .pinr{stroke:#c0392b;stroke-width:6px}.pinb{fill:#1d1916;stroke:#fffdf8;stroke-width:2px}.pin.on .pinb{fill:#c0392b}.pinn{fill:#fff;font:700 13px Literata,serif;stroke:none}
+.jpin{cursor:pointer}.pinr{fill:none;stroke:#fffdf8;stroke-width:4px}.jpin.on .pinr{stroke:#c0392b;stroke-width:6px}.pinb{fill:#1d1916;stroke:#fffdf8;stroke-width:2px}.jpin.on .pinb{fill:#c0392b}.pinn{fill:#fff;font:700 13px Literata,serif;stroke:none}
 .ring{fill:none;stroke:#c0392b;stroke-width:3px}
-.jcard{position:absolute;z-index:2;width:min(46%,360px);background:var(--bg);color:var(--ink);border-radius:12px;overflow:hidden;box-shadow:0 16px 36px -14px rgba(0,0,0,.6);font-size:14px;line-height:1.45;animation:jc .35s ease both}@keyframes jc{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.jcard{position:absolute;z-index:2;width:min(40%,340px);background:var(--bg);color:var(--ink);border-radius:12px;overflow:hidden;box-shadow:0 16px 36px -14px rgba(0,0,0,.6);font-size:14px;line-height:1.45;animation:jc .35s ease both}@keyframes jc{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .jcard[hidden]{display:none}.jcard .ph{display:grid;gap:2px}.jcard .ph.n2{grid-template-columns:1fr 1fr}.jcard img{display:block;width:100%;height:170px;object-fit:cover}.jcard .ph.n1 img{height:200px}
 .jcard p{margin:0;padding:10px 13px 11px}.jcard b{display:block;font:600 16px/1.25 Fraunces,serif;color:var(--red);margin-bottom:2px}.jcard small{display:block;color:var(--ink2);font-size:12px;margin-top:4px}
 @media(max-width:900px){.jgrid{grid-template-columns:minmax(0,1fr)}}
@@ -1649,7 +1650,7 @@ function render(anim){const m=M[mode],st=m.steps[step];
  /* the stops of 1946, with photo pins */
  if(mode=='a'){const[sx,sy]=P('sri');o+=`<circle cx="${sx}" cy="${sy}" r="${(jbk=='close'?260:62)*u}" class="unk"/>`;
   m.steps.slice(0,4).forEach((s,i)=>{const[x,y]=P(s.at);const r=(jbk=='close'?46:22)*u,on=i==step,id='jc'+i;const pic=(s.pics||[])[0];
-   o+=`<g class="pin${on?' on':''}" data-i="${i}"><clipPath id="${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath>`+(pic?`<image href="${pic[0]}" x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${id})"/>`:'')+`<circle cx="${x}" cy="${y}" r="${r}" class="pinr"/><circle cx="${x+r*.78}" cy="${y-r*.78}" r="${11*u}" class="pinb"/><text x="${x+r*.78}" y="${y-r*.78+4.5*u}" font-size="${13*u}" class="pinn" text-anchor="middle">${i+1}</text></g>`});
+   o+=`<g class="jpin${on?' on':''}" data-i="${i}"><clipPath id="${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath>`+(pic?`<image href="${pic[0]}" x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${id})"/>`:'')+`<circle cx="${x}" cy="${y}" r="${r}" class="pinr"/><circle cx="${x+r*.78}" cy="${y-r*.78}" r="${11*u}" class="pinb"/><text x="${x+r*.78}" y="${y-r*.78+4.5*u}" font-size="${13*u}" class="pinn" text-anchor="middle">${i+1}</text></g>`});
   const[x,y]=P('sri');o+=T(x-(jbk=='close'?60:30)*u,y-(jbk=='close'?62:34)*u,'Srirampur','mlab',34,'end');
   if(jbk=='close'){const[a,b2]=P([23.118,90.85]);o+=T(a,b2,'about two miles','mlab2',22,'middle')}}
  const at=P(st.at);o+=`<circle cx="${at[0]}" cy="${at[1]}" r="${16*u}" class="ring"><animate attributeName="r" values="${12*u};${30*u};${12*u}" dur="2.4s" repeatCount="indefinite"/></circle>`;
@@ -1657,16 +1658,22 @@ function render(anim){const m=M[mode],st=m.steps[step];
  svg.querySelectorAll('.route.now').forEach(p=>{if(p.getAttribute('stroke-dasharray'))return;const L=p.getTotalLength();p.style.setProperty('--len',L);p.style.strokeDasharray=L;p.style.strokeDashoffset=anim?L:0;if(anim)p.classList.add('draw')});
  /* the picture card beside this stop */
  const pics=st.pics||[];jcard.hidden=!pics.length;
- if(pics.length){const fx=at[0]/B.W,fy=at[1]/B.H;jcard.className='jcard '+(fx>.5?'L':'R');
-  jcard.style.left=fx>.5?'':`calc(${(fx*100).toFixed(2)}% + 36px)`;jcard.style.right=fx>.5?`calc(${((1-fx)*100).toFixed(2)}% + 36px)`:'';
-  jcard.style.top=`clamp(10px,calc(${(fy*100).toFixed(2)}% - 110px),calc(100% - 330px))`;
-  jcard.innerHTML=`<div class="ph n${Math.min(pics.length,2)}">${pics.slice(0,2).map(p=>`<img src="${p[0]}" alt="${jesc(p[1])}" loading="lazy">`).join('')}</div><p><b>${step+1}. ${jesc(st.t)}</b>${pics.map(p=>jesc(p[1])).join('. ')}.<small>${pics.map(p=>jesc(p[2])).join(' · ')}</small></p>`}
+ if(pics.length){jcard.className='jcard';jcard.style.left=jcard.style.right=jcard.style.top=jcard.style.bottom='';
+  jcard.innerHTML=`<div class="ph n${Math.min(pics.length,2)}">${pics.slice(0,2).map(p=>`<img src="${p[0]}" alt="${jesc(p[1])}" loading="lazy">`).join('')}</div><p><b>${step+1}. ${jesc(st.t)}</b>${pics.map(p=>jesc(p[1])).join('. ')}.<small>${pics.map(p=>jesc(p[2])).join(' · ')}</small></p>`;
+  /* put the card in the corner that hides the fewest places, never over this stop or its route */
+  if(getComputedStyle(jcard).position=='absolute'){const bw=jbox.clientWidth,bh=jbox.clientHeight,mg=12,cw=(jcard.offsetWidth+mg*2)/bw,ch=(jcard.offsetHeight+mg*2)/bh;
+   const pts=[];const add=(k,w)=>{const[x,y]=P(k);pts.push([x/B.W,y/B.H,w])};
+   ctx.forEach(k=>{add(k,3);const[x,y]=P(k);pts.push([(x+(k=='cha'?-90:90)*u)/B.W,y/B.H,2])});
+   if(mode=='a'){m.steps.slice(0,4).forEach(s=>add(s.at,4));const[x,y]=P('sri');pts.push([(x-110*u)/B.W,(y-40*u)/B.H,6])}
+   (st.route||[]).forEach(r=>r.forEach(k=>add(k,8)));add(st.at,100);
+   let best=null;[[0,1],[1,1],[0,0],[1,0]].forEach(([cx,cy])=>{const x0=cx?1-cw:0,y0=cy?1-ch:0;let sc=0;pts.forEach(([x,y,w])=>{if(x>=x0&&x<=x0+cw&&y>=y0&&y<=y0+ch)sc+=w});if(!best||sc<best[0])best=[sc,cx,cy]});
+   jcard.style[best[1]?'right':'left']=mg+'px';jcard.style[best[2]?'bottom':'top']=mg+'px'}}
  document.getElementById('steps').innerHTML=m.steps.map((s,i)=>`<li class="${i==step?'on':''}" data-i="${i}"><b>${s.t}</b>${i==step?s.d:''}</li>`).join('');
  const n=document.getElementById('jnote');n.textContent=mode=='a'?`Srirampur to Ramganj thana: about ${km(PL.sri,PL.ram).toFixed(0)} km. Srirampur to Chandpur: about ${Math.round(km(PL.sri,PL.cha))} km in a straight line.`:'Srirampur to Delhi: about '+(Math.round(km(PL.sri,PL.del)/10)*10).toLocaleString()+' km in a straight line.'}
 const setMode=x=>{mode=x;step=0;document.getElementById('t1').setAttribute('aria-pressed',x=='a');document.getElementById('t2').setAttribute('aria-pressed',x=='b');render(true)};
 document.getElementById('t1').onclick=()=>setMode('a');document.getElementById('t2').onclick=()=>setMode('b');
 document.querySelector('.jbase').onclick=e=>{const b=e.target.closest('button');if(b){jbk=b.dataset.b;if(jbk=='close'&&M.a.steps[step].far)step=0;render(false)}};
-svg.addEventListener('click',e=>{const g=e.target.closest('.pin');if(g){step=+g.dataset.i;render(true)}});
+svg.addEventListener('click',e=>{const g=e.target.closest('.jpin');if(g){step=+g.dataset.i;render(true)}});
 document.getElementById('steps').onclick=e=>{const li=e.target.closest('li');if(li){step=+li.dataset.i;render(true)}};
 document.getElementById('prev').onclick=()=>{if(step>0){step--;render(true)}};
 document.getElementById('next').onclick=()=>{if(step<M[mode].steps.length-1){step++;render(true)}else if(mode=='a'){setMode('b')}};
