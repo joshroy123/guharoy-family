@@ -44,6 +44,22 @@ a{color:var(--river)}
 <a class="scue" href="#land" aria-label="Scroll to the map">↓</a>
 </section>
 <div class="land" id="land">
+<section class="plate web" id="land-rivers" aria-labelledby="lw-h">
+<p class="pk">His world</p>
+<h2 id="lw-h">The book at the centre, and the world it remembers</h2>
+<p class="pl1">Follow a thread out from the book. Each one leads to a part of his world, shown in real photographs and in paintings made from his memory. Point at any picture, or any underlined word in the book, to see it. Tap to open its field guide.</p>
+<div class="webwrap">
+<div class="webfig"><svg class="websvg" id="websvg" viewBox="-50 -40 900 866" role="group" aria-label="The book at the centre with eight threads leading out"></svg></div>
+<div class="webpanel" id="webpanel" aria-live="polite"></div>
+</div>
+</section>
+
+<section class="plate layers" id="land-layers" aria-labelledby="ll-h">
+<p class="pk">Inside the book</p>
+<h2 id="ll-h">Every part of his story opens over the book</h2>
+<p class="pl1">Each one lays over the page you are on and closes back to it, so you never lose your place.</p>
+<div class="lgrid9" id="lgrid9"></div>
+</section>
 <section class="plate" id="land-map" aria-labelledby="lm-h">
 <p class="pk">Where it happened</p>
 <h2 id="lm-h">Srirampur, on a survey map of 1955</h2>
@@ -77,15 +93,6 @@ a{color:var(--river)}
 <div class="pnav"><button type="button" data-d="-1" aria-label="Previous painting">←</button><button type="button" data-d="1" aria-label="Next painting">→</button></div>
 </section>
 
-<section class="plate web" id="land-rivers" aria-labelledby="lw-h">
-<p class="pk">His world</p>
-<h2 id="lw-h">The book at the centre, and the world it remembers</h2>
-<p class="pl1">Follow a thread out from the book. Each one leads to a part of his world, shown in real photographs and in paintings made from his memory. Tap any picture to open its field guide.</p>
-<div class="webwrap">
-<div class="webfig"><svg class="websvg" id="websvg" viewBox="-50 -40 900 866" role="group" aria-label="The book at the centre with eight threads leading out"></svg></div>
-<div class="webpanel" id="webpanel" aria-live="polite"></div>
-</div>
-</section>
 
 <section class="plate read" aria-label="Read the book">
 <h2>The Land of Rivers</h2>
@@ -1450,6 +1457,39 @@ body[data-base=cover] .bar .where,body[data-base=cover] #prog{visibility:hidden}
 .websvg .corea:focus-visible .cring{stroke:#FBF3E4;stroke-width:3}
 .plate.read{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin-top:8px;margin-bottom:24px;padding-top:44px;padding-bottom:40px}
 @media(max-width:420px){.bar .ttl{display:block;flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;line-height:44px}.bar .in{gap:4px}}
+/* hover previews: a picture beside each underlined word */
+#peek{position:fixed;z-index:80;width:300px;background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 44px -14px rgba(40,22,10,.45);overflow:hidden;pointer-events:none;opacity:0;transform:translateY(6px);transition:opacity .16s,transform .16s}
+#peek.in{opacity:1;transform:none}
+#peek .pki{height:190px;overflow:hidden;background:#E9DFCC}
+#peek .pki img{display:block;width:100%;height:100%;object-fit:cover}
+#peek .pkm{position:relative;height:180px;background:#E9DFCC url(map1955.jpg) no-repeat;background-size:2480px auto}
+#peek .pkm i{position:absolute;left:150px;top:90px;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(255,255,255,.8)}
+#peek .pkt{padding:11px 14px 12px}
+#peek .pkt b{font:600 18px/1.2 Fraunces,serif;color:var(--ink)}
+#peek .pkt span{font:15px 'Noto Sans Bengali',Literata,serif;color:var(--river)}
+#peek .pkt p{margin:5px 0 0;font:14px/1.45 Literata,serif;color:var(--ink2)}
+#peek .pkt small{display:block;margin-top:6px;font:12px/1.35 Literata,serif;color:var(--ink2);opacity:.8}
+#peek .pkt small:empty{display:none}
+#peek .pkt em{display:block;margin-top:7px;font:600 11px Literata,serif;letter-spacing:.12em;text-transform:uppercase;color:var(--red);font-style:normal}
+@media (prefers-reduced-motion:reduce){#peek{transition:none}}
+/* wide screens: give the web and the pictures the room */
+@media (min-width:1300px){
+ .plate{max-width:1280px}
+ .plate.web{max-width:1560px}
+ .web .webwrap{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:44px}
+ .websvg{max-width:860px}
+ .webfig{top:70px}
+}
+@media (min-width:2000px){.plate{max-width:1440px}.plate.web{max-width:1760px}.websvg{max-width:980px}}
+/* the layer doors */
+.lgrid9{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;margin-top:22px}
+.ldoor{display:block;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.ldoor img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(.92)}
+.ldoor b{display:block;padding:12px 14px 2px;font:600 18px/1.2 Fraunces,serif}
+.ldoor span{display:block;padding:0 14px 14px;font-size:14.5px;line-height:1.45;color:var(--ink2)}
+.ldoor:hover,.ldoor:focus-visible{transform:translateY(-3px);box-shadow:0 14px 30px -16px rgba(40,22,10,.5)}
+.ldoor:hover b{color:var(--red)}
+@media (prefers-reduced-motion:reduce){.ldoor{transition:none}.ldoor:hover{transform:none}}
 
 </style>
 <script>
@@ -1652,8 +1692,9 @@ const TH=[['all','Everything'],['1940s','The 1940s'],['1946','October 1946'],['t
 const pch=document.getElementById('pchips'),pg=document.getElementById('pgrid'),lb=document.getElementById('lb');let pf='all',shown=[];
 const ERA={'1940s':'the 1940s','1946':'1946','today':'today','older':'before'};
 const drawP=()=>{pch.innerHTML=TH.map(t=>`<button data-c="${t[0]}" aria-pressed="${t[0]==pf}">${t[1]}</button>`).join('');shown=PH.filter(p=>pf=='all'||p.e==pf||p.th.includes(pf));
-pg.innerHTML=shown.map((p,i)=>`<figure class="ph ext" style="--r:${(i%3-1)*.6}deg"><a class="noimg" href="${p.p}" target="_blank" rel="noopener"><b>${p.e=='today'?'Photograph, today':'Archive photograph, '+p.e}</b><span>See the photograph ↗</span></a><figcaption class="cap"><span class="era">${p.e=='today'?'Today':p.e=='older'?'Before':p.e}</span><h3>${p.t}</h3><p>${p.c}</p><p><small>${p.cr}</small></p></figcaption></figure>`).join('');
-};
+const noimg=p=>`<a class="noimg" href="${p.p}" target="_blank" rel="noopener"><b>${p.e=='today'?'Photograph, today':'Archive photograph, '+p.e}</b><span>See the photograph ↗</span></a>`;
+pg.innerHTML=shown.map((p,i)=>`<figure class="ph" style="--r:${(i%3-1)*.6}deg">${p.u?`<button type="button" data-i="${i}" aria-label="Enlarge: ${p.t}"><img loading="lazy" src="${p.u}" alt="${p.t}"></button>`:noimg(p)}<figcaption class="cap"><span class="era">${p.e=='today'?'Today':p.e=='older'?'Before':p.e}</span><h3>${p.t}</h3><p>${p.c}</p><p><small>${p.p?`<a href="${p.p}" target="_blank" rel="noopener">Source</a> · `:''}${p.cr}</small></p></figcaption></figure>`).join('');
+pg.querySelectorAll('button[data-i] img').forEach(im=>{im.onerror=()=>{const b=im.parentNode,p=shown[+b.dataset.i];if(p.p){b.outerHTML=noimg(p)}else b.closest('figure').remove()}})};
 pch.onclick=e=>{const b=e.target.closest('button');if(b){pf=b.dataset.c;drawP()}};drawP();
 let li=0;const lbShow=i=>{li=(i+shown.length)%shown.length;const p=shown[li];const im=lb.querySelector('img');im.src=p.u.replace('/960px-','/1280px-');im.onerror=()=>{im.onerror=null;im.src=p.u};im.alt=p.t;lb.querySelector('.lc2').innerHTML=`<h3>${p.t}</h3><p>${p.c}</p><small>${p.cr}${p.p?` <a href="${p.p}">Source</a>`:''}</small>`};
 pg.onclick=e=>{const b=e.target.closest('button[data-i]');if(b){lbShow(+b.dataset.i);lb.hidden=false;lb.querySelector('.x').focus()}};
@@ -1825,13 +1866,50 @@ const openP=(k,from)=>{const P=PL[k];if(!P)return;lastF=from||null;const IM=P.im
  const ims=hero?IM.slice(1):IM;if(P.fx)h+=fxHTML();if(ims.length)h+='<div class="pims">'+ims.map(i=>`<figure><img${/^(tree-|delta-)/.test(i[0])?' class="tall"':''} src="${i[0]}" alt="${esc(i[1])}" loading="lazy"><figcaption>${esc(i[1])}</figcaption></figure>`).join('')+'</div>';
  if(P.pt){const q=P.pt;h+=`<figure class="ppt"><div class="pptw"><div class="pz" style="transform-origin:${q[1]}% ${q[2]}%"><img src="${q[0]}" alt="${esc(q[3])}" loading="lazy"><i style="left:${q[1]}%;top:${q[2]}%"></i></div></div><figcaption>${q[4]?esc(q[4]):'Number '+esc(q[3])+', painted from his telling'}</figcaption></figure>`}
  h+=(P.bk?`<p class="pgo"><a href="#${P.bk[0]}">Read: ${esc(P.bk[1])} →</a></p>`:'')+`<h4 class="plh">Real photographs and sources</h4><ul class="pln">`+P.ln.map(l=>`<li><a class="x" href="${l[0]}" target="_blank" rel="noopener">${esc(l[1])}</a></li>`).join('')+'</ul>';
- body.innerHTML=h;pc.hidden=false;document.documentElement.classList.add('plc-open');card.scrollTop=0;card.focus();requestAnimationFrame(place);const mi=body.querySelector('img.mp');if(mi&&!mi.complete)mi.onload=place};
+ body.innerHTML=h;body.dataset.k=k;if(!IM.length&&P.x==null&&!P.pt&&window.__wpFor)window.__wpFor(k).then(pic=>{if(!pic||pc.hidden||body.dataset.k!==k||body.querySelector('.phero'))return;const h3=body.querySelector('h3');h3.insertAdjacentHTML('afterend',`<figure class="phero"><img src="${pic.src}" alt="" onerror="this.parentNode.remove()"><figcaption><a class="x" href="${pic.href}" target="_blank" rel="noopener">${esc(pic.cap)}</a></figcaption></figure>`)});pc.hidden=false;document.documentElement.classList.add('plc-open');card.scrollTop=0;card.focus();requestAnimationFrame(place);const mi=body.querySelector('img.mp');if(mi&&!mi.complete)mi.onload=place};
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a.plc,[data-pl]');if(!a||!PL[a.dataset.pl])return;e.preventDefault();openP(a.dataset.pl,a)});
 setTimeout(()=>{const RX2=new RegExp('\\b('+WORDS.map(m=>m[0]).join('|')+')\\b','g');
 chaps.forEach(c=>{const done=new Set();$$('p,li,figcaption',c).forEach(p=>{if(p.closest('.tags,.cbar,nav,.xref,.nums,.deep,.fg,.pkey')||(p.closest('figure')&&!p.closest('figcaption')))return;const w=document.createTreeWalker(p,NodeFilter.SHOW_TEXT);const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
  nodes.forEach(t=>{if(t.parentNode.closest('a,strong,h2,h3,b'))return;RX2.lastIndex=0;let m,hit=null;while((m=RX2.exec(t.nodeValue))){const k=WORDS.find(x=>x[0]==m[1])[1];if(!done.has(k)){hit=m;break}}
   if(!hit)return;const k=WORDS.find(x=>x[0]==hit[1])[1];done.add(k);const r=t.splitText(hit.index);r.splitText(hit[1].length);const a=document.createElement('a');a.className='plc';a.href='#';a.dataset.pl=k;a.setAttribute('role','button');a.title='Open: '+hit[1];r.replaceWith(a);a.appendChild(r)})})})},0);
 window.openPlace=openP;
+/* point at a word, see the thing: a real picture pops up beside every underlined word in the book */
+(()=>{const nm=s=>s.toLowerCase().replace(/[’']/g,'').replace(/[^a-z ]/g,' ').replace(/\s+/g,' ').trim();
+ const WK={};WORDS.forEach(w=>{WK[nm(w[0])]=w[1]});
+ const GX2={bat:'bot',khal:'canals',khals:'canals',canal:'canals',canals:'canals',nouka:'rivers',boat:'rivers',boats:'rivers',ilish:'ilish',hilsa:'ilish',narkel:'coconut',daab:'coconut',shiyal:'jackals',sheyal:'jackals',jackal:'jackals',hans:'ducks',haash:'ducks',bot:'bot',banyan:'bot',kathal:'kathal',tetul:'tetul',bansh:'bamboo',bamboo:'bamboo'};
+ const keyOf=el=>{let k=el.dataset&&el.dataset.pl;if(k&&PL[k])return k;const a=el.querySelector&&el.querySelector('a.plc');if(a&&PL[a.dataset.pl])return a.dataset.pl;const t=nm(el.textContent);
+  for(const c of [WK[t],t,GX2[t],/s$/.test(t)?WK[t.slice(0,-1)]:0,/s$/.test(t)?t.slice(0,-1):0,GX2[t.split(' ').pop()]])if(c&&PL[c])return c;return null};
+ const picOf=P=>{const im=(P.im||[]).find(i=>/\.(jpe?g|png|webp)$/i.test(i[0])&&!/^(tree-|delta-)/.test(i[0]))||(P.im||[])[0];
+  if(im)return{src:im[0],cap:im[1]};if(P.pt)return{src:P.pt[0],cap:P.pt[4]||'Painted from his telling',px:P.pt[1],py:P.pt[2]};if(P.x!=null)return{src:'map1955.jpg',cap:MAPCAP,map:1,x:P.x,y:P.y};return null};
+ const GLW={mandap:'Mandapa','batasha loot':'Batasha','shubho drishti':'Bengali_Hindu_wedding',sampradan:'Bengali_Hindu_wedding',mukut:'Topor',kalma:'Shahada',bat:'Banyan',praja:'Krishak_Praja_Party',zamindar:'Zamindar'};
+ const GLI={atchala:'atchala.jpg','at-chala':'atchala.jpg',khal:'photo-nouka.jpg',hissas:'plan-a.jpg',baris:'plan-a.jpg',ejmali:'plan-a.jpg','baithak khana':'plan-c.jpg',baithakkhana:'plan-c.jpg',thakuma:'',pithasthan:''};
+ const WPC={};const wpT=P=>{const l=(P.ln||[]).find(l=>/\/\/en\.wikipedia\.org\/wiki\//.test(l[0]));return l?decodeURIComponent(l[0].split('/wiki/')[1].split('#')[0]):null};
+ const wpImg=t=>{if(!t)return Promise.resolve(null);if(t in WPC)return WPC[t];
+  return WPC[t]=fetch('https://en.wikipedia.org/w/api.php?action=query&prop=pageimages&piprop=thumbnail&pithumbsize=640&pilicense=free&redirects=1&format=json&origin=*&titles='+encodeURIComponent(t)).then(r=>r.json()).then(j=>{const p=Object.values((j.query||{}).pages||{})[0];if(!p||!p.thumbnail)return null;const im=new Image();im.src=p.thumbnail.source;return{src:p.thumbnail.source,cap:'Picture from the Wikipedia article: '+t.replace(/_/g,' '),href:'https://en.wikipedia.org/wiki/'+t}}).catch(()=>null)};
+ window.__wpFor=k=>PL[k]?wpImg(wpT(PL[k])):Promise.resolve(null);
+ const pk=document.createElement('div');pk.id='peek';pk.hidden=true;pk.setAttribute('aria-hidden','true');document.body.append(pk);
+ let cur=null,tO=0,tC=0;
+ const fill=(el,k)=>{const P=PL[k],pic=picOf(P);let m='';
+  if(pic&&pic.map)m=`<div class="pkm" style="background-position:${150-pic.x*2}px ${90-pic.y*2}px"><i></i></div>`;
+  else if(pic&&pic.px!=null)m=`<div class="pki"><img src="${pic.src}" alt="" style="transform-origin:${pic.px}% ${pic.py}%;transform:scale(2.2)"></div>`;
+  else if(pic)m=`<div class="pki"><img src="${pic.src}" alt=""></div>`;
+  const s=(P.sub||'').split(/(?<=\.)\s/)[0];
+  pk.innerHTML=m+`<div class="pkt"><b>${esc(P.t)}</b>${P.bn?` <span lang="bn">${P.bn}</span>`:''}<p>${esc(s)}</p><small>${pic&&!pic.map?esc(pic.cap.replace(/\s*Photo:.*$/,'').slice(0,110)):''}</small><em>Click for the full field guide</em></div>`};
+ const fillG=el=>{const d=el.dataset.d||'';const t=nm(el.textContent),gi=GLI[t];pk.innerHTML=(gi?`<div class="pki"><img src="${gi}" alt=""></div>`:'')+`<div class="pkt"><b>${esc(el.textContent)}</b><p>${esc(d)}</p></div>`;if(!gi&&GLW[t])late(el,wpImg(GLW[t]))};
+ const late=(el,pr)=>pr.then(pic=>{if(!pic||cur!==el||pk.querySelector('.pki,.pkm'))return;pk.insertAdjacentHTML('afterbegin',`<div class="pki"><img src="${pic.src}" alt=""></div>`);const im=pk.querySelector('img');const go=()=>{if(cur===el)pos(el)};im.onload=go;im.onerror=()=>{const x=pk.querySelector('.pki');if(x)x.remove();go()};go()});
+ const pos=el=>{const r=el.getBoundingClientRect(),w=pk.offsetWidth,h=pk.offsetHeight;let x=r.left+r.width/2-w/2;x=Math.max(10,Math.min(innerWidth-w-10,x));let y=r.top-h-12;if(y<70)y=r.bottom+12;pk.style.left=x+'px';pk.style.top=y+'px'};
+ const show=el=>{const k=keyOf(el);if(k)fill(el,k);else if(el.classList.contains('gl')&&el.dataset.d)fillG(el);else return;cur=el;pk.hidden=false;pk.classList.remove('in');pos(el);if(k&&!picOf(PL[k]))late(el,window.__wpFor(k));requestAnimationFrame(()=>pk.classList.add('in'));const im=pk.querySelector('img');if(im&&!im.complete)im.onload=()=>{if(cur==el)pos(el)}};
+ const hide=()=>{cur=null;pk.classList.remove('in');pk.hidden=true};
+ const fine=matchMedia('(hover:hover) and (pointer:fine)');
+ const T='a.plc,em.gl,.ph-hov';
+ document.addEventListener('pointerover',e=>{if(!fine.matches||e.pointerType=='touch')return;const el=e.target.closest&&e.target.closest(T);if(!el||el==cur||el.closest('#plc,#peek'))return;clearTimeout(tC);clearTimeout(tO);tO=setTimeout(()=>show(el),90)});
+ document.addEventListener('pointerout',e=>{const el=e.target.closest&&e.target.closest(T);if(!el)return;if(e.relatedTarget&&el.contains(e.relatedTarget))return;clearTimeout(tO);tC=setTimeout(hide,160)});
+ document.addEventListener('focusin',e=>{const el=e.target.closest&&e.target.closest(T);if(el&&fine.matches)show(el)});document.addEventListener('focusout',()=>{tC=setTimeout(hide,160)});
+ addEventListener('scroll',()=>{if(cur)hide()},{passive:true});
+ /* a word in the book that has a field guide opens it with its photograph, on click or tap */
+ document.addEventListener('click',e=>{const el=e.target.closest&&e.target.closest('em.gl');if(!el)return;const k=keyOf(el);if(!k)return;e.preventDefault();e.stopPropagation();hide();const p=document.getElementById('pop');if(p)p.style.display='none';openP(k,el)},true);
+ document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest(T))hide()});
+ window.__peekKey=keyOf;window.__PL=PL;window.__peekPic=k=>PL[k]&&picOf(PL[k]);})();
 /* routing */
 const toast=$('#toast'),where=$('#where');
 let base='book',vw=null,readY=0,readHash='',stack=[];
@@ -1872,10 +1950,10 @@ if(svg&&pan){
 const G=[
 {id:'rivers',s:'Rivers',t:'Rivers and boats',bn:'নদী ও নৌকা',hub:'photo-nouka.jpg',d:'The Meghna, the Dakatia and the khals between them, travelled by country boat, and the fish they gave.',go:['the-great-rivers','The great rivers'],k:['meghna','rivers','ilish','chingri','shing','magur']},
 {id:'trees',s:'Trees',t:'Palms and trees',bn:'গাছপালা',hub:'photo-narkel-bd.jpg',d:'Supari and coconuts from the family’s own trees were sold. Tal and khejur grew everywhere, with the fruit trees of the homestead.',go:['tanks-palms-and-animals','Tanks, palms and animals'],k:['coconut','supari','tal','khejur','bot','mandar','kathal','lichu','tetul','neem','bamboo','badam']},
-{id:'animals',s:'Animals',t:'The pond and the animals',bn:'পুকুর ও পশুপাখি',hub:'photo-ducks.jpg',d:'Ducks on the pond, cattle and goats in the yard, and the jackals that came out after dark.',go:['our-animals','Our animals'],k:['pukur','ducks','jackals','cattle','goat','cobra','sankhini','bora','phoring','tiger','leopard','chital','buffalo']},
-{id:'harvest',s:'Harvest',t:'Harvest, food and festivals',bn:'ধান, পিঠা, পুজো',hub:'photo-dhan.jpg',d:'The paddy, the winter gur, the pitha it sweetened, and the alpana painted for the pujas.',go:['our-kitchen-and-our-food','Our kitchen and our food'],k:['dhan','chhon','gur','pitha','alpana','topor']},
+{id:'animals',s:'Animals',t:'The pond and the animals',bn:'পুকুর ও পশুপাখি',hub:'photo-ducks.jpg',d:'Ducks on the pond, cattle and goats in the yard, and the jackals that came out after dark.',go:['our-animals','Our animals'],x:[['#life','photo-pukur.jpg','A boy’s year','kites, fish, fireflies']],k:['pukur','ducks','jackals','cattle','goat','cobra','sankhini','bora','phoring','tiger','leopard','chital','buffalo']},
+{id:'harvest',s:'Harvest',t:'Harvest, food and festivals',bn:'ধান, পিঠা, পুজো',hub:'photo-dhan.jpg',d:'The paddy, the winter gur, the pitha it sweetened, and the alpana painted for the pujas.',go:['our-kitchen-and-our-food','Our kitchen and our food'],x:[['#words','photo-supari-nuts.jpg','The Bengali words','a small glossary']],k:['dhan','chhon','gur','pitha','alpana','topor']},
 {id:'home',s:'Homestead',t:'The homestead, painted',bn:'বাড়ি',hub:'atchala.jpg',d:'No photograph of the homestead survives. These paintings show it as he remembered it, to scale: the way in from the khal, the houses and the atchala.',go:['our-house','Our house'],x:[['#land-village','plan-a.jpg','The homestead, painted','to scale, from his memory'],['#the-atchala','atchala.jpg','The atchala','the family’s shrine house']],k:['srirampur']},
-{id:'y1946',s:'1946',t:'October 1946',bn:'১৯৪৬',hub:'sevashram-relief-1946.jpg',d:'The riots that ended his boyhood in Srirampur, the camp at Ramgunge, and the relief that followed.',go:['chapter-5-october-1946-the-night-we-left','The night we left'],k:['noakhaliriots','rajendralal','lakshmipur']},
+{id:'y1946',s:'1946',t:'October 1946',bn:'১৯৪৬',hub:'sevashram-relief-1946.jpg',d:'The riots that ended his boyhood in Srirampur, the camp at Ramgunge, and the relief that followed.',go:['chapter-5-october-1946-the-night-we-left','The night we left'],x:[['#then','sevashram-relief-1946.jpg','Bengal in the 1940s','photographs and films'],['#journey','delta-map.jpg','The journey on a map','Srirampur to Delhi'],['#archive','affidavit-1947.jpg','The records','reports, papers and books']],k:['noakhaliriots','rajendralal','lakshmipur']},
 {id:'land',s:'The map',t:'The land on the map',bn:'মানচিত্র',hub:'map-clear.jpg',d:'Noakhali between the Meghna, the Bay and the Tripura hills, on the 1955 survey map.',go:['chapter-1-noakhali-the-land-i-came-from','Noakhali, the land I came from'],x:[['#land-map','map-clear.jpg','Srirampur on the map','the 1955 survey']],k:['noakhali','tripura','chars','bay']}];
 const NS='http://www.w3.org/2000/svg',C=400,R=292,r=60,el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e};
 const pt=(a,d)=>[C+d*Math.cos(a),C+d*Math.sin(a)],ang=i=>-Math.PI/2+i*Math.PI*2/G.length;
@@ -1913,12 +1991,16 @@ const tile=(href,pl,img,b,s,bn)=>`<a href="${href}"${pl?` data-pl="${pl}"`:''}><
 let cur=-1;
 function pick(i){if(i===cur)return;cur=i;const g=G[i];
  sp.forEach((l,j)=>l.classList.toggle('on',j===i));hubs.forEach((h,j)=>h.classList.toggle('on',j===i));spi.style.transform=where(i);
- const ts=(g.x||[]).map(x=>tile(x[0],'',x[1],x[2],x[3],''));
+ const ts=(g.x||[]).filter(x=>document.getElementById(x[0].slice(1))).map(x=>tile(x[0],'',x[1],x[2],x[3],''));
  g.k.forEach(k=>{const P=PL[k];if(!P||!P.im||!P.im.length)return;const[a,...b]=P.t.split(': ');ts.push(tile('#',k,P.im[0][0],a,b.join(': ')||'',P.bn||''))});
  pan.innerHTML=`<h3>${esc(g.t)}</h3><p class="wbn" lang="bn">${g.bn}</p><p class="wd">${esc(g.d)}</p><a class="wgo" href="#${g.go[0]}">In the book: ${esc(g.go[1])} →</a><div class="wgrid">${ts.join('')}</div>`;
  pan.querySelectorAll('.wgrid a').forEach((a,n)=>a.style.animationDelay=(n*45)+'ms')}
 spi.style.transform=`translate(${C}px,${C-120}px)`;requestAnimationFrame(()=>pick(0));
 }}
+/* every layer of the book, as a picture door; each opens over the book and closes back to it */
+{const lg=document.getElementById('lgrid9');if(lg){
+ const D={village:['plan-c.jpg','Walk through the village as he drew it for Josh, in dry season and monsoon'],life:['photo-pukur.jpg','A boy’s year in Srirampur: kites, fish, fireflies and festivals'],then:['sevashram-relief-1946.jpg','Bengal in the 1940s and October 1946, in photographs and film'],journey:['delta-map.jpg','From the khal at Srirampur to Chittaranjan Park, on the map'],family:['family-1980s.jpg','Eleven generations of the Guha Roys, and where you fit'],album:['family-dinner.jpg','Every family photograph, by decade'],words:['photo-supari-nuts.jpg','The Bengali words of the story, with pictures'],quiz:['atchala.jpg','How well do you know Srirampur?'],archive:['affidavit-1947.jpg','Reports, records, maps and books to read further']};
+ lg.innerHTML=Object.keys(LAY).filter(k=>k!='village'&&document.getElementById(k)&&D[k]).map(k=>`<a href="#${k}" class="ldoor"><img src="${D[k][0]}" alt="" loading="lazy"><b>${esc(LONG[k]||LAY[k][0])}</b><span>${esc(D[k][1])}</span></a>`).join('')}}
 
 }
 </script>
