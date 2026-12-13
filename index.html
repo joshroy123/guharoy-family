@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Land of Rivers</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23A3271B'/%3E%3Cpath d='M12 30h40l-6 9H18z' fill='%23F6EBD7'/%3E%3Cpath d='M31 10v20M31 12l12 15H31' fill='%23F6EBD7' stroke='%23F6EBD7' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M8 46c6-4 10 4 16 0s10 4 16 0 10 4 16 0' fill='none' stroke='%23F6EBD7' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#A3271B">
 <meta name="claude:search" content="A memoir website: Chira Ranjan Guha Roy's The Land of Rivers, his boyhood in Srirampur in Noakhali, East Bengal, Partition, and a life rebuilt. It opens like a printed book cover, then reads one chapter at a time on warm paper, with a web of the village world, field-guide cards with photographs, maps and 1940s pictures opening alongside. Calm serif type, sindoor red and river teal.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -210,10 +212,10 @@ a{color:var(--river)}
 .lb .lc2{max-width:820px;margin:12px auto 0;text-align:center;font-size:15px}.lb .lc2 h3{font-size:22px;margin:0 0 4px}.lb .lc2 small{color:#a9b7b9}.lb a{color:#9fd6d8}
 .lb .x,.lb .pv,.lb .nx{position:absolute;border:0;background:rgba(255,255,255,.12);color:#fff;width:48px;height:48px;border-radius:50%;font-size:22px;cursor:pointer}
 .lb .x{top:10px;right:12px}.lb .pv{left:12px;top:45%}.lb .nx{right:12px;top:45%}
-.quiz{background:var(--deep);color:#eef3f1}.quiz .kicker{color:#f19a8c}
+.quiz{background:var(--bg2);color:var(--ink)}.quiz .kicker{color:var(--red)}
 .qwrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:start}
-.quiz h2{font-size:clamp(34px,4.4vw,52px)}.quiz .lead{color:#b9cbcc}
-.qcard{background:var(--paper);color:var(--ink);border-radius:16px;padding:clamp(18px,3vw,30px);box-shadow:0 20px 40px -24px #000;transform:rotate(-.6deg)}
+.quiz h2{font-size:clamp(34px,4.4vw,52px)}.quiz .lead{color:var(--ink2)}
+.qcard{background:var(--paper);color:var(--ink);border-radius:16px;padding:clamp(18px,3vw,30px);border:1px solid var(--line);box-shadow:0 20px 40px -24px rgba(0,0,0,.5);transform:rotate(-.6deg)}
 .qcard .qn{font:600 16px Fraunces,serif;color:var(--red)}.qcard h3{font-size:clamp(22px,2.4vw,28px);margin:2px 0 16px}
 .qopts{display:grid;gap:10px}.qopts button{min-height:50px;text-align:left;padding:10px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:16px Literata,serif;cursor:pointer}
 .qopts button:hover{border-color:var(--river)}.qopts button.ok{border-color:#3d8a4a;background:color-mix(in srgb,#3d8a4a 14%,var(--bg))}.qopts button.no{border-color:var(--red);background:color-mix(in srgb,var(--red) 10%,var(--bg))}
@@ -240,24 +242,35 @@ a{color:var(--river)}
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photograph"><button class="x" type="button" aria-label="Close">✕</button><button class="pv" type="button" aria-label="Previous">‹</button><button class="nx" type="button" aria-label="Next">›</button><img alt=""><div class="lc2"></div></div>
 
 <style>
-.jr{background:var(--deep);color:#eef3f1}.jr .sec-h p{color:#b9cbcc}.jr .kicker{color:#f19a8c}
-.jgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start}
-.map{position:relative;background:#0f343c;border-radius:14px;overflow:hidden;border:1px solid #24525b}.map svg{display:block;width:100%;height:auto}
-.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}.tabs button,.ctl button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #4d7c84;background:transparent;color:#eef3f1;font:600 15px Literata,serif;cursor:pointer}
-.tabs button[aria-pressed=true]{background:#eef3f1;color:#0b2a31}
-.steps{list-style:none;margin:0;padding:0;counter-reset:s}.steps li{counter-increment:s;padding:12px 14px 12px 50px;position:relative;border-radius:10px;cursor:pointer;color:#b9cbcc}
-.steps li::before{content:counter(s);position:absolute;left:12px;top:12px;width:26px;height:26px;border-radius:50%;border:1px solid #6c979d;display:grid;place-items:center;font:600 13px Literata,serif}
-.steps li.on{background:#123f48;color:#fff}.steps li.on::before{background:#ec6a5c;border-color:#ec6a5c;color:#fff}
-.steps b{display:block;color:#fff;font-weight:600}.ctl{display:flex;gap:8px;margin-top:12px}
-.jnote{font-size:14px;color:#9fb6b8;margin-top:14px}
-.route{fill:none;stroke:#ec6a5c;stroke-width:3.5;stroke-linecap:round}.route.draw{animation:draw 2.2s ease forwards}@keyframes draw{from{stroke-dashoffset:var(--len)}to{stroke-dashoffset:0}}
-.mlab{font:600 24px Literata,serif;fill:#f4efe6}.mlab2{font:19px Literata,serif;fill:#a9c2c4}.mriv{font:italic 19px Literata,serif;fill:#7fb7bd}
+.jr{background:var(--bg);color:var(--ink)}.jr .sec-h p{color:var(--ink2)}.jr .kicker{color:var(--red)}
+.jgrid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:28px;align-items:start}
+.map{position:relative;background:#ece8df;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px -28px rgba(0,0,0,.55)}
+.map img.jb{display:block;width:100%;height:auto}.map svg{position:absolute;left:0;top:0;width:100%;height:auto}
+.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap;align-items:center}.tabs button,.ctl button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--river);background:var(--bg);color:var(--river);font:600 15px Literata,serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--river);border-color:var(--river);color:#fff}
+.jbase{display:inline-flex;flex-wrap:wrap;gap:6px;margin-left:auto}.jbase[hidden]{display:none}.tabs .jbase button{min-height:40px;padding:0 14px;font-size:14px;border-color:var(--line);color:var(--ink)}.tabs .jbase button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}.steps li{counter-increment:s;padding:12px 14px 12px 50px;position:relative;border-radius:10px;cursor:pointer;color:var(--ink2)}
+.steps li::before{content:counter(s);position:absolute;left:12px;top:12px;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--river);color:var(--river);background:var(--bg);display:grid;place-items:center;font:600 13px Literata,serif}
+.steps li:hover{background:var(--bg2)}.steps li.on{background:var(--bg2);color:var(--ink);box-shadow:inset 3px 0 0 var(--red)}.steps li.on::before{background:var(--red);border-color:var(--red);color:#fff}
+.steps b{display:block;color:var(--ink);font-weight:600}.ctl{display:flex;gap:8px;margin-top:12px}
+.jnote{font-size:14.5px;color:var(--ink2);margin-top:14px}.jcred{font-size:12.5px;line-height:1.45;color:var(--ink2);margin:8px 2px 0}
+.route0{fill:none;stroke:#fffdf8;stroke-opacity:.85;stroke-linecap:round;stroke-linejoin:round}.route{fill:none;stroke:#c0392b;stroke-linecap:round;stroke-linejoin:round}.route.draw{animation:draw 2.2s ease forwards}@keyframes draw{from{stroke-dashoffset:var(--len)}to{stroke-dashoffset:0}}
+.map text{paint-order:stroke;stroke-linejoin:round}
+.mlab{font-family:Literata,serif;font-weight:700;fill:#1d1916;stroke:#fffdf8;stroke-width:7px}.mlab2{font-family:Literata,serif;font-weight:600;fill:#3a332c;stroke:#fffdf8;stroke-width:6px}.mriv{font-family:Literata,serif;font-style:italic;font-weight:600;fill:#1b5a85;stroke:#fffdf8;stroke-width:6px}
+.map.sat .mlab{fill:#fff;stroke:#10180f}.map.sat .mlab2{fill:#f3efe6;stroke:#10180f}.map.sat .mriv{fill:#d7efff;stroke:#0b2230}.map.sat .route0{stroke:#10180f;stroke-opacity:.6}.map.sat .route{stroke:#ff7a5c}
+.pl{fill:#c0392b;stroke:#fffdf8;stroke-width:3px}.unk{fill:rgba(255,253,248,.18);stroke:#c0392b;stroke-width:2.5px;stroke-dasharray:6 7}
+.pin{cursor:pointer}.pinr{fill:none;stroke:#fffdf8;stroke-width:4px}.pin.on .pinr{stroke:#c0392b;stroke-width:6px}.pinb{fill:#1d1916;stroke:#fffdf8;stroke-width:2px}.pin.on .pinb{fill:#c0392b}.pinn{fill:#fff;font:700 13px Literata,serif;stroke:none}
+.ring{fill:none;stroke:#c0392b;stroke-width:3px}
+.jcard{position:absolute;z-index:2;width:min(46%,360px);background:var(--bg);color:var(--ink);border-radius:12px;overflow:hidden;box-shadow:0 16px 36px -14px rgba(0,0,0,.6);font-size:14px;line-height:1.45;animation:jc .35s ease both}@keyframes jc{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.jcard[hidden]{display:none}.jcard .ph{display:grid;gap:2px}.jcard .ph.n2{grid-template-columns:1fr 1fr}.jcard img{display:block;width:100%;height:170px;object-fit:cover}.jcard .ph.n1 img{height:200px}
+.jcard p{margin:0;padding:10px 13px 11px}.jcard b{display:block;font:600 16px/1.25 Fraunces,serif;color:var(--red);margin-bottom:2px}.jcard small{display:block;color:var(--ink2);font-size:12px;margin-top:4px}
 @media(max-width:900px){.jgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.jcard{position:static;width:auto;border-radius:0;box-shadow:none;border-top:1px solid var(--line)}.jcard .ph img{height:150px}}
 </style>
 <section class="band jr" id="journey"><div class="wrap">
 <div class="sec-h"><div><p class="kicker">The journey</p><h2>From the khal to Chittaranjan Park</h2></div><p>Step through the autumn of 1946, then the long road after it. Places are plotted from their coordinates; the village sites Chira Ranjan could not name are marked as unrecorded.</p></div>
-<div class="tabs" role="group" aria-label="Map"><button id="t1" aria-pressed="true">Autumn 1946</button><button id="t2" aria-pressed="false">1947 to today</button></div>
-<div class="jgrid"><div class="map"><svg id="map" viewBox="0 0 1000 680" role="img" aria-label="Map of the family's journey"></svg></div>
+<div class="tabs" role="group" aria-label="Map"><button id="t1" aria-pressed="true">Autumn 1946</button><button id="t2" aria-pressed="false">1947 to today</button><span class="jbase" role="group" aria-label="Base map"><button data-b="map" aria-pressed="true">Map</button><button data-b="sat" aria-pressed="false">Satellite</button><button data-b="close" aria-pressed="false">Close up: Ramganj</button></span></div>
+<div class="jgrid"><div><div class="map" id="jmapbox"><img class="jb" id="jbimg" src="jmap-topo.jpg" width="1340" height="1330" alt="Map of the country between Chandpur, Hajiganj, Ramganj and Lakshmipur, with the family's route of 1946"><svg id="map" viewBox="0 0 1340 1330" role="img" aria-label="The family's route over the map"></svg><div class="jcard" id="jcard" hidden></div></div><p class="jcred" id="jcred"></p></div>
 <div><ol class="steps" id="steps"></ol><div class="ctl"><button id="prev">Previous</button><button id="next">Next</button></div><p class="jnote" id="jnote"></p></div></div>
 </div></section>
 
@@ -1205,7 +1218,7 @@ body[data-base=book] #cover{display:none}
 .tags a:hover{background:#fff}
 /* layers over the page */
 .ovl{display:none}
-.ovl.on{display:block;position:fixed;inset:0;z-index:40;overflow:auto;overscroll-behavior:contain;background:var(--bg);animation:rise2 .4s ease both}
+.ovl.on{display:block;position:fixed;inset:0;z-index:40;overflow:auto;overscroll-behavior:contain;background:var(--bg);color:var(--ink);animation:rise2 .4s ease both}
 @keyframes rise2{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @media(min-width:900px){.ovl.on{inset:26px 26px 0;border-radius:14px 14px 0 0;box-shadow:0 -6px 50px rgba(29,25,22,.3)}}
 body.ov{overflow:hidden}
@@ -1214,7 +1227,7 @@ body[data-base=cover].ov .scrim{background:rgba(29,25,22,.25)}
 .shd{position:sticky;top:0;z-index:12;display:flex;align-items:center;gap:12px;padding:6px max(4vw,12px);background:color-mix(in srgb,var(--bg) 95%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 .shd button{flex:none;min-height:44px;padding:0 16px 0 12px;border-radius:999px;border:1.5px solid var(--red);background:transparent;color:var(--red);font:600 15px Literata,serif;cursor:pointer}
 .shd button:hover{background:rgba(163,39,27,.06)}
-.shd b{font:600 16px Fraunces,serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shd{color:var(--ink)}.shd b{color:var(--ink);font:600 16px Fraunces,serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ovl .vnav{display:none}
 .ovl.band{padding:0}
 .ovl > .wrap{padding:clamp(22px,4vw,48px) max(5vw,18px) 64px}
@@ -1584,51 +1597,76 @@ legend('legB',['The upper roof: a steep four-sloped thatch over the hall, on a s
 document.getElementById('skC').innerHTML=o;
 legend('legC',['The only way in, past the atchala.','The cowshed at the far end of the backyard: six to eight bullocks and four or five milch cows.','The latrine, in a corner of the backyard.','His father’s house: thatched with straw; three bedrooms and a <i>baithakkhana</i>.','Bara Jethamasai’s house, tin-roofed; coconuts and jute were stored in the uncles’ houses.','Mejha Jethamasai’s house.','“Chhota Jethamasai’s” house.','The football ground, in the middle of all the houses.','The kitchen, its own building: one part for his grandmother’s vegetarian cooking, one for fish and meat, and a very big eating room.','The <i>dhaner gola</i>, the paddy granary, before the eating room.','The <i>chaubachcha</i>, where the fish were kept alive. “An aquarium, Josh.”','The verandah by the pond, and the split-bamboo playpen where his grandmother sat beside him.','The duck house; the ducks rode out the night in the middle of the pond, away from the jackals.','The family’s own brick kiln, fired for walls that were never built before 1946.','Behind his father’s house: the courtyard, then the backyard.'])}
 
-/* journey map */
-const svg=document.getElementById('map');
+/* journey map: real base maps with the route and pictures layered on top */
+const svg=document.getElementById('map'),jbox=document.getElementById('jmapbox'),jimg=document.getElementById('jbimg'),jcard=document.getElementById('jcard'),jcred=document.getElementById('jcred');
+const PL={sri:[23.123,90.836,'Srirampur'],ram:[23.1027,90.8588,'Ramganj thana'],cha:[23.226,90.655,'Chandpur'],hj:[23.2513,90.8526,'Hajiganj'],meh:[23.215,90.975,'Meher Kali Bari'],lak:[22.9445,90.8276,'Lakshmipur'],far:[23.1283,90.7548,'Faridganj'],ray:[23.0384,90.7681,'Raipur'],s2:[23.1335,90.8235,'2'],s3:[23.1135,90.8215,'3'],kol:[22.57,88.36,'Kolkata'],bar:[22.36,88.44,'Baruipur'],del:[28.54,77.25,'Delhi'],udp:[24.58,73.71,'Udaipur'],dha:[23.81,90.41,'Dhaka']};
+const BASES={map:{f:'jmap-topo.jpg',b:[90.56,91.02,22.92,23.34],W:1340,H:1330,cr:'Base map: Esri World Topographic Map (Esri, HERE, Garmin, USGS, OpenStreetMap contributors). Village sites are approximate.'},
+sat:{f:'jmap-sat.jpg',b:[90.56,91.02,22.92,23.34],W:1340,H:1330,cr:'Satellite view: Esri World Imagery (Esri, Maxar, Earthstar Geographics). The dark green is homestead trees, palms and bamboo; the pale patches are paddy.'},
+close:{f:'jmap-ramganj.jpg',b:[90.818,90.873,23.094,23.131],W:1281,H:936,cr:'Close up from the satellite: Ramganj town, bottom right, and the country to its north-west where Srirampur lay. Esri World Imagery (Esri, Maxar, Earthstar Geographics). Village sites are approximate.'},
+india:{f:'jmap-india.jpg',b:[71.5,93,20.6,30.4],W:1957,H:990,cr:'Base map: Esri World Topographic Map (Esri, HERE, Garmin, USGS, OpenStreetMap contributors). Route lines are straight, not the roads or rivers taken.'}};
+const KOCHU=[['photo-kochu-bd.jpg','Wild kochu by a pond in Bangladesh: leaves big enough to hide a child','Iqbalctgbd, CC BY-SA 4.0, via Wikimedia Commons'],['photo-kochu-wild.jpg','A kochu thicket under bamboo, waist to shoulder high','Dinesh Valke, CC BY-SA 2.0, via Wikimedia Commons']];
 const M={
-a:{box:[90.42,91.32,22.92,23.42],title:'Autumn 1946',steps:[
-{t:'Srirampur, home',d:'The Guha Roys’ village, two miles north-west of the Ramganj police station.',show:['sri'],ring:'sri'},
-{t:'Muslim tenants, then Chhadu Bhuiyan',d:'Poor Muslim tenants take the family in, then send them to a Muslim notable who warns them the house will soon be burned. Where these houses stood is not recorded.',show:['sri','unk'],ring:'unk'},
-{t:'The kochu jungle',d:'Chira Ranjan and his mother hide among the kochu plants and hear the house burn: “thus, thas, thas.” Didi, Maya, is already in Chandpur.',show:['sri','unk'],ring:'unk'},
-{t:'The Ramganj camps',d:'In the dead of night, to the jute godowns at Ramganj thana: about a hundred people to a godown, for about a month.',show:['sri','ram'],route:[['sri','ram']],ring:'ram'},
-{t:'By boat to Chandpur',d:'With permission and an armed military escort, by boat to Mejha Jethamasai, the tehsildar, at Chandpur. His father, Rohini Mohan, and Gopal Da come too.',show:['sri','ram','cha','hj'],route:[['ram','hj','cha']],ring:'cha',dash:1}]},
-b:{box:[71.5,93,20.8,30.2],title:'1947 to today',steps:[
-{t:'Chandpur, 1946',d:'The family waits in Mejha Jethamasai’s bungalow by the river.',show:['cha'],ring:'cha'},
-{t:'West Bengal, after Partition',d:'His father starts a small business at Baruipur, south of Calcutta. Chira Ranjan lives with an uncle in Bhawanipur to study. How they travelled is not recorded.',show:['cha','kol','bar'],route:[['cha','kol']],ring:'bar',dash:1},
-{t:'Delhi, 28 December 1969',d:'Chira Ranjan leaves Kolkata for a job in Delhi. Monica and Mishti follow in June 1970.',show:['kol','del'],route:[['kol','del']],ring:'del'},
-{t:'Udaipur, 1976',d:'In April 1976 to Udaipur; Josh is born in Calcutta on 10 May 1977.',show:['del','udp','kol'],route:[['del','udp']],ring:'udp'},
-{t:'Kolkata, then home to Delhi',d:'May 1978 to Kolkata; January 1980 back to Delhi.',show:['udp','kol','del'],route:[['udp','kol','del']],ring:'kol'},
-{t:'Chittaranjan Park, 1981',d:'A house of their own in the colony first called Purbachal, built by and for East Bengal’s refugees. The children later settle in London and San Francisco.',show:['sri','del'],route:[['sri','del']],ring:'del',dash:1}]}};
-const PL={sri:[23.125,90.852,'Srirampur'],ram:[23.103,90.877,'Ramganj'],cha:[23.233,90.651,'Chandpur'],hj:[23.25,90.85,'Hajiganj'],meh:[23.22,90.97,'Meher Kali Bari'],unk:[23.16,90.80,'tenants, Bhuiyan, jungle: not recorded'],kol:[22.57,88.36,'Kolkata'],bar:[22.36,88.44,'Baruipur'],del:[28.54,77.25,'Delhi'],udp:[24.58,73.71,'Udaipur'],lak:[22.94,90.83,'Lakshmipur'],com:[23.46,91.18,'Comilla']};
-let mode='a',step=0;
-const prj=(b,lat,lon)=>{const W=1000,H=680,k=Math.cos(((b[2]+b[3])/2)*Math.PI/180),sx=(b[1]-b[0])*k,sy=b[3]-b[2],sc=Math.min(W/sx,H/sy),ox=(W-sx*sc)/2,oy=(H-sy*sc)/2;return[ox+(lon-b[0])*k*sc,oy+(b[3]-lat)*sc]};
+a:{steps:[
+{t:'Srirampur, home',d:'The Guha Roys’ village, two miles north-west of the Ramganj police station: homesteads hidden in palms and bamboo, each on its own raised ground with a pond.',at:'sri',pics:[['bond-pastoral.jpg','A Bengal village pond with tal and khejur palms','Frank Bond, about 1944. Public domain'],['photo-supari-palm.jpg','The supari palm that stood round every homestead','Timothy A. Gonsalves, CC BY-SA 4.0']]},
+{t:'Muslim tenants, then Chhadu Bhuiyan',d:'Poor Muslim tenants take the family in, then send them on to Chhadu Bhuiyan, a Muslim notable, who warns them the house will soon be burned. Where these houses stood is not recorded.',at:'s2',route:[['sri','s2']],dash:1,pics:[['thatch-josh.jpg','Thatched homesteads like the ones that sheltered them','Photograph sent by Josh']]},
+{t:'The kochu jungle',d:'Chira Ranjan and his mother hide among the kochu plants and hear the house burn: “thus, thas, thas.” Wild kochu, taro, grows in shady wet ground round every pond and ditch, with leaves as broad as an umbrella. Didi, Maya, is already in Chandpur.',at:'s3',route:[['s2','s3']],dash:1,pics:KOCHU},
+{t:'The Ramganj camps',d:'In the dead of night, to the jute godowns at Ramganj thana, about two miles away: about a hundred people to a godown, for about a month.',at:'ram',route:[['s3','ram']],pics:[['sevashram-relief-1946.jpg','Relief at Dalalbazar, Lakshmipur, 1946, in the months of the camps','Probably Bharat Sevashram Sangha, 1946']]},
+{t:'By boat to Chandpur',d:'With permission and an armed military escort, by boat to Mejha Jethamasai, the tehsildar, at Chandpur. His father, Rohini Mohan, and Gopal Da come too. The line follows the khals to the Dakatia and down it to the Meghna; the exact way is not recorded.',at:'cha',far:1,route:[[[23.1027,90.8588],[23.135,90.862],[23.175,90.858],[23.215,90.853],[23.238,90.842],[23.243,90.815],[23.236,90.79],[23.244,90.765],[23.235,90.735],[23.243,90.71],[23.232,90.685],[23.226,90.655]]],dash:1,pics:[['photo-nouka.jpg','A country boat under sail on a Bangladesh river','Aminul joy, CC BY-SA 4.0'],['photo-meghna-ramgati.jpg','The Meghna, about four miles wide below Chandpur','Asikul Islam Himel, CC BY-SA 4.0']]}]},
+b:{steps:[
+{t:'Chandpur, 1946',d:'The family waits in Mejha Jethamasai’s bungalow by the river.',at:'cha',pics:[['photo-meghna-ramgati.jpg','The Meghna near Chandpur','Asikul Islam Himel, CC BY-SA 4.0']]},
+{t:'West Bengal, after Partition',d:'His father starts a small business at Baruipur, south of Calcutta. Chira Ranjan lives with an uncle in Bhawanipur to study. How they travelled is not recorded.',at:'bar',route:[['cha','kol']],dash:1},
+{t:'Delhi, 28 December 1969',d:'Chira Ranjan leaves Kolkata for a job in Delhi. Monica and Mishti follow in June 1970.',at:'del',route:[['kol','del']]},
+{t:'Udaipur, 1976',d:'In April 1976 to Udaipur; Josh is born in Calcutta on 10 May 1977.',at:'udp',route:[['del','udp']]},
+{t:'Kolkata, then home to Delhi',d:'May 1978 to Kolkata; January 1980 back to Delhi.',at:'kol',route:[['udp','kol','del']]},
+{t:'Chittaranjan Park, 1981',d:'A house of their own in the colony first called Purbachal, built by and for East Bengal’s refugees. The children later settle in London and San Francisco.',at:'del',route:[['sri','del']],dash:1}]}};
+let mode="a",step=0,jbk="map";
+const XM=lo=>(lo+180)/360,YM=la=>{const r=la*Math.PI/180;return(1-Math.log(Math.tan(r)+1/Math.cos(r))/Math.PI)/2};
+const curB=()=>BASES[mode=='b'?'india':jbk];
+const prj=(B,lat,lon)=>[(XM(lon)-XM(B.b[0]))/(XM(B.b[1])-XM(B.b[0]))*B.W,(YM(lat)-YM(B.b[3]))/(YM(B.b[2])-YM(B.b[3]))*B.H];
+const pt=k=>Array.isArray(k)?k:PL[k];
 const km=(a,b)=>{const r=Math.PI/180,d=Math.sin((b[0]-a[0])*r/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin((b[1]-a[1])*r/2)**2;return 12742*Math.asin(Math.sqrt(d))};
-function base(b){let o=`<rect width="1000" height="680" fill="#0f343c"/>`;
-for(let la=Math.ceil(b[2]);la<=b[3];la+=(mode=='a'?.1:2)){const[,y]=prj(b,la,b[0]);o+=`<path d="M0 ${y} H1000" stroke="#1e4b54" stroke-width="1"/>`}
-for(let lo=Math.ceil(b[0]);lo<=b[1];lo+=(mode=='a'?.1:2)){const[x]=prj(b,b[2],lo);o+=`<path d="M${x} 0 V680" stroke="#1e4b54" stroke-width="1"/>`}
-const line=(pts,w,c,op)=>`<path d="${pts.map((p,i)=>{const[x,y]=prj(b,p[0],p[1]);return(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}).join(' ')}" stroke="${c}" stroke-width="${w}" stroke-opacity="${op}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
-if(mode=='a'){o+=line([[23.5,90.6],[23.3,90.61],[23.23,90.63],[23.1,90.66],[22.95,90.7],[22.85,90.74]],46,'#2f6f78',.7);
-o+=line([[23.3,91.25],[23.27,91.1],[23.24,90.98],[23.245,90.85],[23.235,90.72],[23.233,90.655]],6,'#3f8790',.9);
-o+=line([[23.245,90.89],[23.103,90.877],[23.0,90.95],[22.93,91.05]],3,'#3f8790',.7);
-let [x,y]=prj(b,23.33,90.585);o+=`<text class="mriv" x="${x}" y="${y}" transform="rotate(-84 ${x} ${y})">Meghna</text>`;[x,y]=prj(b,23.262,91.02);o+=`<text class="mriv" x="${x}" y="${y}">Dakatia</text>`;[x,y]=prj(b,23.02,90.94);o+=`<text class="mriv" x="${x}" y="${y}">canal (schematic)</text>`}
-else{const[x,y]=prj(b,21.3,89.6);o+=`<text class="mriv" x="${x}" y="${y}" font-size="16">Bay of Bengal</text>`;const[x2,y2]=prj(b,25.4,80.5);o+=`<text class="mriv" x="${x2}" y="${y2}" font-size="15">the Gangetic plain</text>`}
-return o}
-function render(anim){const m=M[mode],b=m.box,st=m.steps[step];let o=base(b);
-(st.route||[]).forEach(r=>{const d=r.map((k,i)=>{const[x,y]=prj(b,PL[k][0],PL[k][1]);return(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}).join(' ');o+=`<path class="route" d="${d}" ${st.dash?'stroke-dasharray="2 9"':''}/>`});
-const keys=new Set(mode=='a'?['sri','ram','cha','hj','meh','lak','com',...st.show]:['cha','kol','bar','del','udp',...st.show]);
-keys.forEach(k=>{if(k=='unk'&&!st.show.includes('unk'))return;const p=PL[k];let[x,y]=prj(b,p[0],p[1]);const on=st.show.includes(k);
-if(k=='unk'){o+=`<circle cx="${x}" cy="${y}" r="26" fill="none" stroke="#f3cfa0" stroke-dasharray="3 5"/><text class="mlab2" x="${x-34}" y="${y-34}" text-anchor="end">${p[2]}</text>`;return}
-const anchor=(k=='cha'||k=='bar'||k=='sri'&&mode=='a')?'end':'start',dx=anchor=='end'?-12:12,dy=(k=='ram')?18:(k=='bar'?16:-8);
-o+=`<circle cx="${x}" cy="${y}" r="${on?7:4.5}" fill="${on?'#f4efe6':'#6f9aa0'}"/><text class="${on?'mlab':'mlab2'}" x="${x+dx}" y="${y+dy}" text-anchor="${anchor}">${p[2]}</text>`});
-if(st.ring&&PL[st.ring]){const[x,y]=prj(b,PL[st.ring][0],PL[st.ring][1]);o+=`<circle cx="${x}" cy="${y}" r="16" fill="none" stroke="#ec6a5c" stroke-width="2.5"><animate attributeName="r" values="12;22;12" dur="2.4s" repeatCount="indefinite"/></circle>`}
-o+=`<text class="mlab2" x="16" y="664">${mode=='a'?'Schematic; rivers and village sites approximate':'Places plotted by coordinates; route lines are straight, not the roads or rivers taken'}</text>`;
-svg.innerHTML=o;
-svg.querySelectorAll('.route').forEach(p=>{const L=p.getTotalLength();if(!p.getAttribute('stroke-dasharray')){p.style.setProperty('--len',L);p.style.strokeDasharray=L;p.style.strokeDashoffset=anim?L:0;if(anim)p.classList.add('draw')}});
-document.getElementById('steps').innerHTML=m.steps.map((s,i)=>`<li class="${i==step?'on':''}" data-i="${i}"><b>${s.t}</b>${i==step?s.d:''}</li>`).join('');
-const n=document.getElementById('jnote');if(mode=='a'){n.textContent='Srirampur to Chandpur: about '+Math.round(km(PL.sri,PL.cha))+' km in a straight line.'}else{n.textContent='Srirampur to Delhi: about '+(Math.round(km(PL.sri,PL.del)/10)*10).toLocaleString()+' km in a straight line.'}}
+const jesc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+function render(anim){const m=M[mode],st=m.steps[step];
+ if(mode=='a'&&jbk=='close'&&st.far)jbk='map';
+ const B=curB(),u=B.W/1340*(jbk=='close'?.8:1)*(mode=='b'?1.25:1);
+ jbox.classList.toggle('sat',mode=='a'&&jbk!='map');
+ document.querySelectorAll('.jbase button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.b==jbk));document.querySelector('.jbase').hidden=mode=='b';
+ if(jimg.getAttribute('src')!=B.f){jimg.src=B.f;jimg.width=B.W;jimg.height=B.H}
+ svg.setAttribute('viewBox',`0 0 ${B.W} ${B.H}`);svg.style.aspectRatio=B.W+' / '+B.H;
+ jcred.textContent=B.cr;
+ const P=k=>{const p=pt(k);return prj(B,p[0],p[1])};
+ const T=(x,y,s,cls,fs,anch='start')=>`<text class="${cls}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" font-size="${(fs*u).toFixed(1)}" text-anchor="${anch}">${s}</text>`;
+ let o='';
+ if(mode=='a'&&jbk!='close'){let[x,y]=P([23.30,90.618]);o+=T(x,y,'Meghna','mriv',34,'middle');[x,y]=P([23.262,90.73]);o+=T(x,y,'Dakatia','mriv',26,'middle')}
+ /* earlier legs, faint; this step's leg drawn */
+ m.steps.forEach((s,i)=>{if(i>step||!s.route)return;s.route.forEach(r=>{const d=r.map((k,j)=>{const[x,y]=P(k);return(j?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}).join(' ');
+  o+=`<path class="route0" d="${d}" stroke-width="${(9*u).toFixed(1)}"/>`;
+  o+=`<path class="route${i==step?' now':''}" d="${d}" stroke-width="${(5*u).toFixed(1)}" ${s.dash?`stroke-dasharray="${(3*u).toFixed(1)} ${(12*u).toFixed(1)}"`:''}/>`})});
+ /* places for orientation */
+ const ctx=mode=='a'?(jbk=='close'?['ram']:['cha','hj','lak','far','ray','meh','ram']):['cha','kol','bar','del','udp','dha'];
+ ctx.forEach(k=>{const[x,y]=P(k);const big=k==m.steps[step].at;const anch=(mode=='a'&&k=='cha')||(mode=='b'&&(k=='bar'||k=='dha'))?'end':'start',dx=(anch=='end'?-16:16)*u;
+  o+=`<circle cx="${x}" cy="${y}" r="${(big?10:7)*u}" class="pl"/>`+T(x+dx,y+(k=='bar'?26:k=='ram'?30:-10)*u,PL[k][2],big?'mlab':'mlab2',big?32:24,anch)});
+ /* the stops of 1946, with photo pins */
+ if(mode=='a'){const[sx,sy]=P('sri');o+=`<circle cx="${sx}" cy="${sy}" r="${(jbk=='close'?260:62)*u}" class="unk"/>`;
+  m.steps.slice(0,4).forEach((s,i)=>{const[x,y]=P(s.at);const r=(jbk=='close'?46:22)*u,on=i==step,id='jc'+i;const pic=(s.pics||[])[0];
+   o+=`<g class="pin${on?' on':''}" data-i="${i}"><clipPath id="${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath>`+(pic?`<image href="${pic[0]}" x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${id})"/>`:'')+`<circle cx="${x}" cy="${y}" r="${r}" class="pinr"/><circle cx="${x+r*.78}" cy="${y-r*.78}" r="${11*u}" class="pinb"/><text x="${x+r*.78}" y="${y-r*.78+4.5*u}" font-size="${13*u}" class="pinn" text-anchor="middle">${i+1}</text></g>`});
+  const[x,y]=P('sri');o+=T(x-(jbk=='close'?60:30)*u,y-(jbk=='close'?62:34)*u,'Srirampur','mlab',34,'end');
+  if(jbk=='close'){const[a,b2]=P([23.118,90.85]);o+=T(a,b2,'about two miles','mlab2',22,'middle')}}
+ const at=P(st.at);o+=`<circle cx="${at[0]}" cy="${at[1]}" r="${16*u}" class="ring"><animate attributeName="r" values="${12*u};${30*u};${12*u}" dur="2.4s" repeatCount="indefinite"/></circle>`;
+ svg.innerHTML=o;
+ svg.querySelectorAll('.route.now').forEach(p=>{if(p.getAttribute('stroke-dasharray'))return;const L=p.getTotalLength();p.style.setProperty('--len',L);p.style.strokeDasharray=L;p.style.strokeDashoffset=anim?L:0;if(anim)p.classList.add('draw')});
+ /* the picture card beside this stop */
+ const pics=st.pics||[];jcard.hidden=!pics.length;
+ if(pics.length){const fx=at[0]/B.W,fy=at[1]/B.H;jcard.className='jcard '+(fx>.5?'L':'R');
+  jcard.style.left=fx>.5?'':`calc(${(fx*100).toFixed(2)}% + 36px)`;jcard.style.right=fx>.5?`calc(${((1-fx)*100).toFixed(2)}% + 36px)`:'';
+  jcard.style.top=`clamp(10px,calc(${(fy*100).toFixed(2)}% - 110px),calc(100% - 330px))`;
+  jcard.innerHTML=`<div class="ph n${Math.min(pics.length,2)}">${pics.slice(0,2).map(p=>`<img src="${p[0]}" alt="${jesc(p[1])}" loading="lazy">`).join('')}</div><p><b>${step+1}. ${jesc(st.t)}</b>${pics.map(p=>jesc(p[1])).join('. ')}.<small>${pics.map(p=>jesc(p[2])).join(' · ')}</small></p>`}
+ document.getElementById('steps').innerHTML=m.steps.map((s,i)=>`<li class="${i==step?'on':''}" data-i="${i}"><b>${s.t}</b>${i==step?s.d:''}</li>`).join('');
+ const n=document.getElementById('jnote');n.textContent=mode=='a'?`Srirampur to Ramganj thana: about ${km(PL.sri,PL.ram).toFixed(0)} km. Srirampur to Chandpur: about ${Math.round(km(PL.sri,PL.cha))} km in a straight line.`:'Srirampur to Delhi: about '+(Math.round(km(PL.sri,PL.del)/10)*10).toLocaleString()+' km in a straight line.'}
 const setMode=x=>{mode=x;step=0;document.getElementById('t1').setAttribute('aria-pressed',x=='a');document.getElementById('t2').setAttribute('aria-pressed',x=='b');render(true)};
 document.getElementById('t1').onclick=()=>setMode('a');document.getElementById('t2').onclick=()=>setMode('b');
+document.querySelector('.jbase').onclick=e=>{const b=e.target.closest('button');if(b){jbk=b.dataset.b;if(jbk=='close'&&M.a.steps[step].far)step=0;render(false)}};
+svg.addEventListener('click',e=>{const g=e.target.closest('.pin');if(g){step=+g.dataset.i;render(true)}});
 document.getElementById('steps').onclick=e=>{const li=e.target.closest('li');if(li){step=+li.dataset.i;render(true)}};
 document.getElementById('prev').onclick=()=>{if(step>0){step--;render(true)}};
 document.getElementById('next').onclick=()=>{if(step<M[mode].steps.length-1){step++;render(true)}else if(mode=='a'){setMode('b')}};
@@ -1975,6 +2013,7 @@ const route=()=>{const raw=location.hash.slice(1);let h=raw;try{h=decodeURICompo
  const y=readY;
  requestAnimationFrame(()=>{if(back)scrollTo(0,y);else if(target){const q=target.closest('blockquote.hist.fold');if(q)q.querySelector('.hh').click();target.scrollIntoView({block:'start'})}else scrollTo(0,0)})};
 addEventListener('hashchange',route);route();
+{const BT=document.title;const tt=()=>{const v=document.body.dataset.view;let s=BT;if(v=='book'){const c=chaps.find(x=>x.classList.contains('on'));if(c)s=BT+' · '+short(c)}else if(v&&v!='cover')s=BT+' · '+String(LONG[v]||v).replace(/^(The|A) /,'');document.title=s};addEventListener('hashchange',()=>requestAnimationFrame(tt));tt()}
 {const cov=$('#cover');const pc=()=>document.body.classList.toggle('pastcover',scrollY>cov.offsetHeight-90);addEventListener('scroll',pc,{passive:true});addEventListener('hashchange',()=>requestAnimationFrame(pc));pc()}
 
 /* the web: the book at the centre, eight threads out to his world */
