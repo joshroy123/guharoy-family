@@ -1506,10 +1506,10 @@ body[data-base=cover] #land .plate{cursor:auto;background:var(--bg);border:1px s
 body[data-base=cover] #land .plate.night{background:var(--deep)}
 body[data-base=cover] #land .plate.read{background:var(--paper)}
 /* the spine: one tap brings the book forward from anywhere */
-#spine{position:fixed;z-index:30;left:0;top:50%;transform:translateY(-50%);display:none;writing-mode:vertical-rl;rotate:180deg;background:var(--red);color:#fff;text-decoration:none;font:600 14px Literata,serif;letter-spacing:.06em;padding:18px 9px;border-radius:0 10px 10px 0;box-shadow:0 8px 24px rgba(60,20,10,.25)}
-#spine:hover,#spine:focus-visible{padding-left:14px}
-body[data-base=cover].pastcover #spine,body.ov #spine{display:block}
-body.ov #spine{z-index:45}
+#bookspine{position:fixed;z-index:30;left:0;top:50%;transform:translateY(-50%);display:none;writing-mode:vertical-rl;rotate:180deg;background:var(--red);color:#fff;text-decoration:none;font:600 14px Literata,serif;letter-spacing:.06em;padding:18px 9px;border-radius:0 10px 10px 0;box-shadow:0 8px 24px rgba(60,20,10,.25)}
+#bookspine:hover,#bookspine:focus-visible{padding-left:14px}
+body[data-base=cover].pastcover #bookspine,body.ov #bookspine{display:block}
+body.ov #bookspine{z-index:45}
 #bedhint{position:fixed;z-index:31;pointer-events:none;background:var(--ink);color:var(--bg);font:600 13px Literata,serif;padding:7px 11px;border-radius:999px;transform:translate(14px,14px);white-space:nowrap;display:none}
 body.bedhot #bedhint{display:block}
 /* layers open over the page, and the page shows around them */
@@ -1517,8 +1517,11 @@ body.bedhot #bedhint{display:block}
  .ovl.on{inset:4vh max(4vw,calc((100vw - 1480px)/2)) 0;border-radius:18px 18px 0 0;box-shadow:0 -10px 60px rgba(20,12,6,.35)}
  body.ov .scrim{cursor:pointer}
 }
-@media(max-width:899px){#bed .bedbaba{width:100vw;opacity:.07}#spine{padding:12px 7px;font-size:12px}}
+@media(max-width:899px){#bed .bedbaba{width:100vw;opacity:.07}#bookspine{padding:12px 7px;font-size:12px}}
 @media(prefers-reduced-motion:reduce){#bed .bedpage{transition:none}}
+body[data-base=cover]:not(.pastcover) #bed .bedtxt{opacity:.16}
+body[data-base=cover]:not(.pastcover) #bed .bedpage{opacity:.4}
+.cover .doors{position:relative;z-index:2;background:color-mix(in srgb,var(--bg) 82%,transparent);border-radius:14px;padding:10px;box-shadow:0 0 0 12px color-mix(in srgb,var(--bg) 55%,transparent)}
 
 </style>
 <script>
@@ -1911,12 +1914,12 @@ window.openPlace=openP;
   for(const c of [WK[t],t,GX2[t],/s$/.test(t)?WK[t.slice(0,-1)]:0,/s$/.test(t)?t.slice(0,-1):0,GX2[t.split(' ').pop()]])if(c&&PL[c])return c;return null};
  const picOf=P=>{const im=(P.im||[]).find(i=>/\.(jpe?g|png|webp)$/i.test(i[0])&&!/^(tree-|delta-)/.test(i[0]))||(P.im||[])[0];
   if(im)return{src:im[0],cap:im[1]};if(P.pt)return{src:P.pt[0],cap:P.pt[4]||'Painted from his telling',px:P.pt[1],py:P.pt[2]};if(P.x!=null)return{src:'map1955.jpg',cap:MAPCAP,map:1,x:P.x,y:P.y};return null};
- const GLW={mandap:'Mandapa','batasha loot':'Batasha','shubho drishti':'Bengali_Hindu_wedding',sampradan:'Bengali_Hindu_wedding',mukut:'Topor',kalma:'Shahada',bat:'Banyan',praja:'Krishak_Praja_Party',zamindar:'Zamindar'};
- const GLI={atchala:'atchala.jpg','at-chala':'atchala.jpg',khal:'photo-nouka.jpg',hissas:'plan-a.jpg',baris:'plan-a.jpg',ejmali:'plan-a.jpg','baithak khana':'plan-c.jpg',baithakkhana:'plan-c.jpg',thakuma:'',pithasthan:''};
+ const GLW={mandap:'Mandapa','batasha loot':'Batasha','shubho drishti':'Bengali_Hindu_wedding',sampradan:'Bengali_Hindu_wedding',mukut:'Topor',kalma:'Shahada',bat:'Banyan',praja:'Krishak_Praja_Party',zamindar:'Zamindar',tripuraraj:'Tripura_(princely_state)',desh:'East_Bengal',kori:'Cowrie',chowkis:'Charpai','dhaner gola':'Granary',khoi:'Puffed_rice',donga:'Dugout_canoe',chaubachcha:'Cistern',pir:'Pir_(Sufism)',sinni:'Prasada',manja:'Manja_(kite)',prajapati:'Butterfly',gramophone:'Phonograph',bahurupi:'Bahurupi',bahurupis:'Bahurupi',pithasthan:'Shakti_Peetha',comillabank:'Comilla_Banking_Corporation',bihar1946:'1946_Bihar_riots',refugees:'Partition_of_India','pat gudam':'Jute','pat gudams':'Jute',standardcar:'Standard_Motor_Company',bhuiya:'Baro-Bhuyan','barah bhuiyas':'Baro-Bhuyan',pyarelal:'Pyarelal_Nayyar','cabinet mission':'1946_Cabinet_Mission_to_India',amish:'Bengali_cuisine'};
+ const GLI={atchala:'atchala.jpg','at-chala':'atchala.jpg',khal:'photo-nouka.jpg',hissas:'plan-a.jpg',baris:'plan-a.jpg',ejmali:'plan-a.jpg','baithak khana':'plan-c.jpg',baithakkhana:'plan-c.jpg',};
  const WPC={};const wpT=P=>{const l=(P.ln||[]).find(l=>/\/\/en\.wikipedia\.org\/wiki\//.test(l[0]));return l?decodeURIComponent(l[0].split('/wiki/')[1].split('#')[0]):null};
  const wpImg=t=>{if(!t)return Promise.resolve(null);if(t in WPC)return WPC[t];
   return WPC[t]=fetch('https://en.wikipedia.org/w/api.php?action=query&prop=pageimages&piprop=thumbnail&pithumbsize=640&pilicense=free&redirects=1&format=json&origin=*&titles='+encodeURIComponent(t)).then(r=>r.json()).then(j=>{const p=Object.values((j.query||{}).pages||{})[0];if(!p||!p.thumbnail)return null;const im=new Image();im.src=p.thumbnail.source;return{src:p.thumbnail.source,cap:'Picture from the Wikipedia article: '+t.replace(/_/g,' '),href:'https://en.wikipedia.org/wiki/'+t}}).catch(()=>null)};
- window.__wpFor=k=>PL[k]?wpImg(wpT(PL[k])):Promise.resolve(null);
+ window.__wpFor=k=>PL[k]?wpImg(wpT(PL[k])||GLW[k]):Promise.resolve(null);window.__wpG=t=>wpImg(GLW[t]);window.__GLW=GLW;
  const pk=document.createElement('div');pk.id='peek';pk.hidden=true;pk.setAttribute('aria-hidden','true');document.body.append(pk);
  let cur=null,tO=0,tC=0;
  const fill=(el,k)=>{const P=PL[k],pic=picOf(P);let m='';
@@ -1925,7 +1928,7 @@ window.openPlace=openP;
   else if(pic)m=`<div class="pki"><img src="${pic.src}" alt=""></div>`;
   const s=(P.sub||'').split(/(?<=\.)\s/)[0];
   pk.innerHTML=m+`<div class="pkt"><b>${esc(P.t)}</b>${P.bn?` <span lang="bn">${P.bn}</span>`:''}<p>${esc(s)}</p><small>${pic&&!pic.map?esc(pic.cap.replace(/\s*Photo:.*$/,'').slice(0,110)):''}</small><em>Click for the full field guide</em></div>`};
- const fillG=el=>{const d=el.dataset.d||'';const t=nm(el.textContent),gi=GLI[t];pk.innerHTML=(gi?`<div class="pki"><img src="${gi}" alt=""></div>`:'')+`<div class="pkt"><b>${esc(el.textContent)}</b><p>${esc(d)}</p></div>`;if(!gi&&GLW[t])late(el,wpImg(GLW[t]))};
+ const fillG=el=>{const d=el.dataset.d||'';const t=nm(el.textContent),gi=GLI[t];pk.innerHTML=(gi?`<div class="pki"><img src="${gi}" alt=""></div>`:'')+`<div class="pkt"><b>${esc(el.textContent)}</b><p>${esc(d)}</p></div>`;if(!gi&&GLW[t.replace(/s$/,'')]&&!GLW[t])late(el,wpImg(GLW[t.replace(/s$/,'')]));else if(!gi&&GLW[t])late(el,wpImg(GLW[t]))};
  const late=(el,pr)=>pr.then(pic=>{if(!pic||cur!==el||pk.querySelector('.pki,.pkm'))return;pk.insertAdjacentHTML('afterbegin',`<div class="pki"><img src="${pic.src}" alt=""></div>`);const im=pk.querySelector('img');const go=()=>{if(cur===el)pos(el)};im.onload=go;im.onerror=()=>{const x=pk.querySelector('.pki');if(x)x.remove();go()};go()});
  const pos=el=>{const r=el.getBoundingClientRect(),w=pk.offsetWidth,h=pk.offsetHeight;let x=r.left+r.width/2-w/2;x=Math.max(10,Math.min(innerWidth-w-10,x));let y=r.top-h-12;if(y<70)y=r.bottom+12;pk.style.left=x+'px';pk.style.top=y+'px'};
  const show=el=>{const k=keyOf(el);if(k)fill(el,k);else if(el.classList.contains('gl')&&el.dataset.d)fillG(el);else return;cur=el;pk.hidden=false;pk.classList.remove('in');pos(el);if(k&&!picOf(PL[k]))late(el,window.__wpFor(k));requestAnimationFrame(()=>pk.classList.add('in'));const im=pk.querySelector('img');if(im&&!im.complete)im.onload=()=>{if(cur==el)pos(el)}};
@@ -2034,7 +2037,7 @@ spi.style.transform=`translate(${C}px,${C-120}px)`;requestAnimationFrame(()=>pic
 
 /* layer cake: the open book lies under everything; any bare edge of it brings it forward */
 {const bed=document.createElement('div');bed.id='bed';bed.setAttribute('aria-hidden','true');bed.innerHTML='<div class="bedpage"><div class="bedtxt"></div></div><div class="bedbaba"></div>';document.body.prepend(bed);
- const sp=document.createElement('a');sp.id='spine';document.body.appendChild(sp);
+ const sp=document.createElement('a');sp.id='bookspine';document.body.appendChild(sp);
  const hint=document.createElement('div');hint.id='bedhint';hint.textContent='Bring the book forward';document.body.appendChild(hint);
  const fill=()=>{const c=chaps[saved]||chaps[0];if(!c)return;const tx=bed.querySelector('.bedtxt');const h=c.querySelector('h2');let html=h?'<h2>'+h.innerHTML.replace(/ id="[^"]*"/g,'')+'</h2>':'';
   [...c.querySelectorAll('p')].slice(0,9).forEach(p=>{html+='<p>'+p.textContent.replace(/[<>&]/g,'')+'</p>'});tx.innerHTML=html;
