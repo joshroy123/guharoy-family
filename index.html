@@ -1646,7 +1646,7 @@ function render(anim){const m=M[mode],st=m.steps[step];
   o+=`<path class="route${i==step?' now':''}" d="${d}" stroke-width="${(5*u).toFixed(1)}" ${s.dash?`stroke-dasharray="${(3*u).toFixed(1)} ${(12*u).toFixed(1)}"`:''}/>`})});
  /* places for orientation */
  const ctx=mode=='a'?(jbk=='close'?['ram']:['cha','hj','lak','far','ray','meh','ram']):['cha','kol','bar','del','udp','dha'];
- ctx.forEach(k=>{const[x,y]=P(k);const big=k==m.steps[step].at;const anch=(mode=='a'&&k=='cha')||(mode=='b'&&(k=='bar'||k=='dha'))?'end':'start',dx=(anch=='end'?-16:16)*u+(mode=='a'&&k=='ram'?(jbk=='close'?40:26)*u:0);
+ ctx.forEach(k=>{const[x,y]=P(k);const big=k==m.steps[step].at;const anch=k=='cha'||(mode=='b'&&(k=='bar'||k=='dha'))?'end':'start',dx=(anch=='end'?-16:16)*u+(mode=='a'&&k=='ram'?(jbk=='close'?40:26)*u:0);
   o+=`<circle cx="${x}" cy="${y}" r="${(big?10:7)*u}" class="pl"/>`+T(x+dx,y+(k=='bar'?26:k=='ram'?30:-10)*u,PL[k][2],big?'mlab':'mlab2',big?32:24,anch)});
  /* the stops of 1946, with photo pins */
  if(mode=='a'){const[sx,sy]=P('sri');o+=`<circle cx="${sx}" cy="${sy}" r="${(jbk=='close'?260:62)*u}" class="unk"/>`;
