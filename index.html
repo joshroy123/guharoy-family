@@ -1665,10 +1665,10 @@ function render(anim){const m=M[mode],st=m.steps[step];
   jcard.innerHTML=`<div class="ph n${Math.min(pics.length,2)}">${pics.slice(0,2).map(p=>`<img src="${p[0]}" alt="${jesc(p[1])}" loading="lazy">`).join('')}</div><p><b>${step+1}. ${jesc(st.t)}</b>${pics.map(p=>jesc(p[1])).join('. ')}.<small>${pics.map(p=>jesc(p[2])).join(' · ')}</small></p>`;
   /* put the card in the corner that hides the fewest places, never over this stop or its route */
   if(getComputedStyle(jcard).position=='absolute'){const bw=jbox.clientWidth,bh=jbox.clientHeight,mg=12,cw=(jcard.offsetWidth+mg*2)/bw,ch=(jcard.offsetHeight+mg*2)/bh;
-   const pts=[];const add=(k,w)=>{const[x,y]=P(k);pts.push([x/B.W,y/B.H,w])};
+   const pts=[];const add=(k,w)=>{const[x,y]=PR(k);pts.push([x/B.W,y/B.H,w])};
    ctx.forEach(k=>{add(k,3);const[x,y]=P(k);pts.push([(x+(k=='cha'?-90:90)*u)/B.W,y/B.H,2])});
    if(mode=='a'){m.steps.slice(0,4).forEach(s=>add(s.at,4));if(jbk=='close'){const[x,y]=P([23.118,90.85]);pts.push([x/B.W,y/B.H,5],[(x+80*u)/B.W,y/B.H,5],[(x-80*u)/B.W,y/B.H,5])}const[x,y]=P('sri');pts.push([(x-110*u)/B.W,(y-40*u)/B.H,6])}
-   (st.route||[]).forEach(r=>r.forEach(k=>add(k,8)));add(st.at,100);
+   (st.route||[]).forEach(r=>{for(let j=0;j<r.length;j++){const[x1,y1]=PR(r[j]);if(j==0){pts.push([x1/B.W,y1/B.H,8]);continue}const[x0,y0]=PR(r[j-1]);for(let t=1;t<=8;t++)pts.push([(x0+(x1-x0)*t/8)/B.W,(y0+(y1-y0)*t/8)/B.H,8])}});add(st.at,100);
    let best=null;[[0,1],[1,1],[0,0],[1,0]].forEach(([cx,cy])=>{const x0=cx?1-cw:0,y0=cy?1-ch:0;let sc=0;pts.forEach(([x,y,w])=>{if(x>=x0&&x<=x0+cw&&y>=y0&&y<=y0+ch)sc+=w});if(!best||sc<best[0])best=[sc,cx,cy]});
    jcard.style[best[1]?'right':'left']=mg+'px';jcard.style[best[2]?'bottom':'top']=mg+'px'}}
  document.getElementById('steps').innerHTML=m.steps.map((s,i)=>`<li class="${i==step?'on':''}" data-i="${i}"><b>${s.t}</b>${i==step?s.d:''}</li>`).join('');
