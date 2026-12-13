@@ -263,7 +263,7 @@ a{color:var(--river)}
 .jpin{cursor:pointer}.pinr{fill:none;stroke:#fffdf8;stroke-width:4px}.jpin.on .pinr{stroke:#c0392b;stroke-width:6px}.pinb{fill:#1d1916;stroke:#fffdf8;stroke-width:2px}.jpin.on .pinb{fill:#c0392b}.pinn{fill:#fff;font:700 13px Literata,serif;stroke:none}
 .ring{fill:none;stroke:#c0392b;stroke-width:3px}.lead{stroke:#1d1916;stroke-width:1.5px;stroke-opacity:.7}.leadd{fill:#1d1916;stroke:#fffdf8;stroke-width:1.5px}.map.sat .lead{stroke:#fff}.map.sat .leadd{fill:#fff;stroke:#10180f}
 .jcard{position:absolute;z-index:2;width:min(40%,340px);background:var(--bg);color:var(--ink);border-radius:12px;overflow:hidden;box-shadow:0 16px 36px -14px rgba(0,0,0,.6);font-size:14px;line-height:1.45;animation:jc .35s ease both}@keyframes jc{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.jcard[hidden]{display:none}.jcard .ph{display:grid;gap:2px}.jcard .ph.n2{grid-template-columns:1fr 1fr}.jcard img{display:block;width:100%;height:170px;object-fit:cover}.jcard .ph.n1 img{height:200px}
+.jcard.flat{position:static;width:auto;border-radius:0;box-shadow:none;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:center}.jcard.flat .ph img{height:150px}.jcard[hidden]{display:none}.jcard .ph{display:grid;gap:2px}.jcard .ph.n2{grid-template-columns:1fr 1fr}.jcard img{display:block;width:100%;height:170px;object-fit:cover}.jcard .ph.n1 img{height:200px}
 .jcard p{margin:0;padding:10px 13px 11px}.jcard b{display:block;font:600 16px/1.25 Fraunces,serif;color:var(--red);margin-bottom:2px}.jcard small{display:block;color:var(--ink2);font-size:12px;margin-top:4px}
 @media(max-width:900px){.jgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.jcard{position:static;width:auto;border-radius:0;box-shadow:none;border-top:1px solid var(--line)}.jcard .ph img{height:150px}}
@@ -1664,6 +1664,7 @@ function render(anim){const m=M[mode],st=m.steps[step];
  if(pics.length){jcard.className='jcard';jcard.style.left=jcard.style.right=jcard.style.top=jcard.style.bottom='';
   jcard.innerHTML=`<div class="ph n${Math.min(pics.length,2)}">${pics.slice(0,2).map(p=>`<img src="${p[0]}" alt="${jesc(p[1])}" loading="lazy">`).join('')}</div><p><b>${step+1}. ${jesc(st.t)}</b>${pics.map(p=>jesc(p[1])).join('. ')}.<small>${pics.map(p=>jesc(p[2])).join(' · ')}</small></p>`;
   /* put the card in the corner that hides the fewest places, never over this stop or its route */
+  if(getComputedStyle(jcard).position=='absolute'&&(jcard.offsetHeight+24)/jbox.clientHeight>.62)jcard.classList.add('flat');
   if(getComputedStyle(jcard).position=='absolute'){const bw=jbox.clientWidth,bh=jbox.clientHeight,mg=12,cw=(jcard.offsetWidth+mg*2)/bw,ch=(jcard.offsetHeight+mg*2)/bh;
    const pts=[];const add=(k,w)=>{const[x,y]=PR(k);pts.push([x/B.W,y/B.H,w])};
    ctx.forEach(k=>{add(k,3);const[x,y]=P(k);pts.push([(x+(k=='cha'?-90:90)*u)/B.W,y/B.H,2])});
