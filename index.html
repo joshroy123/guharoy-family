@@ -1651,11 +1651,11 @@ function render(anim){const m=M[mode],st=m.steps[step];
  if(mode=='a'){const[sx,sy]=P('sri');o+=`<circle cx="${sx}" cy="${sy}" r="${(jbk=='close'?260:62)*u}" class="unk"/>`;
   const fan=true,FA=jbk=='close'?[-150,-100,-40]:[-160,-95,-30],FR=(jbk=='close'?165:92)*u;
   m.steps.slice(0,4).forEach((s,i)=>{let[x,y]=P(s.at);const r=(jbk=='close'?40:26)*u,on=i==step,id='jc'+i;const pic=(s.pics||[])[0];
-   if(i<3){const tx=x,ty=y,a=FA[i]*Math.PI/180;x=sx+Math.cos(a)*FR;y=sy+Math.sin(a)*FR;o+=`<line x1="${tx}" y1="${ty}" x2="${x}" y2="${y}" class="lead"/><circle cx="${tx}" cy="${ty}" r="${4*u}" class="leadd"/>`}
+   if(i<3){const tx=x,ty=y,a=FA[i]*Math.PI/180;x=sx+Math.cos(a)*FR;y=sy+Math.sin(a)*FR;if(i==0)o+=`<line x1="${tx}" y1="${ty}" x2="${x}" y2="${y}" class="lead"/>`}
    o+=`<g class="jpin${on?' on':''}" data-i="${i}"><clipPath id="${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath>`+(pic?`<image href="${pic[0]}" x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${id})"/>`:'')+`<circle cx="${x}" cy="${y}" r="${r}" class="pinr"/><circle cx="${x+r*.78}" cy="${y-r*.78}" r="${11*u}" class="pinb"/><text x="${x+r*.78}" y="${y-r*.78+4.5*u}" font-size="${13*u}" class="pinn" text-anchor="middle">${i+1}</text></g>`});
   o+=T(sx,sy+(jbk=='close'?70:48)*u,'Srirampur','mlab',34,'middle');
   if(jbk=='close'){const[a,b2]=P([23.118,90.85]);o+=T(a,b2,'about two miles','mlab2',22,'middle')}}
- const at=P(st.at);o+=`<circle cx="${at[0]}" cy="${at[1]}" r="${16*u}" class="ring"><animate attributeName="r" values="${12*u};${30*u};${12*u}" dur="2.4s" repeatCount="indefinite"/></circle>`;
+ const at=P(mode=='a'&&(st.at=='s2'||st.at=='s3')?'sri':st.at);o+=`<circle cx="${at[0]}" cy="${at[1]}" r="${16*u}" class="ring"><animate attributeName="r" values="${12*u};${30*u};${12*u}" dur="2.4s" repeatCount="indefinite"/></circle>`;
  svg.innerHTML=o;
  svg.querySelectorAll('.route.now').forEach(p=>{if(p.getAttribute('stroke-dasharray'))return;const L=p.getTotalLength();p.style.setProperty('--len',L);p.style.strokeDasharray=L;p.style.strokeDashoffset=anim?L:0;if(anim)p.classList.add('draw')});
  /* the picture card beside this stop */
@@ -1666,7 +1666,7 @@ function render(anim){const m=M[mode],st=m.steps[step];
   if(getComputedStyle(jcard).position=='absolute'){const bw=jbox.clientWidth,bh=jbox.clientHeight,mg=12,cw=(jcard.offsetWidth+mg*2)/bw,ch=(jcard.offsetHeight+mg*2)/bh;
    const pts=[];const add=(k,w)=>{const[x,y]=P(k);pts.push([x/B.W,y/B.H,w])};
    ctx.forEach(k=>{add(k,3);const[x,y]=P(k);pts.push([(x+(k=='cha'?-90:90)*u)/B.W,y/B.H,2])});
-   if(mode=='a'){m.steps.slice(0,4).forEach(s=>add(s.at,4));const[x,y]=P('sri');pts.push([(x-110*u)/B.W,(y-40*u)/B.H,6])}
+   if(mode=='a'){m.steps.slice(0,4).forEach(s=>add(s.at,4));if(jbk=='close'){const[x,y]=P([23.118,90.85]);pts.push([x/B.W,y/B.H,5],[(x+80*u)/B.W,y/B.H,5],[(x-80*u)/B.W,y/B.H,5])}const[x,y]=P('sri');pts.push([(x-110*u)/B.W,(y-40*u)/B.H,6])}
    (st.route||[]).forEach(r=>r.forEach(k=>add(k,8)));add(st.at,100);
    let best=null;[[0,1],[1,1],[0,0],[1,0]].forEach(([cx,cy])=>{const x0=cx?1-cw:0,y0=cy?1-ch:0;let sc=0;pts.forEach(([x,y,w])=>{if(x>=x0&&x<=x0+cw&&y>=y0&&y<=y0+ch)sc+=w});if(!best||sc<best[0])best=[sc,cx,cy]});
    jcard.style[best[1]?'right':'left']=mg+'px';jcard.style[best[2]?'bottom':'top']=mg+'px'}}
