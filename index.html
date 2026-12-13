@@ -1645,15 +1645,15 @@ function render(anim){const m=M[mode],st=m.steps[step];
   o+=`<path class="route${i==step?' now':''}" d="${d}" stroke-width="${(5*u).toFixed(1)}" ${s.dash?`stroke-dasharray="${(3*u).toFixed(1)} ${(12*u).toFixed(1)}"`:''}/>`})});
  /* places for orientation */
  const ctx=mode=='a'?(jbk=='close'?['ram']:['cha','hj','lak','far','ray','meh','ram']):['cha','kol','bar','del','udp','dha'];
- ctx.forEach(k=>{const[x,y]=P(k);const big=k==m.steps[step].at;const anch=(mode=='a'&&k=='cha')||(mode=='b'&&(k=='bar'||k=='dha'))?'end':'start',dx=(anch=='end'?-16:16)*u;
+ ctx.forEach(k=>{const[x,y]=P(k);const big=k==m.steps[step].at;const anch=(mode=='a'&&k=='cha')||(mode=='b'&&(k=='bar'||k=='dha'))?'end':'start',dx=(anch=='end'?-16:16)*u+(mode=='a'&&k=='ram'?(jbk=='close'?40:26)*u:0);
   o+=`<circle cx="${x}" cy="${y}" r="${(big?10:7)*u}" class="pl"/>`+T(x+dx,y+(k=='bar'?26:k=='ram'?30:-10)*u,PL[k][2],big?'mlab':'mlab2',big?32:24,anch)});
  /* the stops of 1946, with photo pins */
  if(mode=='a'){const[sx,sy]=P('sri');o+=`<circle cx="${sx}" cy="${sy}" r="${(jbk=='close'?260:62)*u}" class="unk"/>`;
-  const fan=jbk!='close',FA=[-165,-122,-58,-15];
-  m.steps.slice(0,4).forEach((s,i)=>{let[x,y]=P(s.at);const r=(fan?26:46)*u,on=i==step,id='jc'+i;const pic=(s.pics||[])[0];
-   if(fan){const tx=x,ty=y,a=FA[i]*Math.PI/180;x=sx+Math.cos(a)*92*u;y=sy+Math.sin(a)*92*u;o+=`<line x1="${tx}" y1="${ty}" x2="${x}" y2="${y}" class="lead"/><circle cx="${tx}" cy="${ty}" r="${4*u}" class="leadd"/>`}
+  const fan=true,FA=jbk=='close'?[-150,-100,-40]:[-160,-95,-30],FR=(jbk=='close'?165:92)*u;
+  m.steps.slice(0,4).forEach((s,i)=>{let[x,y]=P(s.at);const r=(jbk=='close'?40:26)*u,on=i==step,id='jc'+i;const pic=(s.pics||[])[0];
+   if(i<3){const tx=x,ty=y,a=FA[i]*Math.PI/180;x=sx+Math.cos(a)*FR;y=sy+Math.sin(a)*FR;o+=`<line x1="${tx}" y1="${ty}" x2="${x}" y2="${y}" class="lead"/><circle cx="${tx}" cy="${ty}" r="${4*u}" class="leadd"/>`}
    o+=`<g class="jpin${on?' on':''}" data-i="${i}"><clipPath id="${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath>`+(pic?`<image href="${pic[0]}" x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${id})"/>`:'')+`<circle cx="${x}" cy="${y}" r="${r}" class="pinr"/><circle cx="${x+r*.78}" cy="${y-r*.78}" r="${11*u}" class="pinb"/><text x="${x+r*.78}" y="${y-r*.78+4.5*u}" font-size="${13*u}" class="pinn" text-anchor="middle">${i+1}</text></g>`});
-  if(fan)o+=T(sx,sy-140*u,'Srirampur','mlab',34,'middle');else o+=T(sx-60*u,sy-62*u,'Srirampur','mlab',34,'end');
+  o+=T(sx,sy+(jbk=='close'?70:48)*u,'Srirampur','mlab',34,'middle');
   if(jbk=='close'){const[a,b2]=P([23.118,90.85]);o+=T(a,b2,'about two miles','mlab2',22,'middle')}}
  const at=P(st.at);o+=`<circle cx="${at[0]}" cy="${at[1]}" r="${16*u}" class="ring"><animate attributeName="r" values="${12*u};${30*u};${12*u}" dur="2.4s" repeatCount="indefinite"/></circle>`;
  svg.innerHTML=o;
