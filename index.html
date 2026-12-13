@@ -1636,11 +1636,12 @@ function render(anim){const m=M[mode],st=m.steps[step];
  svg.setAttribute('viewBox',`0 0 ${B.W} ${B.H}`);svg.style.aspectRatio=B.W+' / '+B.H;
  jcred.textContent=B.cr;
  const P=k=>{const p=pt(k);return prj(B,p[0],p[1])};
+ const FA=jbk=='close'?[-150,-100,-40]:[-160,-95,-30],FR=(jbk=='close'?165:92)*u,FP=i=>{const[sx,sy]=P('sri'),a=FA[i]*Math.PI/180;return[sx+Math.cos(a)*FR,sy+Math.sin(a)*FR]},PR=k=>mode=='a'&&k=='s2'?FP(1):mode=='a'&&k=='s3'?FP(2):P(k);
  const T=(x,y,s,cls,fs,anch='start')=>`<text class="${cls}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" font-size="${(fs*u).toFixed(1)}" text-anchor="${anch}">${s}</text>`;
  let o='';
  if(mode=='a'&&jbk!='close'){let[x,y]=P([23.30,90.618]);o+=T(x,y,'Meghna','mriv',34,'middle');[x,y]=P([23.262,90.73]);o+=T(x,y,'Dakatia','mriv',26,'middle')}
  /* earlier legs, faint; this step's leg drawn */
- m.steps.forEach((s,i)=>{if(i>step||!s.route)return;s.route.forEach(r=>{const d=r.map((k,j)=>{const[x,y]=P(k);return(j?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}).join(' ');
+ m.steps.forEach((s,i)=>{if(i>step||!s.route)return;s.route.forEach(r=>{const d=r.map((k,j)=>{const[x,y]=PR(k);return(j?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}).join(' ');
   o+=`<path class="route0" d="${d}" stroke-width="${(9*u).toFixed(1)}"/>`;
   o+=`<path class="route${i==step?' now':''}" d="${d}" stroke-width="${(5*u).toFixed(1)}" ${s.dash?`stroke-dasharray="${(3*u).toFixed(1)} ${(12*u).toFixed(1)}"`:''}/>`})});
  /* places for orientation */
@@ -1649,13 +1650,13 @@ function render(anim){const m=M[mode],st=m.steps[step];
   o+=`<circle cx="${x}" cy="${y}" r="${(big?10:7)*u}" class="pl"/>`+T(x+dx,y+(k=='bar'?26:k=='ram'?30:-10)*u,PL[k][2],big?'mlab':'mlab2',big?32:24,anch)});
  /* the stops of 1946, with photo pins */
  if(mode=='a'){const[sx,sy]=P('sri');o+=`<circle cx="${sx}" cy="${sy}" r="${(jbk=='close'?260:62)*u}" class="unk"/>`;
-  const fan=true,FA=jbk=='close'?[-150,-100,-40]:[-160,-95,-30],FR=(jbk=='close'?165:92)*u;
+  
   m.steps.slice(0,4).forEach((s,i)=>{let[x,y]=P(s.at);const r=(jbk=='close'?40:26)*u,on=i==step,id='jc'+i;const pic=(s.pics||[])[0];
-   if(i<3){const tx=x,ty=y,a=FA[i]*Math.PI/180;x=sx+Math.cos(a)*FR;y=sy+Math.sin(a)*FR;if(i==0)o+=`<line x1="${tx}" y1="${ty}" x2="${x}" y2="${y}" class="lead"/>`}
+   if(i<3){const tx=x,ty=y;[x,y]=FP(i);if(i==0)o+=`<line x1="${tx}" y1="${ty}" x2="${x}" y2="${y}" class="lead"/>`}
    o+=`<g class="jpin${on?' on':''}" data-i="${i}"><clipPath id="${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath>`+(pic?`<image href="${pic[0]}" x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${id})"/>`:'')+`<circle cx="${x}" cy="${y}" r="${r}" class="pinr"/><circle cx="${x+r*.78}" cy="${y-r*.78}" r="${11*u}" class="pinb"/><text x="${x+r*.78}" y="${y-r*.78+4.5*u}" font-size="${13*u}" class="pinn" text-anchor="middle">${i+1}</text></g>`});
   o+=T(sx,sy+(jbk=='close'?70:48)*u,'Srirampur','mlab',34,'middle');
   if(jbk=='close'){const[a,b2]=P([23.118,90.85]);o+=T(a,b2,'about two miles','mlab2',22,'middle')}}
- const at=P(mode=='a'&&(st.at=='s2'||st.at=='s3')?'sri':st.at);o+=`<circle cx="${at[0]}" cy="${at[1]}" r="${16*u}" class="ring"><animate attributeName="r" values="${12*u};${30*u};${12*u}" dur="2.4s" repeatCount="indefinite"/></circle>`;
+ const at=PR(st.at);o+=`<circle cx="${at[0]}" cy="${at[1]}" r="${16*u}" class="ring"><animate attributeName="r" values="${12*u};${30*u};${12*u}" dur="2.4s" repeatCount="indefinite"/></circle>`;
  svg.innerHTML=o;
  svg.querySelectorAll('.route.now').forEach(p=>{if(p.getAttribute('stroke-dasharray'))return;const L=p.getTotalLength();p.style.setProperty('--len',L);p.style.strokeDasharray=L;p.style.strokeDashoffset=anim?L:0;if(anim)p.classList.add('draw')});
  /* the picture card beside this stop */
